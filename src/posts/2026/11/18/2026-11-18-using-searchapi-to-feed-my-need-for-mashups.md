@@ -233,6 +233,10 @@ You can pass your key in an `Authorization` header or via querystring. Once set,
 
 On the [YouTube](https://www.searchapi.io/docs/youtube) side it's pretty similar. You send your request to `https://www.searchapi.io/api/v1/search?engine=youtube` and use `q` for a search term. The API supports date filtering, but I ran into some issues testing that (I believe on the YouTube side), so instead used a function to handle filtering it after the results were returned.
 
+{% callout %}
+<strong>Edit on 11/30/26, 3PM</strong> The issues I ran into earlier with dates on the API side seem to have disappeared. I now include the <code>sp</code> parameter to tell Youtube to sort by the uploaded date. That's not reflected in the code samples here, but in the live site and repo.
+{% endcallout %}
+
 Here's an example of how those results look, once again for our furry friend in the forest (again, I trimmed out some results):
 
 ```json
