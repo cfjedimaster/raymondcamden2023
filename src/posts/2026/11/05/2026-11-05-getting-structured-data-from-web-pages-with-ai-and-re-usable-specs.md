@@ -2,8 +2,8 @@
 layout: post
 title: "Getting Structured Data from Web Pages with AI and Re-usable Specs"
 date: "2026-11-05T18:00:00"
-categories: ["Uncategorized"]
-tags: []
+categories: ["development"]
+tags: ["generative ai","javascript"]
 banner_image: /images/banners/cat-stove.jpg
 permalink: /2026/11/05/getting-structured-data-from-web-pages-with-ai-and-re-usable-specs
 description: 
