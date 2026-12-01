@@ -6,7 +6,7 @@ body_class: page-template
 permalink: /shows.html
 ---
 
-Here are the latest streaming releases on Netflix, Hulu, Disney+, Peacock, Paramount, Amazon Prime, HBO, and Apple. Data provided by the [Movie of the Night](https://www.movieofthenight.com/) API.
+Here are the latest streaming releases on Netflix, Hulu, Disney+, Peacock, Paramount, Amazon Prime, HBO, and Apple. This list only contains new *movie* releases, not TV shows. Data provided by the [Movie of the Night](https://www.movieofthenight.com/) API.
 
 
 <div class="films" id="films">
