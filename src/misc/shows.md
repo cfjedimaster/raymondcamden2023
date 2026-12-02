@@ -47,7 +47,7 @@ async function init() {
         filmHTML += `
         <div class="film">
         <a href="${film.streaming.link}" target="_blank" rel="noopener"><img src="${film.images.verticalPoster.w240}" alt="Poster for ${film.title}"></a>
-        <a href="${film.streaming.link}" target="blank" rel="noopener">${film.title}</a><br/>
+        <a href="${film.streaming.link}" target="_blank" rel="noopener">${film.title}</a><br/>
         Streaming via ${film.streaming.name} on ${formatDate(film.timestamp)}.
         </div>
         `;
