@@ -1,6 +1,6 @@
 import type { Config, Context } from '@netlify/functions';
 
-const MGKEY:string = process.env.MAILGUNKEYU;
+const MGKEY:string = process.env.MAILGUNKEY;
 
 /*
 catalogs is how we filter to services I care about, _and_ handle filtering to 
