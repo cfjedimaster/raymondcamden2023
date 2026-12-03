@@ -24,7 +24,6 @@ async function sendEmail(body:string) {
     //form.append('text', body);
     form.append('html', body);
 
-    console.log('r u fuckiong there');
     let req = await fetch('https://api.mailgun.net/v3/raymondcamden.mailgun.org/messages', {
         method:'POST',
         headers: {
