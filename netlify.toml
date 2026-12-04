@@ -1,4 +1,5 @@
 [build]
+  command = "npx eleventy --quiet"
 
 [dev]
   watchIgnore = ["src/posts","_site","src/_includes/comments"]
