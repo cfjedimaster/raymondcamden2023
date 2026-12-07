@@ -1,0 +1,527 @@
+---
+permalink: /unwrapped/
+eleventyExcludeFromCollections: true
+---
+{%- assign u = unwrapped -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.title }} · {{ u.year }} Unwrapped</title>
+<meta name="description" content="{{ u.total }} posts, {{ u.totalWords }} words, {{ u.codeLines }} lines of code. The {{ u.year }} blogging year of {{ site.title }}, unwrapped.">
+<meta property="og:title" content="{{ site.title }} · {{ u.year }} Unwrapped">
+<meta property="og:description" content="{{ u.total }} posts, {{ u.totalWords }} words, and way too many demos.">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root {
+	--ink: #0d0c12;
+	--paper: #fff8ec;
+	--lime: #c8ff3c;
+	--pink: #ff4f9a;
+	--blue: #4255ff;
+	--orange: #ff7b1c;
+	--violet: #8d4bff;
+	--teal: #1fd6b0;
+	--yellow: #ffd83c;
+	--display: 'Bricolage Grotesque', system-ui, sans-serif;
+	--mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-snap-type: y mandatory; scroll-behavior: smooth; background: var(--ink); }
+body { font-family: var(--display); color: var(--ink); background: var(--ink); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+a { color: inherit; }
+
+/* Story progress bar */
+.progress { position: fixed; top: 0; left: 0; right: 0; z-index: 50; display: flex; gap: 4px; padding: 10px 14px; pointer-events: none; }
+.progress button { pointer-events: auto; flex: 1; height: 5px; border: 0; border-radius: 3px; background: rgba(255,255,255,.28); cursor: pointer; overflow: hidden; position: relative; mix-blend-mode: difference; }
+.progress button::after { content: ''; position: absolute; inset: 0; background: #fff; transform: scaleX(0); transform-origin: left; transition: transform .45s ease; }
+.progress button.done::after { transform: scaleX(1); }
+.progress button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+.brand { position: fixed; top: 26px; left: 18px; z-index: 50; font: 800 13px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: #fff; mix-blend-mode: difference; text-decoration: none; }
+.nav-hint { position: fixed; bottom: 18px; right: 18px; z-index: 50; display: flex; gap: 8px; }
+.nav-hint button { width: 46px; height: 46px; border-radius: 50%; border: 2px solid currentColor; background: rgba(13,12,18,.75); color: #fff; font: 800 20px/1 var(--mono); cursor: pointer; backdrop-filter: blur(6px); }
+.nav-hint button:hover { background: var(--lime); color: var(--ink); border-color: var(--ink); }
+
+/* Slides */
+.slide { min-height: 100vh; min-height: 100svh; scroll-snap-align: start; position: relative; overflow: hidden; display: grid; place-items: center; padding: 80px 24px 90px; isolation: isolate; }
+.inner { width: min(980px, 100%); position: relative; z-index: 2; }
+.kicker { font: 800 clamp(12px, 1.6vw, 15px)/1.2 var(--mono); letter-spacing: .14em; text-transform: uppercase; margin-bottom: 18px; display: inline-block; padding: 7px 12px; border: 2px solid currentColor; border-radius: 99px; }
+h1, h2 { font-weight: 800; line-height: .92; letter-spacing: -.035em; }
+h2 { font-size: clamp(34px, 6.4vw, 78px); margin-bottom: 22px; }
+.lede { font-size: clamp(18px, 2.4vw, 26px); line-height: 1.3; font-weight: 600; max-width: 34ch; }
+.huge { font: 800 clamp(110px, 27vw, 340px)/.82 var(--display); letter-spacing: -.06em; display: block; font-variant-numeric: tabular-nums; }
+.big { font: 800 clamp(64px, 14vw, 170px)/.85 var(--display); letter-spacing: -.05em; display: block; font-variant-numeric: tabular-nums; }
+.num { font-family: var(--mono); font-weight: 800; }
+.unit { font-size: clamp(22px, 3.6vw, 44px); font-weight: 800; letter-spacing: -.02em; display: block; margin: 10px 0 26px; }
+.blob { position: absolute; border-radius: 50%; filter: blur(2px); z-index: -1; }
+.sticker { display: inline-block; padding: 10px 16px; border: 3px solid var(--ink); border-radius: 14px; background: var(--paper); font-weight: 800; box-shadow: 5px 5px 0 var(--ink); transform: rotate(-3deg); }
+
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); margin-top: 26px; }
+.card { background: var(--paper); color: var(--ink); border: 3px solid var(--ink); border-radius: 22px; padding: 20px 22px; box-shadow: 7px 7px 0 var(--ink); }
+.card .label { font: 800 12px/1.2 var(--mono); letter-spacing: .12em; text-transform: uppercase; opacity: .7; }
+.card .val { font: 800 clamp(38px, 5vw, 58px)/1 var(--display); letter-spacing: -.04em; margin: 8px 0 4px; display: block; }
+.card p { font-weight: 600; line-height: 1.3; }
+.card a { font-weight: 800; text-decoration-thickness: 3px; text-underline-offset: 3px; }
+
+/* Reveal animation */
+.reveal { opacity: 0; transform: translateY(36px) rotate(var(--r, 0deg)); transition: opacity .7s ease, transform .8s cubic-bezier(.2,.9,.25,1.25); transition-delay: var(--d, 0s); }
+.in .reveal { opacity: 1; transform: translateY(0) rotate(var(--r, 0deg)); }
+
+/* 1 · Intro */
+.s-intro { background: var(--violet); color: var(--paper); }
+.s-intro h1 { font-size: clamp(64px, 15vw, 210px); }
+.s-intro h1 em { font-style: normal; color: var(--lime); display: block; }
+.s-intro .lede { margin-top: 28px; }
+.marquee { position: absolute; left: 0; right: 0; white-space: nowrap; font: 800 clamp(40px, 8vw, 96px)/1 var(--display); letter-spacing: -.03em; opacity: .16; z-index: -1; }
+.marquee span { display: inline-block; animation: slide 38s linear infinite; }
+.marquee.m1 { top: 6%; } .marquee.m2 { bottom: 8%; } .marquee.m2 span { animation-direction: reverse; }
+@keyframes slide { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.scroll-cue { margin-top: 40px; font: 800 14px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; display: inline-flex; gap: 10px; align-items: center; }
+.scroll-cue i { display: inline-block; animation: bob 1.4s ease-in-out infinite; font-style: normal; font-size: 22px; }
+@keyframes bob { 50% { transform: translateY(8px); } }
+
+/* 2 · Posts */
+.s-posts { background: var(--lime); }
+.s-posts .huge { color: var(--ink); -webkit-text-stroke: 0; }
+.s-posts .blob { width: 60vmax; height: 60vmax; background: var(--yellow); right: -22vmax; bottom: -28vmax; }
+
+/* 3 · Words */
+.s-words { background: var(--pink); }
+.s-words .blob { width: 45vmax; height: 45vmax; background: var(--orange); left: -15vmax; top: -15vmax; }
+
+/* 4 · Code */
+.s-code { background: var(--ink); color: var(--paper); }
+.s-code .big { color: var(--teal); }
+.bars { display: grid; gap: 12px; margin-top: 26px; }
+.bar { display: grid; grid-template-columns: 120px 1fr 54px; gap: 14px; align-items: center; font: 800 15px/1 var(--mono); }
+.bar .track { height: 30px; border-radius: 8px; background: rgba(255,255,255,.08); overflow: hidden; }
+.bar .fill { height: 100%; width: 0; border-radius: 8px; transition: width 1.2s cubic-bezier(.2,.9,.25,1); transition-delay: var(--d, 0s); }
+.in .bar .fill { width: var(--w); }
+.codebg { position: absolute; inset: 0; z-index: -1; font: 500 13px/1.6 var(--mono); color: rgba(31,214,176,.09); padding: 20px; white-space: pre-wrap; word-break: break-all; overflow: hidden; }
+
+/* 5 · Top tags */
+.s-tags { background: var(--blue); color: var(--paper); }
+.toplist { list-style: none; display: grid; gap: 10px; margin-top: 10px; }
+.toplist li { display: grid; grid-template-columns: 70px 1fr auto; align-items: center; gap: 14px; padding: 14px 20px; border-radius: 18px; background: rgba(255,255,255,.1); font-size: clamp(22px, 3.5vw, 38px); font-weight: 800; text-transform: capitalize; letter-spacing: -.02em; }
+.toplist li:first-child { background: var(--lime); color: var(--ink); font-size: clamp(30px, 5vw, 56px); }
+.toplist .rank { font: 800 .8em/1 var(--mono); opacity: .7; }
+.toplist .cnt { font: 800 .55em/1 var(--mono); opacity: .85; text-transform: none; }
+
+/* 6 · Months */
+.s-months { background: var(--orange); }
+.cols { display: flex; align-items: flex-end; gap: clamp(4px, 1vw, 12px); height: 280px; margin: 28px 0 10px; }
+.col { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 8px; }
+.col .stick { width: 100%; height: 0; background: var(--ink); border-radius: 10px 10px 4px 4px; transition: height 1s cubic-bezier(.2,.9,.25,1.2); transition-delay: var(--d, 0s); position: relative; }
+.in .col .stick { height: var(--h); }
+.col.peak .stick { background: var(--paper); border: 3px solid var(--ink); }
+.col .v { font: 800 clamp(12px, 1.6vw, 17px)/1 var(--mono); }
+.col .m { font: 800 clamp(10px, 1.3vw, 13px)/1 var(--mono); text-transform: uppercase; }
+.col.partial .stick { background: repeating-linear-gradient(45deg, var(--ink) 0 6px, transparent 6px 12px); border: 2px solid var(--ink); }
+
+/* 7 · Days */
+.s-days { background: var(--teal); }
+.dots { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; margin: 26px 0; }
+.day { text-align: center; }
+.day .ring { aspect-ratio: 1; border-radius: 50%; background: var(--ink); display: grid; place-items: center; color: var(--paper); font: 800 clamp(16px, 3vw, 32px)/1 var(--mono); transform: scale(calc(.45 + var(--p) * .55)); transition: transform .9s cubic-bezier(.2,.9,.25,1.4); transition-delay: var(--d, 0s); }
+.day.top .ring { background: var(--pink); color: var(--ink); border: 3px solid var(--ink); }
+.day .dn { margin-top: 8px; font: 800 clamp(11px, 1.4vw, 14px)/1 var(--mono); text-transform: uppercase; }
+.s-days:not(.in) .day .ring { transform: scale(0); }
+
+/* 8 · Words cloud */
+.s-cloud { background: var(--paper); }
+.cloud { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: baseline; margin: 20px 0 30px; }
+.cloud span { font-weight: 800; letter-spacing: -.03em; line-height: 1; padding: 6px 12px; border-radius: 12px; border: 3px solid var(--ink); }
+.cloud span small { font: 800 .38em/1 var(--mono); vertical-align: super; margin-left: 4px; }
+.mentions { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.mention { border: 3px solid var(--ink); border-radius: 18px; padding: 14px; background: #fff; box-shadow: 4px 4px 0 var(--ink); }
+.mention b { display: block; font: 800 34px/1 var(--display); letter-spacing: -.03em; margin: 4px 0; }
+.mention span { font: 800 12px/1.2 var(--mono); text-transform: uppercase; letter-spacing: .08em; }
+
+/* 9 · Records */
+.s-records { background: var(--yellow); }
+.s-records .card:nth-child(1) { --r: -1.5deg; background: var(--pink); }
+.s-records .card:nth-child(2) { --r: 1.5deg; background: var(--lime); }
+.s-records .card:nth-child(3) { --r: -1deg; background: #fff; }
+.s-records .card:nth-child(4) { --r: 2deg; background: var(--teal); }
+
+/* 10 · Rhythm */
+.s-rhythm { background: var(--ink); color: var(--paper); }
+.s-rhythm .card { background: var(--violet); color: var(--paper); border-color: var(--paper); box-shadow: 7px 7px 0 var(--lime); }
+.s-rhythm .card:nth-child(2) { background: var(--blue); }
+.s-rhythm .card:nth-child(3) { background: var(--pink); color: var(--ink); }
+
+/* 11 · Links */
+.s-links { background: var(--blue); color: var(--paper); }
+.s-links .card { box-shadow: 7px 7px 0 var(--lime); }
+.chain { font-size: clamp(40px, 7vw, 80px); line-height: 1; letter-spacing: -6px; margin-bottom: 14px; }
+
+/* 12 · Plot twist */
+.s-twist { background: var(--ink); color: var(--paper); }
+.timeline { display: grid; grid-template-columns: 1fr auto 1fr; gap: 20px; align-items: center; margin-top: 30px; }
+.timeline .card { color: var(--ink); }
+.timeline .card:first-child { background: var(--orange); --r: -2deg; }
+.timeline .card:last-child { background: var(--lime); --r: 2deg; }
+.timeline .mid { text-align: center; font: 800 16px/1.2 var(--mono); text-transform: uppercase; letter-spacing: .1em; }
+.timeline .mid b { display: block; font: 800 clamp(64px, 10vw, 120px)/.9 var(--display); color: var(--pink); letter-spacing: -.05em; }
+@media (max-width: 720px) { .timeline { grid-template-columns: 1fr; } }
+
+/* 13 · AI */
+.s-ai { background: linear-gradient(135deg, var(--violet), var(--pink)); color: var(--paper); }
+.meter { height: 54px; border-radius: 99px; border: 3px solid var(--paper); overflow: hidden; margin: 26px 0 12px; background: rgba(0,0,0,.2); max-width: 700px; }
+.meter i { display: block; height: 100%; width: 0; background: var(--lime); border-radius: 99px; transition: width 1.4s cubic-bezier(.2,.9,.25,1); }
+.in .meter i { width: var(--w); }
+
+/* 14 · Persona */
+.s-persona { background: var(--lime); text-align: center; }
+.s-persona .inner { display: grid; justify-items: center; }
+.badge { width: min(420px, 82vw); aspect-ratio: 1; border-radius: 50%; background: var(--ink); color: var(--lime); display: grid; place-items: center; padding: 40px; box-shadow: 0 0 0 14px var(--pink), 0 0 0 28px var(--ink); margin: 24px 0 40px; animation: spin 24s linear infinite; }
+.badge > div { animation: spin 24s linear infinite reverse; }
+.badge strong { font: 800 clamp(34px, 6vw, 58px)/.95 var(--display); letter-spacing: -.04em; display: block; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* 15 · Summary */
+.s-summary { background: var(--pink); }
+.summary { background: var(--ink); color: var(--paper); border-radius: 30px; padding: clamp(22px, 4vw, 42px); border: 4px solid var(--ink); box-shadow: 12px 12px 0 var(--yellow); max-width: 760px; margin: 0 auto; }
+.summary header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; border-bottom: 2px dashed rgba(255,255,255,.25); padding-bottom: 16px; margin-bottom: 20px; }
+.summary header b { font: 800 clamp(26px, 4vw, 40px)/1 var(--display); letter-spacing: -.03em; }
+.summary header span { font: 800 14px/1 var(--mono); color: var(--lime); }
+.sum-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px 26px; }
+.sum-grid div span { font: 800 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; opacity: .6; display: block; margin-bottom: 6px; }
+.sum-grid div b { font: 800 clamp(22px, 3.4vw, 36px)/1 var(--display); letter-spacing: -.03em; text-transform: capitalize; }
+.sum-grid ol { list-style: none; font-weight: 800; font-size: clamp(16px, 2vw, 20px); line-height: 1.4; text-transform: capitalize; }
+.sum-grid ol li::before { content: counter(list-item) '. '; font-family: var(--mono); color: var(--pink); }
+.actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 34px; }
+.btn { display: inline-block; padding: 14px 24px; border-radius: 99px; background: var(--ink); color: var(--paper); font-weight: 800; font-size: 18px; text-decoration: none; border: 3px solid var(--ink); cursor: pointer; font-family: inherit; }
+.btn.alt { background: var(--paper); color: var(--ink); }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 6px 0 var(--ink); }
+
+@media (max-width: 600px) {
+	.bar { grid-template-columns: 90px 1fr 44px; font-size: 13px; }
+	.cols { height: 200px; }
+	.toplist li { grid-template-columns: 44px 1fr auto; padding: 12px 14px; }
+	.sum-grid { grid-template-columns: 1fr 1fr; gap: 16px; }
+	.nav-hint { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+	html { scroll-behavior: auto; }
+	*, *::before, *::after { animation: none !important; transition: none !important; }
+	.reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<a class="brand" href="/">raymondcamden.com</a>
+<nav class="progress" aria-label="Slides"></nav>
+<div class="nav-hint">
+	<button type="button" data-go="-1" aria-label="Previous slide">↑</button>
+	<button type="button" data-go="1" aria-label="Next slide">↓</button>
+</div>
+
+<main>
+
+<!-- 1 · Intro -->
+<section class="slide s-intro" data-title="Intro">
+	<div class="marquee m1" aria-hidden="true"><span>{% for i in (1..8) %}posts · demos · cats · APIs · {% endfor %}</span></div>
+	<div class="marquee m2" aria-hidden="true"><span>{% for i in (1..8) %}javascript · generative ai · astro · {% endfor %}</span></div>
+	<div class="inner">
+		<span class="kicker reveal">{{ site.title }} · {{ u.first.date }} – {{ u.latest.date }}</span>
+		<h1 class="reveal" style="--d:.1s">Your {{ u.year }}<em>Unwrapped</em></h1>
+		<p class="lede reveal" style="--d:.25s">A whole year of blogging, boiled down into numbers. Lots of numbers. Some of them are even useful.</p>
+		<div class="scroll-cue reveal" style="--d:.4s">Scroll to unwrap <i>↓</i></div>
+	</div>
+</section>
+
+<!-- 2 · Total posts -->
+<section class="slide s-posts" data-title="Posts">
+	<div class="blob" aria-hidden="true"></div>
+	<div class="inner">
+		<span class="kicker reveal">This year you published</span>
+		<span class="huge reveal" style="--d:.1s" data-count="{{ u.total }}">{{ u.total }}</span>
+		<span class="unit reveal" style="--d:.2s">blog posts.</span>
+		<p class="lede reveal" style="--d:.3s">That's one fresh post every <span class="num">{{ u.daysPerPost }}</span> days, or about <span class="num">{{ u.postsPerWeek }}</span> a week. Your RSS subscribers never stood a chance.</p>
+	</div>
+</section>
+
+<!-- 3 · Words -->
+<section class="slide s-words" data-title="Words">
+	<div class="blob" aria-hidden="true"></div>
+	<div class="inner">
+		<span class="kicker reveal">You typed</span>
+		<span class="big reveal" style="--d:.1s" data-count="{{ u.totalWords }}">{{ u.totalWords }}</span>
+		<span class="unit reveal" style="--d:.2s">words of actual prose.</span>
+		<div class="grid">
+			<div class="card reveal" style="--d:.3s; --r:-2deg"><span class="label">Reading time</span><span class="val"><span data-count="{{ u.readingHours }}" data-decimals="1">{{ u.readingHours }}</span> hrs</span><p>to read it all, non-stop. Bring snacks.</p></div>
+			<div class="card reveal" style="--d:.4s; --r:1.5deg"><span class="label">Average post</span><span class="val" data-count="{{ u.avgWords }}">{{ u.avgWords }}</span><p>words. Just the right size for a coffee break.</p></div>
+			<div class="card reveal" style="--d:.5s; --r:-1deg"><span class="label">Novel-o-meter</span><span class="val"><span data-count="{{ u.novels }}" data-decimals="1">{{ u.novels }}</span> 📚</span><p>novels' worth of words (and that's not counting code).</p></div>
+		</div>
+	</div>
+</section>
+
+<!-- 4 · Code -->
+<section class="slide s-code" data-title="Code">
+	<div class="codebg" aria-hidden="true">{% for i in (1..40) %}const cat = await fetch('/api/cats'); if(demo.works) { blog(demo); } else { blog('why it broke'); } {% endfor %}</div>
+	<div class="inner">
+		<span class="kicker reveal">You shipped</span>
+		<span class="big reveal" style="--d:.1s" data-count="{{ u.codeLines }}">{{ u.codeLines }}</span>
+		<span class="unit reveal" style="--d:.2s">lines of code across <span class="num" data-count="{{ u.codeBlocks }}">{{ u.codeBlocks }}</span> code blocks.</span>
+		<h2 class="reveal" style="--d:.3s; font-size:clamp(26px,4vw,44px); margin-bottom:6px">Your top genres</h2>
+		<div class="bars">
+			{%- assign colors = "var(--lime),var(--pink),var(--yellow),var(--teal),var(--orange)" | split: "," -%}
+			{%- for l in u.topLangs -%}
+			<div class="bar reveal" style="--d:{{ forloop.index | times: 0.1 | plus: 0.3 }}s">
+				<span>{{ l.name }}</span>
+				<div class="track"><div class="fill" style="--w:{{ l.pct }}%; background:{{ colors[forloop.index0] }}; --d:{{ forloop.index | times: 0.12 | plus: 0.4 }}s"></div></div>
+				<span>{{ l.pct }}%</span>
+			</div>
+			{%- endfor -%}
+		</div>
+	</div>
+</section>
+
+<!-- 5 · Top tags -->
+<section class="slide s-tags" data-title="Top tags">
+	<div class="inner">
+		<span class="kicker reveal">Your top artists</span>
+		<h2 class="reveal" style="--d:.1s">The tags on repeat</h2>
+		<ol class="toplist">
+			{%- for t in u.topTags -%}
+			<li class="reveal" style="--d:{{ forloop.index | times: 0.12 | plus: 0.15 }}s"><span class="rank">#{{ forloop.index }}</span><span>{{ t.name }}</span><span class="cnt">{{ t.value }} posts</span></li>
+			{%- endfor -%}
+		</ol>
+		<p class="lede reveal" style="--d:.9s; margin-top:24px">{{ u.topTags[0].name | capitalize }} showed up in <span class="num">{{ u.topTags[0].value }}</span> of your <span class="num">{{ u.total }}</span> posts. That's a whole lot of curly braces.</p>
+	</div>
+</section>
+
+<!-- 6 · Months -->
+<section class="slide s-months" data-title="Months">
+	<div class="inner">
+		<span class="kicker reveal">Month by month</span>
+		<h2 class="reveal" style="--d:.1s">Peak season: {{ u.busiestMonths | join: " & " }}</h2>
+		<div class="cols" role="img" aria-label="Posts per month: {% for m in u.months %}{{ m.name }} {{ m.value }}{% unless forloop.last %}, {% endunless %}{% endfor %}">
+			{%- for m in u.months -%}
+			<div class="col{% if m.value == u.busiestMonth.value %} peak{% endif %}{% if m.partial %} partial{% endif %}">
+				<span class="v">{{ m.value }}</span>
+				<div class="stick" style="--h:{{ m.pct }}%; --d:{{ forloop.index | times: 0.06 }}s"></div>
+				<span class="m">{{ m.name }}{% if m.partial %}*{% endif %}</span>
+			</div>
+			{%- endfor -%}
+		</div>
+		<p class="lede reveal" style="--d:.5s">You hit <span class="num">{{ u.busiestMonth.value }}</span> posts in your busiest month{% if u.busiestMonths.size > 1 %}s{% endif %}. {{ u.quietestMonth.name }} was the chill month with just <span class="num">{{ u.quietestMonth.value }}</span>. Even bloggers need a summer break.{% for m in u.months %}{% if m.partial %} <small>(*{{ m.name }} is still in progress.)</small>{% endif %}{% endfor %}</p>
+	</div>
+</section>
+
+<!-- 7 · Days -->
+<section class="slide s-days" data-title="Days">
+	<div class="inner">
+		<span class="kicker reveal">Your favorite day to hit publish</span>
+		<h2 class="reveal" style="--d:.1s">{{ u.topDays | join: " & " }}{% if u.topDays.size > 1 %} (it's a tie!){% endif %}</h2>
+		<div class="dots">
+			{%- for d in u.days -%}
+			<div class="day{% if d.value == u.topDay.value %} top{% endif %}">
+				<div class="ring" style="--p:{{ d.pct | divided_by: 100.0 }}; --d:{{ forloop.index | times: 0.08 }}s">{{ d.value }}</div>
+				<div class="dn">{{ d.short }}</div>
+			</div>
+			{%- endfor -%}
+		</div>
+		<p class="lede reveal" style="--d:.5s"><span class="num">{{ u.weekendPosts }}</span> posts ({{ u.weekendPct }}%) went out on a weekend. Weekends are just weekdays with fewer meetings, right?</p>
+	</div>
+</section>
+
+<!-- 8 · Word cloud -->
+<section class="slide s-cloud" data-title="Words you love">
+	<div class="inner">
+		<span class="kicker reveal">Your most-played words</span>
+		<h2 class="reveal" style="--d:.1s">You couldn't stop saying…</h2>
+		<div class="cloud">
+			{%- assign cbg = "var(--lime),var(--pink),var(--yellow),var(--teal),var(--orange),#fff,var(--lime),var(--pink),var(--yellow),var(--teal)" | split: "," -%}
+			{%- assign maxw = u.topWords[0].value -%}
+			{%- for w in u.topWords -%}
+			{%- assign size = w.value | times: 1.0 | divided_by: maxw | times: 44 | plus: 18 | round -%}
+			<span class="reveal" style="--d:{{ forloop.index | times: 0.06 | plus: 0.15 }}s; --r:{% cycle '-3deg','2deg','-1deg','3deg','0deg' %}; font-size:{{ size }}px; background:{{ cbg[forloop.index0] }}">{{ w.name }}<small>{{ w.value }}</small></span>
+			{%- endfor -%}
+		</div>
+		<div class="mentions">
+			{%- for m in u.mentions -%}
+			<div class="mention reveal" style="--d:{{ forloop.index | times: 0.06 | plus: 0.6 }}s"><span>{{ m.emoji }} {{ m.name }}</span><b data-count="{{ m.value }}">{{ m.value }}</b><span>mentions</span></div>
+			{%- endfor -%}
+		</div>
+	</div>
+</section>
+
+<!-- 9 · Records -->
+<section class="slide s-records" data-title="Records">
+	<div class="inner">
+		<span class="kicker reveal">The record books</span>
+		<h2 class="reveal" style="--d:.1s">Personal bests</h2>
+		<div class="grid">
+			<div class="card reveal" style="--d:.2s"><span class="label">🏔️ Longest post</span><span class="val" data-count="{{ u.longest.words }}">{{ u.longest.words }}</span><p>words in <a href="{{ u.longest.url }}">{{ u.longest.title | escape }}</a> ({{ u.longest.date }})</p></div>
+			<div class="card reveal" style="--d:.3s"><span class="label">⚡ Shortest post</span><span class="val" data-count="{{ u.shortest.words }}">{{ u.shortest.words }}</span><p>words in <a href="{{ u.shortest.url }}">{{ u.shortest.title | escape }}</a>. Short and sweet.</p></div>
+			<div class="card reveal" style="--d:.4s"><span class="label">💻 Most code</span><span class="val" data-count="{{ u.mostCode.codeLines }}">{{ u.mostCode.codeLines }}</span><p>lines of code in <a href="{{ u.mostCode.url }}">{{ u.mostCode.title | escape }}</a></p></div>
+			<div class="card reveal" style="--d:.5s"><span class="label">❗ Most excited</span><span class="val" data-count="{{ u.mostBangs.bangs }}">{{ u.mostBangs.bangs }}</span><p>exclamation marks in <a href="{{ u.mostBangs.url }}">{{ u.mostBangs.title | escape }}</a>!</p></div>
+		</div>
+		<p class="lede reveal" style="--d:.7s; margin-top:26px">Across the year: <span class="num">{{ u.bangs }}</span> exclamation marks and <span class="num">{{ u.questions }}</span> question marks. Curious <em>and</em> enthusiastic?!</p>
+	</div>
+</section>
+
+<!-- 10 · Rhythm -->
+<section class="slide s-rhythm" data-title="Rhythm">
+	<div class="inner">
+		<span class="kicker reveal">Your blogging rhythm</span>
+		<h2 class="reveal" style="--d:.1s">On a roll</h2>
+		<div class="grid">
+			<div class="card reveal" style="--d:.2s; --r:-2deg"><span class="label">🔥 Longest streak</span><span class="val"><span data-count="{{ u.bestStreak }}">{{ u.bestStreak }}</span> days</span><p>in a row with a new post, ending {{ u.streakEnd.date }}.</p></div>
+			<div class="card reveal" style="--d:.3s; --r:1deg"><span class="label">🚀 Biggest week</span><span class="val"><span data-count="{{ u.bestWeek.value }}">{{ u.bestWeek.value }}</span> posts</span><p>in seven days, starting {{ u.bestWeek.start.date }}.</p></div>
+			<div class="card reveal" style="--d:.4s; --r:-1deg"><span class="label">😴 Longest silence</span><span class="val"><span data-count="{{ u.longestGap.days }}">{{ u.longestGap.days }}</span> days</span><p>between {{ u.longestGap.from.date }} and {{ u.longestGap.to.date }}. We missed you.</p></div>
+		</div>
+	</div>
+</section>
+
+<!-- 11 · Links -->
+<section class="slide s-links" data-title="Links">
+	<div class="inner">
+		<span class="kicker reveal">Your podcast era</span>
+		<div class="chain reveal" style="--d:.05s" aria-hidden="true">🔗🔗🔗🔗🔗</div>
+		<h2 class="reveal" style="--d:.1s"><span data-count="{{ u.linkPosts }}">{{ u.linkPosts }}</span> episodes of Links For You</h2>
+		<p class="lede reveal" style="--d:.2s">Curated links for curated friends. Your recurring series was your most reliable show.</p>
+		<div class="grid">
+			<div class="card reveal" style="--d:.3s; --r:-1.5deg"><span class="label">Links curated</span><span class="val" data-count="{{ u.linkPostLinks }}">{{ u.linkPostLinks }}</span><p>shared in Links For You posts alone.</p></div>
+			<div class="card reveal" style="--d:.4s; --r:1.5deg"><span class="label">Outbound links</span><span class="val" data-count="{{ u.links }}">{{ u.links }}</span><p>sent readers somewhere else on the web, all year.</p></div>
+			<div class="card reveal" style="--d:.5s; --r:-1deg"><span class="label">Images</span><span class="val" data-count="{{ u.images }}">{{ u.images }}</span><p>screenshots, memes, and the occasional cat.</p></div>
+		</div>
+	</div>
+</section>
+
+{%- if u.plotTwist -%}
+<!-- 12 · Plot twist -->
+<section class="slide s-twist" data-title="Plot twist">
+	<div class="inner">
+		<span class="kicker reveal">Plot twist of the year</span>
+		<h2 class="reveal" style="--d:.1s">From "hire me" to "hired"</h2>
+		<div class="timeline">
+			<div class="card reveal" style="--d:.2s"><span class="label">{{ u.plotTwist.hunt.date }}</span><p style="font-size:20px; margin-top:8px"><a href="{{ u.plotTwist.hunt.url }}">{{ u.plotTwist.hunt.title | escape }}</a></p></div>
+			<div class="mid reveal" style="--d:.35s"><b data-count="{{ u.plotTwist.days }}">{{ u.plotTwist.days }}</b>days later</div>
+			<div class="card reveal" style="--d:.5s"><span class="label">{{ u.plotTwist.hired.date }}</span><p style="font-size:20px; margin-top:8px"><a href="{{ u.plotTwist.hired.url }}">{{ u.plotTwist.hired.title | escape }}</a></p></div>
+		</div>
+		<p class="lede reveal" style="--d:.65s; margin-top:30px">And you still found time to publish <span class="num">{{ u.plotTwist.postsBetween }}</span> posts in between. Job hunting? More like demo hunting.</p>
+	</div>
+</section>
+{%- endif -%}
+
+<!-- 13 · AI -->
+<section class="slide s-ai" data-title="AI">
+	<div class="inner">
+		<span class="kicker reveal">The AI-o-meter</span>
+		<span class="big reveal" style="--d:.1s"><span data-count="{{ u.aiPct }}">{{ u.aiPct }}</span>%</span>
+		<span class="unit reveal" style="--d:.2s">of your posts were tagged generative AI.</span>
+		<div class="meter reveal" style="--d:.3s"><i style="--w:{{ u.aiPct }}%"></i></div>
+		<p class="lede reveal" style="--d:.4s">That's <span class="num">{{ u.aiPosts }}</span> posts poking at models, on-device APIs, and agents. You typed "AI" <span class="num">{{ u.mentions[0].value }}</span> times. The robots have noticed.</p>
+	</div>
+</section>
+
+<!-- 14 · Persona -->
+<section class="slide s-persona" data-title="Persona">
+	<div class="inner">
+		<span class="kicker reveal">Your {{ u.year }} blogging persona</span>
+		<div class="badge reveal" style="--d:.15s"><div><strong>{{ u.persona.name }}</strong></div></div>
+		<p class="lede reveal" style="--d:.3s">{{ u.persona.blurb }}</p>
+	</div>
+</section>
+
+<!-- 15 · Summary -->
+<section class="slide s-summary" data-title="Summary">
+	<div class="inner">
+		<div class="summary reveal">
+			<header><b>{{ site.title }}</b><span>{{ u.year }} UNWRAPPED</span></header>
+			<div class="sum-grid">
+				<div><span>Top tags</span><ol>{% for t in u.topTags limit:5 %}<li>{{ t.name }}</li>{% endfor %}</ol></div>
+				<div><span>Top languages</span><ol>{% for l in u.topLangs limit:5 %}<li>{{ l.name }}</li>{% endfor %}</ol></div>
+				<div><span>Posts</span><b>{{ u.total }}</b></div>
+				<div><span>Words</span><b class="fmt">{{ u.totalWords }}</b></div>
+				<div><span>Lines of code</span><b class="fmt">{{ u.codeLines }}</b></div>
+				<div><span>Persona</span><b>{{ u.persona.name }}</b></div>
+			</div>
+		</div>
+		<div class="actions reveal" style="--d:.2s">
+			<a class="btn" href="/">Read the blog</a>
+			<button class="btn alt" type="button" data-restart>Unwrap again ↺</button>
+		</div>
+	</div>
+</section>
+
+</main>
+
+<script>
+(() => {
+	const slides = [...document.querySelectorAll('.slide')];
+	const progress = document.querySelector('.progress');
+	const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+	const fmt = (n, dec) => Number(n).toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+
+	document.querySelectorAll('.fmt').forEach(el => el.textContent = fmt(el.textContent, 0));
+	document.querySelectorAll('[data-count]').forEach(el => el.textContent = fmt(el.dataset.count, +(el.dataset.decimals || 0)));
+
+	slides.forEach((s, i) => {
+		const b = document.createElement('button');
+		b.type = 'button';
+		b.innerHTML = `<span>Go to slide ${i + 1}: ${s.dataset.title}</span>`;
+		b.addEventListener('click', () => s.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }));
+		progress.appendChild(b);
+	});
+	const bars = [...progress.children];
+
+	const countUp = el => {
+		if (reduce || el.dataset.done) return;
+		el.dataset.done = 1;
+		const target = parseFloat(el.dataset.count);
+		const dec = +(el.dataset.decimals || 0);
+		const dur = 1400;
+		const start = performance.now();
+		const tick = now => {
+			const t = Math.min(1, (now - start) / dur);
+			const eased = 1 - Math.pow(1 - t, 4);
+			el.textContent = fmt(target * eased, dec);
+			if (t < 1) requestAnimationFrame(tick);
+		};
+		requestAnimationFrame(tick);
+	};
+
+	let current = 0;
+	const io = new IntersectionObserver(entries => {
+		entries.forEach(e => {
+			if (!e.isIntersecting) return;
+			const s = e.target;
+			s.classList.add('in');
+			current = slides.indexOf(s);
+			bars.forEach((b, i) => b.classList.toggle('done', i <= current));
+			s.querySelectorAll('[data-count]').forEach(countUp);
+		});
+	}, { threshold: 0.45 });
+	slides.forEach(s => io.observe(s));
+
+	const go = dir => {
+		const next = Math.max(0, Math.min(slides.length - 1, current + dir));
+		slides[next].scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+	};
+	document.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => go(+b.dataset.go)));
+	document.addEventListener('keydown', e => {
+		if (['ArrowDown', 'ArrowRight', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); go(1); }
+		if (['ArrowUp', 'ArrowLeft', 'PageUp'].includes(e.key)) { e.preventDefault(); go(-1); }
+	});
+	document.querySelector('[data-restart]').addEventListener('click', () => {
+		slides.forEach(s => {
+			s.classList.remove('in');
+			s.querySelectorAll('[data-count]').forEach(el => delete el.dataset.done);
+		});
+		slides[0].scrollIntoView({ behavior: 'auto' });
+		requestAnimationFrame(() => slides[0].classList.add('in'));
+	});
+})();
+</script>
+</body>
+</html>
