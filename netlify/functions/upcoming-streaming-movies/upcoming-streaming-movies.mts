@@ -21,7 +21,6 @@ async function sendEmail(body:string) {
     form.append('from', 'Mailgun Sandbox <postmaster@raymondcamden.mailgun.org>');
     form.append('to', 'Raymond Camden <raymondcamden@gmail.com>');
     form.append('subject', 'Upcoming Streaming Releases');
-    //form.append('text', body);
     form.append('html', body);
 
     let req = await fetch('https://api.mailgun.net/v3/raymondcamden.mailgun.org/messages', {
@@ -31,7 +30,6 @@ async function sendEmail(body:string) {
         },
         body: form
     });
-    console.log('req?', req.ok);
 
     if(!req.ok) {
         throw new Error(`Mailgun error ${req.status}: ${await req.text()}`);

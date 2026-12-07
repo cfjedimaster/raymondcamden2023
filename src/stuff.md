@@ -10,6 +10,7 @@ Over the years, I've built many websites, tools, bots, utilities, and while I've
 
 As an avid gamer, I've enjoyed building my own web-based games over the years. Here are a few recent examples.
 
+* [Global Thermonuclear War](https://labs.google.com/pillowfort/title/2b3e542c-473c-4068-9417-2c635c8a1cc2) - War!
 * [NAGEL // GRID '84](https://cfjedimaster.github.io/webdemos/lightcycle1980/) - a remix of the classic Tron lightcycle game.
 * [Chronicles of the Triad](https://cfjedimaster.github.io/GenericUltimaClone/) - a game based on Ultima 3/Bard's Tale. This is still in development and the name is definitely changing.
 * [My Little Mortal Combat](https://cfjedimaster.github.io/webdemos/my_little_mortal_combat/) - Exactly how it sounds.
