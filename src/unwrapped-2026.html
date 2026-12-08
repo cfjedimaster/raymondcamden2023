@@ -1,0 +1,2427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026 Unwrapped | Raymond Camden</title>
+  <meta name="description" content="Raymond Camden's 2026 Unwrapped: 96 blog posts, 65,532 words, 180 git commits, 23 cat appearances, and 0 React tutorials.">
+  <style>
+    :root {
+      --bg: #08080f;
+      --bg-elev: #121220;
+      --surface: rgba(255, 255, 255, 0.045);
+      --surface-strong: rgba(255, 255, 255, 0.085);
+      --border: rgba(255, 255, 255, 0.13);
+      --border-strong: rgba(255, 255, 255, 0.24);
+      --text: #f5f5fa;
+      --text-muted: #b2b5cc;
+      --text-dim: #7f839e;
+      --accent: #c6ff4a;
+      --accent-2: #a855f7;
+      --accent-ink: #08080f;
+      --font-display: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-sm: 10px;
+      --hud-h: 64px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-display);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      color-scheme: dark;
+    }
+
+    body {
+      min-height: 100dvh;
+      overflow-x: hidden;
+    }
+
+    /* Visually hidden utility (accessible, focus-safe) */
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    .skip-link:focus-visible {
+      position: fixed;
+      top: 12px;
+      left: 12px;
+      z-index: 2000;
+      background: var(--accent);
+      color: var(--accent-ink);
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    :where(a, button, input, select, [tabindex]):focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    /* Top HUD */
+    .hud {
+      position: fixed;
+      top: 0;
+      inset-inline: 0;
+      z-index: 100;
+      background: linear-gradient(to bottom, rgba(8, 8, 15, 0.94) 65%, rgba(8, 8, 15, 0));
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 12px clamp(14px, 3vw, 28px) 10px;
+    }
+
+    .hud-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .hud-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 14px var(--accent);
+      flex-shrink: 0;
+    }
+
+    .hud-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .hud-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 36px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.06);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text);
+      transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+    }
+
+    .hud-btn:hover {
+      background: rgba(255, 255, 255, 0.13);
+      border-color: var(--border-strong);
+    }
+
+    .hud-btn[aria-pressed="true"] {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .slide-counter {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Carousel Story Progress Bar Markers */
+    .carousel-markers {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      width: 100%;
+    }
+
+    .marker-btn {
+      position: relative;
+      flex: 1 1 0;
+      min-width: 18px;
+      min-height: 24px;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      display: flex;
+      align-items: center;
+    }
+
+    .marker-btn::before {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 4px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.2);
+      transition: background-color 180ms ease, height 180ms ease;
+    }
+
+    .marker-btn:hover::before {
+      background: rgba(255, 255, 255, 0.45);
+    }
+
+    .marker-btn[data-visited="true"]::before {
+      background: rgba(255, 255, 255, 0.55);
+    }
+
+    /* Non-color-only active cue: thicker bar + glow + accent */
+    .marker-btn[aria-current="true"]::before {
+      height: 7px;
+      background: var(--accent);
+      box-shadow: 0 0 12px color-mix(in srgb, var(--accent) 70%, transparent);
+    }
+
+    /* Main Carousel Container */
+    .carousel {
+      position: relative;
+      width: 100%;
+      min-height: 100dvh;
+    }
+
+    .carousel-controls {
+      position: fixed;
+      inset-inline: clamp(8px, 2vw, 24px);
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 90;
+      display: flex;
+      justify-content: space-between;
+      pointer-events: none;
+    }
+
+    .nav-arrow {
+      pointer-events: auto;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      background: rgba(12, 12, 22, 0.78);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      transition: background-color 150ms ease, border-color 150ms ease, transform 150ms ease, opacity 150ms ease;
+    }
+
+    .nav-arrow:hover:not(:disabled) {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .nav-arrow:disabled {
+      opacity: 0.25;
+      cursor: not-allowed;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .nav-arrow:hover:not(:disabled) {
+        transform: scale(1.06);
+      }
+    }
+
+    /* Horizontal Story Track */
+    .carousel-track {
+      display: flex;
+      overflow-x: auto;
+      overflow-y: hidden;
+      scroll-snap-type: x mandatory;
+      overscroll-behavior-x: contain;
+      scrollbar-width: none;
+      touch-action: pan-x pan-y;
+    }
+
+    .carousel-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .carousel-track {
+        scroll-behavior: smooth;
+      }
+    }
+
+    /* Individual Slide */
+    .slide {
+      position: relative;
+      flex: 0 0 100%;
+      width: 100%;
+      min-height: 100dvh;
+      max-height: 100dvh;
+      overflow-y: auto;
+      scroll-snap-align: center;
+      padding: calc(var(--hud-h) + 24px) clamp(18px, 6vw, 92px) 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      isolation: isolate;
+      background:
+        radial-gradient(ellipse 68% 55% at 15% 15%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 65%),
+        radial-gradient(ellipse 60% 55% at 88% 85%, color-mix(in srgb, var(--accent-2) 18%, transparent), transparent 65%),
+        var(--bg);
+    }
+
+    /* Grid/Poster view overrides */
+    body.mode-grid .carousel-track {
+      display: block;
+      overflow: visible;
+      scroll-snap-type: none;
+    }
+
+    body.mode-grid .slide {
+      max-height: none;
+      min-height: auto;
+      padding: 64px clamp(18px, 6vw, 80px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    body.mode-grid .slide:first-child {
+      padding-top: calc(var(--hud-h) + 56px);
+    }
+
+    body.mode-grid .carousel-controls,
+    body.mode-grid .carousel-markers {
+      display: none;
+    }
+
+    /* Per-Slide Color Themes */
+    .slide[data-theme="lime"]    { --accent: #c6ff4a; --accent-2: #a855f7; }
+    .slide[data-theme="cyan"]    { --accent: #38f2d4; --accent-2: #3b82f6; }
+    .slide[data-theme="amber"]   { --accent: #ff9f43; --accent-2: #ff4d6d; }
+    .slide[data-theme="coral"]   { --accent: #ff4d6d; --accent-2: #fb923c; }
+    .slide[data-theme="cobalt"]  { --accent: #52a9ff; --accent-2: #6366f1; }
+    .slide[data-theme="cat"]     { --accent: #fbbf24; --accent-2: #f97316; }
+    .slide[data-theme="term"]    { --accent: #4ade80; --accent-2: #14b8a6; }
+    .slide[data-theme="magenta"] { --accent: #e879f9; --accent-2: #6366f1; }
+    .slide[data-theme="gold"]    { --accent: #facc15; --accent-2: #fb7185; }
+    .slide[data-theme="emerald"] { --accent: #34d399; --accent-2: #38bdf8; }
+    .slide[data-theme="finale"]  { --accent: #ffd166; --accent-2: #c6ff4a; }
+
+    .slide-inner {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    /* Typography */
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: color-mix(in srgb, var(--accent) 12%, transparent);
+      border: 1px solid color-mix(in srgb, var(--accent) 36%, transparent);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    h1.hero-title {
+      margin: 0;
+      font-size: clamp(3rem, 9vw, 6.4rem);
+      font-weight: 900;
+      letter-spacing: -0.045em;
+      line-height: 0.94;
+      color: var(--text);
+    }
+
+    h1.hero-title .accent-word {
+      color: var(--accent);
+      display: block;
+    }
+
+    h2.slide-title {
+      margin: 0;
+      font-size: clamp(1.9rem, 4.4vw, 3.25rem);
+      font-weight: 850;
+      letter-spacing: -0.03em;
+      line-height: 1.06;
+    }
+
+    h2.slide-title .hl {
+      color: var(--accent);
+    }
+
+    .lead {
+      margin: 0;
+      font-size: clamp(1rem, 1.8vw, 1.22rem);
+      color: var(--text-muted);
+      max-width: 68ch;
+    }
+
+    .snark {
+      margin: 0;
+      font-size: 0.96rem;
+      color: var(--text-muted);
+      border-left: 3px solid var(--accent);
+      padding-left: 14px;
+    }
+
+    .snark strong {
+      color: var(--text);
+    }
+
+    /* Cards & Grids */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .card.highlight {
+      background: color-mix(in srgb, var(--accent) 9%, var(--bg-elev));
+      border-color: color-mix(in srgb, var(--accent) 42%, transparent);
+    }
+
+    .stat-num {
+      font-size: clamp(2.1rem, 4.5vw, 3.3rem);
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-label {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .stat-sub {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    /* Buttons */
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 48px;
+      padding: 12px 24px;
+      border-radius: 999px;
+      border: 0;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 800;
+      font-size: 1rem;
+      letter-spacing: -0.01em;
+      transition: transform 150ms ease, filter 150ms ease;
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.08);
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .btn-primary:hover {
+        transform: translateY(-2px);
+      }
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: background-color 150ms ease, border-color 150ms ease;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: var(--accent);
+    }
+
+    /* Cover Chips */
+    .cover-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .cover-pills li {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    /* Monthly Chart */
+    .chart-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .segmented {
+      display: inline-flex;
+      padding: 4px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      gap: 4px;
+    }
+
+    .segmented button {
+      min-height: 34px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 0;
+      background: transparent;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .segmented button[aria-pressed="true"] {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .chart-scroll {
+      width: 100%;
+      overflow-x: auto;
+      scrollbar-width: thin;
+      padding-bottom: 4px;
+    }
+
+    .month-bars {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 8px;
+      align-items: end;
+      height: 168px;
+      padding: 12px 6px 2px;
+    }
+
+    .month-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      height: 100%;
+      gap: 8px;
+    }
+
+    .month-val {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .month-bar-btn {
+      width: 100%;
+      max-width: 44px;
+      min-height: 24px;
+      border-radius: 10px 10px 4px 4px;
+      border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+      background: linear-gradient(to top, color-mix(in srgb, var(--accent-2) 60%, var(--accent)), var(--accent));
+      padding: 0;
+      transition: height 320ms ease, filter 150ms ease, transform 150ms ease;
+    }
+
+    .month-bar-btn:hover,
+    .month-bar-btn[aria-pressed="true"] {
+      filter: brightness(1.18);
+      box-shadow: 0 0 18px color-mix(in srgb, var(--accent) 50%, transparent);
+    }
+
+    .month-bar-btn.is-tbd {
+      background: repeating-linear-gradient(
+        -45deg,
+        rgba(255, 255, 255, 0.08),
+        rgba(255, 255, 255, 0.08) 6px,
+        transparent 6px,
+        transparent 12px
+      );
+      border: 1px dashed var(--accent);
+    }
+
+    .month-label {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    .chart-callout {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+
+    /* Day of Week strip */
+    .dow-strip {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 8px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .dow-strip li {
+      text-align: center;
+      padding: 10px 6px;
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+    }
+
+    .dow-strip li.is-peak {
+      border-color: var(--accent);
+      background: color-mix(in srgb, var(--accent) 14%, transparent);
+    }
+
+    .dow-strip strong {
+      display: block;
+      font-size: 1.15rem;
+      color: var(--text);
+    }
+
+    .dow-strip li.is-peak strong {
+      color: var(--accent);
+    }
+
+    /* Horizontal Ranked Bars */
+    .rank-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .rank-item {
+      display: grid;
+      grid-template-columns: 32px minmax(110px, 160px) 1fr auto;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .rank-num {
+      font-family: var(--font-mono);
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .rank-name {
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .rank-bar-bg {
+      height: 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.09);
+      overflow: hidden;
+    }
+
+    .rank-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(to right, var(--accent-2), var(--accent));
+    }
+
+    .rank-count {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+      min-width: 78px;
+      text-align: right;
+    }
+
+    /* Timeline (TypeScript Arc) */
+    .timeline {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .timeline li {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .timeline-date {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .timeline-title {
+      font-weight: 700;
+      font-size: 0.96rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .timeline-title:hover {
+      text-decoration: underline;
+      color: var(--accent);
+    }
+
+    /* Terminal Box (Git Therapy) */
+    .terminal {
+      background: #060908;
+      border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      font-family: var(--font-mono);
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.5);
+    }
+
+    .terminal-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 16px;
+      background: rgba(255, 255, 255, 0.05);
+      border-bottom: 1px solid var(--border);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .term-dots {
+      display: inline-flex;
+      gap: 6px;
+    }
+
+    .term-dots span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    .term-dots span:nth-child(1) { background: #ff5f56; }
+    .term-dots span:nth-child(2) { background: #ffbd2e; }
+    .term-dots span:nth-child(3) { background: #27c93f; }
+
+    .terminal-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.88rem;
+    }
+
+    .commit-line {
+      display: grid;
+      grid-template-columns: 96px 1fr auto;
+      gap: 12px;
+      align-items: baseline;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed rgba(255, 255, 255, 0.08);
+    }
+
+    .commit-line:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .commit-date {
+      color: var(--accent);
+      font-size: 0.78rem;
+    }
+
+    .commit-msg {
+      color: #f3f7f4;
+    }
+
+    .commit-tag {
+      font-size: 0.7rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--accent) 16%, transparent);
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .roulette-output {
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: color-mix(in srgb, var(--accent) 10%, #060908);
+      border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+      font-family: var(--font-mono);
+      font-size: 0.92rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    /* Cat Stamp Area */
+    .cat-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .cat-badges li {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: rgba(251, 191, 36, 0.11);
+      border: 1px solid rgba(251, 191, 36, 0.34);
+      color: #fde68a;
+    }
+
+    .paw-stage {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .paw-counter {
+      font-family: var(--font-mono);
+      font-size: 0.9rem;
+      color: var(--accent);
+    }
+
+    /* 24-Year History Bar Chart */
+    .history-bars {
+      display: grid;
+      grid-template-columns: repeat(24, minmax(0, 1fr));
+      gap: 4px;
+      align-items: end;
+      height: 210px;
+      padding: 14px 6px 0;
+    }
+
+    .year-col {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .year-bar-btn {
+      width: 100%;
+      min-height: 24px;
+      border: 0;
+      border-radius: 6px 6px 2px 2px;
+      background: rgba(255, 255, 255, 0.22);
+      padding: 0;
+      transition: background-color 150ms ease, transform 150ms ease;
+    }
+
+    .year-bar-btn:hover,
+    .year-bar-btn[aria-pressed="true"] {
+      background: var(--accent);
+    }
+
+    .year-bar-btn.is-current {
+      background: linear-gradient(to top, var(--accent-2), var(--accent));
+      box-shadow: 0 0 14px color-mix(in srgb, var(--accent) 55%, transparent);
+    }
+
+    .year-bar-btn.is-peak {
+      background: #ffd166;
+    }
+
+    .year-lbl {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      color: var(--text-dim);
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+    }
+
+    /* DCC Achievement Finale Card */
+    .achievement-box {
+      position: relative;
+      border-radius: var(--radius-lg);
+      padding: clamp(22px, 3.5vw, 34px);
+      background:
+        linear-gradient(135deg, rgba(255, 209, 102, 0.14), rgba(198, 255, 74, 0.08) 55%, rgba(168, 85, 247, 0.14));
+      border: 2px solid var(--accent);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .achievement-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 0.84rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .achievement-title {
+      margin: 0;
+      font-size: clamp(1.7rem, 3.8vw, 2.7rem);
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      color: #ffffff;
+    }
+
+    .achievement-reward {
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: rgba(8, 8, 15, 0.65);
+      border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+      font-size: 0.94rem;
+    }
+
+    .achievement-reward strong {
+      color: var(--accent);
+      font-family: var(--font-mono);
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .spin-card {
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* Native Modal Dialog for All 96 Posts Explorer */
+    dialog.explorer-dialog {
+      width: min(860px, calc(100vw - 24px));
+      max-height: min(84dvh, 760px);
+      padding: 0;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      background: #10101c;
+      color: var(--text);
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.75);
+      overflow: hidden;
+    }
+
+    dialog.explorer-dialog::backdrop {
+      background: rgba(4, 4, 10, 0.78);
+      backdrop-filter: blur(6px);
+    }
+
+    .dialog-shell {
+      display: flex;
+      flex-direction: column;
+      max-height: min(84dvh, 760px);
+    }
+
+    .dialog-head {
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .dialog-head h2 {
+      margin: 0;
+      font-size: 1.25rem;
+    }
+
+    .dialog-filters {
+      padding: 14px 22px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .dialog-filters label {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .dialog-filters input,
+    .dialog-filters select {
+      min-height: 38px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: #18182a;
+      color: var(--text);
+      font: inherit;
+      font-size: 0.9rem;
+    }
+
+    .dialog-filters input {
+      flex: 1 1 220px;
+    }
+
+    .post-list {
+      list-style: none;
+      margin: 0;
+      padding: 12px 22px 22px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .post-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 14px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .post-list a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .post-list a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .post-meta {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    /* Confetti canvas */
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 300;
+    }
+
+    /* Subtle entrance motion only when user has no reduced-motion preference */
+    @media (prefers-reduced-motion: no-preference) {
+      .slide.is-active .slide-inner > * {
+        animation: riseIn 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+      .slide.is-active .slide-inner > *:nth-child(2) { animation-delay: 50ms; }
+      .slide.is-active .slide-inner > *:nth-child(3) { animation-delay: 100ms; }
+      .slide.is-active .slide-inner > *:nth-child(4) { animation-delay: 150ms; }
+      .slide.is-active .slide-inner > *:nth-child(5) { animation-delay: 200ms; }
+
+      @keyframes riseIn {
+        from {
+          opacity: 0;
+          transform: translateY(14px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    }
+
+    /* Toast feedback */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 400;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      font-size: 0.88rem;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .toast[hidden] {
+      display: none;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 900px) {
+      .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .hud {
+        background: rgba(8, 8, 15, 0.95);
+        border-bottom: 1px solid var(--border);
+        padding: 10px 14px 8px;
+      }
+      .hud-btn {
+        min-height: 32px;
+        padding: 4px 10px;
+        font-size: 0.76rem;
+      }
+      .carousel-controls {
+        top: auto;
+        bottom: 0;
+        transform: none;
+        inset-inline: 0;
+        padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+        background: linear-gradient(to top, rgba(8, 8, 15, 0.98) 72%, rgba(8, 8, 15, 0));
+      }
+      .nav-arrow {
+        width: 44px;
+        height: 44px;
+      }
+      .slide {
+        padding: calc(var(--hud-h) + 22px) 16px 96px;
+        justify-content: flex-start;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .grid-2, .grid-3, .grid-4, .timeline {
+        grid-template-columns: 1fr;
+      }
+      .rank-item {
+        grid-template-columns: 26px 1fr auto;
+      }
+      .rank-bar-bg {
+        grid-column: 1 / -1;
+      }
+      .commit-line {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+      .month-bars {
+        min-width: 520px;
+        gap: 6px;
+        height: 160px;
+      }
+      .history-bars {
+        min-width: 520px;
+        gap: 4px;
+        height: 165px;
+      }
+      .dow-strip {
+        gap: 4px;
+      }
+      .dow-strip li {
+        padding: 8px 2px;
+        font-size: 0.72rem;
+      }
+    }
+
+    @media print {
+      .hud, .carousel-controls, #confetti-canvas, .btn-ghost, .btn-primary {
+        display: none !important;
+      }
+      .carousel-track {
+        display: block !important;
+        overflow: visible !important;
+      }
+      .slide {
+        max-height: none !important;
+        min-height: auto !important;
+        page-break-after: always;
+        background: #0b0a14 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#unwrapped-main" class="skip-link visually-hidden">Skip to 2026 Unwrapped</a>
+
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <header class="hud">
+    <div class="hud-inner">
+      <div class="hud-top">
+        <div class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>raymondcamden.com // 2026 Unwrapped</span>
+        </div>
+        <div class="hud-actions">
+          <span class="slide-counter" id="slide-counter" aria-hidden="true">01 / 11</span>
+          <button type="button" class="hud-btn" id="btn-autoplay">Autoplay</button>
+          <button type="button" class="hud-btn" id="btn-view-mode" aria-pressed="false">All-in-One View</button>
+          <button type="button" class="hud-btn" id="btn-explorer">Browse 96 Posts</button>
+        </div>
+      </div>
+      <nav class="carousel-markers" id="carousel-markers" aria-label="Choose a slide"></nav>
+    </div>
+  </header>
+
+  <main id="unwrapped-main" tabindex="-1">
+    <section class="carousel" aria-roledescription="carousel" aria-label="Raymond Camden 2026 Unwrapped">
+      <div class="carousel-controls">
+        <button type="button" class="nav-arrow" data-direction="previous" aria-label="Previous slide">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <button type="button" class="nav-arrow" data-direction="next" aria-label="Next slide">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+
+      <div class="carousel-track" id="carousel-track" tabindex="0" role="group" aria-label="2026 Unwrapped slides">
+
+        <!-- SLIDE 1: COVER -->
+        <article class="slide is-active" data-theme="lime" role="group" aria-roledescription="slide" aria-label="1 of 11" data-marker-name="Slide 1: 2026 Unwrapped Cover">
+          <div class="slide-inner">
+            <span class="kicker">Jan 2 – Nov 30, 2026 &bull; Still Counting</span>
+            <h1 class="hero-title">
+              2026
+              <span class="accent-word">UNWRAPPED</span>
+            </h1>
+            <p class="lead">
+              Another year of shipping vanilla web demos, wiring AI into browsers, migrating Mastodon bots, putting up Christmas lights on November 2nd, and stubbornly refusing to touch React.
+            </p>
+            <ul class="cover-pills" aria-label="2026 highlights">
+              <li>96 blog posts</li>
+              <li>65,532 words</li>
+              <li>9,522 lines of code</li>
+              <li>180 git commits</li>
+              <li>0 React tutorials</li>
+            </ul>
+            <div class="cta-row">
+              <button type="button" class="btn-primary" id="btn-start">
+                Unwrap Your Year
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+              <button type="button" class="btn-ghost" id="btn-cover-grid">View Everything at Once</button>
+            </div>
+            <p class="stat-sub">Tip: Swipe, scroll horizontally, click the top bars, or use your <kbd>&larr;</kbd> <kbd>&rarr;</kbd> arrow keys.</p>
+          </div>
+        </article>
+
+        <!-- SLIDE 2: BY THE NUMBERS -->
+        <article class="slide" data-theme="cyan" role="group" aria-roledescription="slide" aria-label="2 of 11" data-marker-name="Slide 2: By The Numbers">
+          <div class="slide-inner">
+            <span class="kicker">Chapter 01 &bull; Volume Check</span>
+            <h2 class="slide-title">You wrote a whole <span class="hl">novel</span>.</h2>
+            <p class="lead">
+              Between January 2 and November 30, you published almost two posts a week and pushed your 24-year archive to <strong>6,825 total posts</strong>.
+            </p>
+            <div class="grid-4">
+              <div class="card highlight">
+                <span class="stat-label">Posts Published</span>
+                <span class="stat-num" data-count="96">96</span>
+                <p class="stat-sub">Avg 683 words per post. December still wide open.</p>
+              </div>
+              <div class="card">
+                <span class="stat-label">Words Typed</span>
+                <span class="stat-num" data-count="65532">65,532</span>
+                <p class="stat-sub">~4 hrs 51 mins of nonstop reading. Roughly <em>The Great Gatsby</em> + half a sequel.</p>
+              </div>
+              <div class="card">
+                <span class="stat-label">Code Lines</span>
+                <span class="stat-num" data-count="9522">9,522</span>
+                <p class="stat-sub">Across 335 code blocks: 169 JS, 58 HTML, 19 JSON, 13 TS, 11 Python.</p>
+              </div>
+              <div class="card">
+                <span class="stat-label">Images Embedded</span>
+                <span class="stat-num" data-count="113">113</span>
+                <p class="stat-sub">Screenshots, cat banners, and Unsplash credits aplenty.</p>
+              </div>
+            </div>
+            <p class="snark">
+              <strong>Longest radio silence:</strong> 12 days (Sep 6 &rarr; Sep 18). You came back from that break with a dramatic confession: <em>"It's only a decade late, I'll learn TypeScript!"</em>
+            </p>
+          </div>
+        </article>
+
+        <!-- SLIDE 3: CADENCE & MONTHLY CHART -->
+        <article class="slide" data-theme="amber" role="group" aria-roledescription="slide" aria-label="3 of 11" data-marker-name="Slide 3: Your Year in Rhythm">
+          <div class="slide-inner">
+            <span class="kicker">Chapter 02 &bull; The Cadence</span>
+            <div class="chart-header">
+              <h2 class="slide-title">Your year in <span class="hl">rhythm</span>.</h2>
+              <div class="segmented" role="group" aria-label="Chart metric">
+                <button type="button" id="metric-posts" aria-pressed="true">Posts</button>
+                <button type="button" id="metric-words" aria-pressed="false">Words</button>
+              </div>
+            </div>
+            <div class="card">
+              <div class="chart-scroll">
+                <div class="month-bars" id="month-bars" role="group" aria-label="2026 monthly publishing activity"></div>
+              </div>
+              <div class="chart-callout" id="month-callout">
+                <span><strong>July</strong> was your wordiest month: <strong>10,501 words</strong> across 10 posts (1,050 words/post!).</span>
+                <span class="stat-label">Click any month bar to inspect</span>
+              </div>
+            </div>
+            <div class="grid-2">
+              <div class="card">
+                <span class="stat-label">Posts by Day of Week</span>
+                <ul class="dow-strip" aria-label="Posts published per day of week">
+                  <li>Sun<strong>16</strong></li>
+                  <li>Mon<strong>15</strong></li>
+                  <li>Tue<strong>15</strong></li>
+                  <li class="is-peak">Wed<strong>17</strong></li>
+                  <li>Thu<strong>7</strong></li>
+                  <li>Fri<strong>13</strong></li>
+                  <li>Sat<strong>13</strong></li>
+                </ul>
+                <p class="stat-sub">Wednesdays ruled (17). Sundays were powered by <em>Links For You</em> (16). Thursdays? Apparently your day off (7).</p>
+              </div>
+              <div class="card">
+                <span class="stat-label">Hot Streaks</span>
+                <p class="stat-sub"><strong>4-day daily streak (Jul 5–8):</strong> Links For You &rarr; New Role &rarr; Cursor Perf Review &rarr; Repeatable Skill.</p>
+                <p class="stat-sub"><strong>Busiest 7-day burst (May 13–19):</strong> 5 posts in a single week — song finder, message panels, weather charts, links, and your first AI blog skill.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SLIDE 4: TOP OBSESSIONS -->
+        <article class="slide" data-theme="coral" role="group" aria-roledescription="slide" aria-label="4 of 11" data-marker-name="Slide 4: Top Obsessions">
+          <div class="slide-inner">
+            <span class="kicker">Chapter 03 &bull; Top Obsessions</span>
+            <h2 class="slide-title">JavaScript, AI, and <span class="hl">zero React</span>.</h2>
+            <p class="lead">
+              Half of your entire year was tagged JavaScript, AI showed up <strong>192 times</strong> across 44 posts, and you curated <strong>18 editions</strong> of <em>Links For You</em> (141+ links shared!).
+            </p>
+            <div class="card">
+              <ol class="rank-list" aria-label="Top blog tags of 2026">
+                <li class="rank-item">
+                  <span class="rank-num">#1</span>
+                  <span class="rank-name">JavaScript</span>
+                  <div class="rank-bar-bg" aria-hidden="true"><div class="rank-bar-fill" style="width:100%"></div></div>
+                  <span class="rank-count">48 posts</span>
+                </li>
+                <li class="rank-item">
+                  <span class="rank-num">#2</span>
+                  <span class="rank-name">Generative &amp; Built-in AI</span>
+                  <div class="rank-bar-bg" aria-hidden="true"><div class="rank-bar-fill" style="width:54%"></div></div>
+                  <span class="rank-count">26 posts</span>
+                </li>
+                <li class="rank-item">
+                  <span class="rank-num">#3</span>
+                  <span class="rank-name">Links For You</span>
+                  <div class="rank-bar-bg" aria-hidden="true"><div class="rank-bar-fill" style="width:38%"></div></div>
+                  <span class="rank-count">18 posts</span>
+                </li>
+                <li class="rank-item">
+                  <span class="rank-num">#4</span>
+                  <span class="rank-name">Astro</span>
+                  <div class="rank-bar-bg" aria-hidden="true"><div class="rank-bar-fill" style="width:19%"></div></div>
+                  <span class="rank-count">9 posts</span>
+                </li>
+                <li class="rank-item">
+                  <span class="rank-num">#5</span>
+                  <span class="rank-name">Eleventy / Python / Alpine</span>
+                  <div class="rank-bar-bg" aria-hidden="true"><div class="rank-bar-fill" style="width:11%"></div></div>
+                  <span class="rank-count">5 each</span>
+                </li>
+              </ol>
+            </div>
+            <div class="grid-3">
+              <div class="card">
+                <span class="stat-label">AI Mentions Breakdown</span>
+                <p class="stat-sub"><strong>56</strong> Chrome / On-Device AI &bull; <strong>48</strong> MCP &bull; <strong>44</strong> Gemini &bull; <strong>27</strong> Claude</p>
+              </div>
+              <div class="card">
+                <span class="stat-label">Sneaky Runner-Ups</span>
+                <p class="stat-sub"><strong>101</strong> mentions of PDFs (old habits!), <strong>77</strong> Netlify, <strong>68</strong> RSS, <strong>33</strong> Web Components.</p>
+              </div>
+              <div class="card highlight">
+                <span class="stat-label">React Tutorials Written</span>
+                <span class="stat-num">0</span>
+                <p class="stat-sub">Oct 8 quote: <em>"(no React default, woot!)"</em> Stay gold, Ray.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SLIDE 5: PLOT TWIST - TYPESCRIPT ARC -->
+        <article class="slide" data-theme="cobalt" role="group" aria-roledescription="slide" aria-label="5 of 11" data-marker-name="Slide 5: The TypeScript Plot Twist">
+          <div class="slide-inner">
+            <span class="kicker">Chapter 04 &bull; Plot Twist of the Year</span>
+            <h2 class="slide-title">Only a decade late: <span class="hl">The TypeScript Arc</span>.</h2>
+            <p class="lead">
+              After 14 years of gracefully dodging build steps, something snapped on September 18. You fired up Vite, embraced angle brackets, and dropped four TypeScript posts in 15 days.
+            </p>
+            <ol class="timeline" aria-label="September to October 2026 TypeScript posts">
+              <li>
+                <span class="timeline-date">SEP 18, 2026</span>
+                <a class="timeline-title" href="https://www.raymondcamden.com/2026/09/18/its-only-a-decade-late-ill-learn-typescript" target="_blank" rel="noopener">It's only a decade late, I'll learn TypeScript!</a>
+                <p class="stat-sub">1,319 words. Realized you missed writing code by hand.</p>
+              </li>
+              <li>
+                <span class="timeline-date">SEP 22, 2026</span>
+                <a class="timeline-title" href="https://www.raymondcamden.com/2026/09/22/a-simple-alpinejs-template-with-vite-and-typescript" target="_blank" rel="noopener">A Simple Alpine.js Template with Vite &amp; TS</a>
+                <p class="stat-sub">648 words. Naturally, the starter template rendered cats.</p>
+              </li>
+              <li>
+                <span class="timeline-date">SEP 26, 2026</span>
+                <a class="timeline-title" href="https://www.raymondcamden.com/2026/09/26/a-simple-weather-app-in-typescript" target="_blank" rel="noopener">A Simple Weather App in TypeScript</a>
+                <p class="stat-sub">1,192 words. Strongly-typed Louisiana humidity.</p>
+              </li>
+              <li>
+                <span class="timeline-date">OCT 02, 2026</span>
+                <a class="timeline-title" href="https://www.raymondcamden.com/2026/10/02/a-not-so-simple-rss-app-in-typescript" target="_blank" rel="noopener">A Not-So-Simple RSS App in TypeScript</a>
+                <p class="stat-sub">533 words. Because it's not a real Ray Camden arc without RSS.</p>
+              </li>
+            </ol>
+            <p class="snark">
+              <strong>Balance in the Force:</strong> Don't worry, you also published <strong>1 ColdFusion post</strong> on Feb 27 (<em>ColdFusion Wrappers for Bluesky and Mastodon</em>). CFML is eternal.
+            </p>
+          </div>
+        </article>
+
+        <!-- SLIDE 6: THE FELINE INDEX -->
+        <article class="slide" data-theme="cat" role="group" aria-roledescription="slide" aria-label="6 of 11" data-marker-name="Slide 6: Enterprise Cat Demo Compliance">
+          <div class="slide-inner">
+            <span class="kicker">Chapter 05 &bull; Mandatory Audit</span>
+            <h2 class="slide-title">Enterprise <span class="hl">Cat Demo</span> Compliance.</h2>
+            <p class="lead">
+              Your site bio explicitly promises "enterprise cat demos." We audited every post, code block, and banner image in 2026 to see if you kept your oath.
+            </p>
+            <div class="grid-3">
+              <div class="card highlight">
+                <span class="stat-label">Cat-Powered Posts</span>
+                <span class="stat-num" data-count="23">23</span>
+                <p class="stat-sub">Nearly 1 in 4 posts featured cats in code, prompts, or banners.</p>
+              </div>
+              <div class="card">
+                <span class="stat-label">Most Reused Banner</span>
+                <span class="stat-num" style="font-size:1.7rem">cat-stove.jpg</span>
+                <p class="stat-sub">So iconic you deployed it in both January and November.</p>
+              </div>
+              <div class="card">
+                <span class="stat-label">Bot Preserved</span>
+                <span class="stat-num" style="font-size:1.7rem">@superjoycat</span>
+                <p class="stat-sub">Rescued and ported to Netlify scheduled functions on Nov 12.</p>
+              </div>
+            </div>
+            <div class="card">
+              <span class="stat-label">Certified 2026 Feline Artifacts</span>
+              <ul class="cat-badges">
+                <li>banner: cat-singing.jpg</li>
+                <li>banner: cat-car.jpg</li>
+                <li>banner: running-cat.jpg</li>
+                <li>&lt;legend&gt;Choose a cat&lt;/legend&gt;</li>
+                <li>x-for="(cat, index) in cats"</li>
+                <li>PDF test prompt: "why are cats better than dogs?"</li>
+                <li>Cloudinary dynamic cat favicon</li>
+              </ul>
+            </div>
+            <div class="paw-stage">
+              <button type="button" class="btn-primary" id="btn-cat-stamp">Stamp Cat Approval</button>
+              <span class="paw-counter" id="paw-counter">Status: PASSED WITH PURRS (0 stamps given)</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- SLIDE 7: GIT COMMIT THERAPY -->
+        <article class="slide" data-theme="term" role="group" aria-roledescription="slide" aria-label="7 of 11" data-marker-name="Slide 7: Git Commit Therapy">
+          <div class="slide-inner">
+            <span class="kicker">Chapter 06 &bull; Unfiltered Repo History</span>
+            <h2 class="slide-title">180 commits. 68 literally called <span class="hl">new post</span>.</h2>
+            <p class="lead">
+              Conventional Commits? Never heard of her. Your 2026 git log is an emotional documentary — complete with a Moon Saga, a portrait glow-up, and November 2nd Christmas lights.
+            </p>
+            <div class="terminal">
+              <div class="terminal-bar">
+                <span class="term-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>git log --since="2026-01-01" --honest</span>
+                <span>37.8% = "new post"</span>
+              </div>
+              <div class="terminal-body">
+                <div class="commit-line">
+                  <span class="commit-date">2026-02-17</span>
+                  <span class="commit-msg">add the freaking moon to the my site &rarr; fix da moon; git push &rarr; fucking csp</span>
+                  <span class="commit-tag">The Moon Saga</span>
+                </div>
+                <div class="commit-line">
+                  <span class="commit-date">2026-03-17</span>
+                  <span class="commit-msg">new ugly pic of my ugly face &rarr; (Apr 27) nicer pic of ray</span>
+                  <span class="commit-tag">Character Growth</span>
+                </div>
+                <div class="commit-line">
+                  <span class="commit-date">2026-06-01</span>
+                  <span class="commit-msg">my commit messages are my therapy</span>
+                  <span class="commit-tag">Self-Aware</span>
+                </div>
+                <div class="commit-line">
+                  <span class="commit-date">2026-07-09</span>
+                  <span class="commit-msg">no ads, dont need the 34027 &rarr; (Jul 20) i can dev again, woot</span>
+                  <span class="commit-tag">Comeback</span>
+                </div>
+                <div class="commit-line">
+                  <span class="commit-date">2026-11-02</span>
+                  <span class="commit-msg">Add temporary Christmas lights CSS to header</span>
+                  <span class="commit-tag">Nov 2nd?!</span>
+                </div>
+                <div class="commit-line">
+                  <span class="commit-date">2026-11-06</span>
+                  <span class="commit-msg">fix sw hopefully</span>
+                  <span class="commit-tag">Universal Prayer</span>
+                </div>
+              </div>
+            </div>
+            <div class="roulette-output">
+              <span id="commit-roulette-text">Click to pull another genuine 2026 commit from the vault.</span>
+              <button type="button" class="btn-ghost" id="btn-commit-roulette">Pull Real Commit</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- SLIDE 8: SIDE-PROJECT FACTORY -->
+        <article class="slide" data-theme="magenta" role="group" aria-roledescription="slide" aria-label="8 of 11" data-marker-name="Slide 8: Side-Project Factory">
+          <div class="slide-inner">
+            <span class="kicker">Chapter 07 &bull; Chaotic Good Engineering</span>
+            <h2 class="slide-title">Things you built <span class="hl">just because</span>.</h2>
+            <p class="lead">
+              Your "Stuff" page calls it a collection of dumb ideas that were fun to build. Honestly, 2026 was peak mad-scientist shipping energy.
+            </p>
+            <div class="grid-3">
+              <div class="card highlight">
+                <span class="stat-label">Spite Engineering MVP (Nov)</span>
+                <h3 style="margin:0;font-size:1.1rem">My To Do + MS Exporter</h3>
+                <p class="stat-sub">Microsoft announced killing To Do on Nov 20. By Nov 24 you shipped an exporter AND a full offline PWA replacement.</p>
+              </div>
+              <div class="card">
+                <span class="stat-label">Best Mashup Game (Apr)</span>
+                <h3 style="margin:0;font-size:1.1rem">My Little Mortal Combat</h3>
+                <p class="stat-sub">Exactly how it sounds. Friendship is magic; fatalities are JavaScript.</p>
+              </div>
+              <div class="card">
+                <span class="stat-label">Snark Engine (Apr)</span>
+                <h3 style="margin:0;font-size:1.1rem">DCC Achievement Generator</h3>
+                <p class="stat-sub">A Dungeon Crawler Carl obsession turned into an AI-powered snark dispenser.</p>
+              </div>
+              <div class="card">
+                <span class="stat-label">Escaped the Browser (Aug–Sep)</span>
+                <h3 style="margin:0;font-size:1.1rem">LEGO Screensaver &amp; Radar Widget</h3>
+                <p class="stat-sub">Two native macOS apps: random LEGO sets and ad-free weather radar.</p>
+              </div>
+              <div class="card">
+                <span class="stat-label">Bot Exodus (Nov 12)</span>
+                <h3 style="margin:0;font-size:1.1rem">6 Bots Ported to Netlify</h3>
+                <p class="stat-sub">SuperJoyCat, Dragon Hoards, NPSBot, Rules of Acquisition, TBS Horoscope &amp; History.</p>
+              </div>
+              <div class="card">
+                <span class="stat-label">Peak Weirdness</span>
+                <h3 style="margin:0;font-size:1.1rem">Grues, Vegas &amp; Unicorns</h3>
+                <p class="stat-sub">Pitted AI against a Grue, tested GenAI in Vegas, checked movie post-credits, and built a Unicorn TinyJS app.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SLIDE 9: TROPHY CASE & SPEAKING -->
+        <article class="slide" data-theme="gold" role="group" aria-roledescription="slide" aria-label="9 of 11" data-marker-name="Slide 9: Superlatives and Speaking">
+          <div class="slide-inner">
+            <span class="kicker">Chapter 08 &bull; The Trophy Case</span>
+            <h2 class="slide-title">Superlatives &amp; <span class="hl">stages conquered</span>.</h2>
+            <div class="grid-2">
+              <div class="card">
+                <span class="stat-label">2026 Blog Awards</span>
+                <p class="stat-sub"><strong>Longest Deep Dive:</strong> <a href="https://www.raymondcamden.com/2026/01/17/using-chrome-ai-to-rewrite-monstrous-json" target="_blank" rel="noopener">Using Chrome AI to Rewrite Monstrous JSON</a> (2,367 words — edging out <em>Celebrating Watches</em> at 2,231!)</p>
+                <p class="stat-sub"><strong>Heaviest Code Drop:</strong> <a href="https://www.raymondcamden.com/2026/11/05/getting-structured-data-from-web-pages-with-ai-and-re-usable-specs" target="_blank" rel="noopener">Structured Data with AI &amp; Specs</a> (685 lines across 9 blocks)</p>
+                <p class="stat-sub"><strong>Most Linked Sites:</strong> CodePen (117), GitHub (102), raymondcamden.com (79 — love a self-citation), Chrome Devs (26), Val Town (17)</p>
+                <p class="stat-sub"><strong>Verbal Tics:</strong> Said <em>"honestly / basically / literally"</em> <strong>93 times</strong> across 58 posts. Swore just <strong>20 times</strong> on the blog (saving the spicy vocabulary for git).</p>
+              </div>
+              <div class="card highlight">
+                <span class="stat-label">5 Speaking Gigs in 2026</span>
+                <ul style="margin:4px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:8px;font-size:0.9rem;color:var(--text-muted)">
+                  <li><strong style="color:var(--text)">Jan 26 &bull; Adobe CF Online Summit:</strong> AI Superpowers in ColdFusion</li>
+                  <li><strong style="color:var(--text)">Apr 9–10 &bull; CodeStock (Knoxville):</strong> Chrome AI &amp; Intl is Your Superhero</li>
+                  <li><strong style="color:var(--text)">Jun 11 &bull; GDG Salt Lake City:</strong> Generative AI in the Browser</li>
+                  <li><strong style="color:var(--text)">Jul 17–18 &bull; Day of Data (Baton Rouge):</strong> Wrangling Asynchronicity in JS</li>
+                  <li><strong style="color:var(--text)">Aug 12–13 &bull; RenderATL (Atlanta):</strong> Generative AI in the Browser</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SLIDE 10: 24-YEAR PERSPECTIVE -->
+        <article class="slide" data-theme="emerald" role="group" aria-roledescription="slide" aria-label="10 of 11" data-marker-name="Slide 10: 24 Years of Blogging">
+          <div class="slide-inner">
+            <span class="kicker">Chapter 09 &bull; Zooming Way Out</span>
+            <h2 class="slide-title">24 years. <span class="hl">6,825 posts</span>. Still shipping.</h2>
+            <p class="lead">
+              Most tech blogs don't survive 24 months. Yours has been humming since 2003 — from the feral 824-post fever dream of 2007 to your steady modern groove.
+            </p>
+            <div class="card">
+              <div class="chart-scroll">
+                <div class="history-bars" id="history-bars" role="group" aria-label="Blog posts per year from 2003 to 2026"></div>
+              </div>
+              <div class="chart-callout" id="history-callout">
+                <span><strong>2007 Peak:</strong> 824 posts (over 2.2 posts EVERY SINGLE DAY — did you sleep?!). <strong>2026 so far:</strong> 96 posts.</span>
+                <span class="stat-label">Click any year bar</span>
+              </div>
+            </div>
+            <p class="snark">
+              <strong>Fun fact:</strong> If you publish just <strong>4 more posts</strong> in December, 2026 becomes your fifth consecutive 100+ post year (2022–2026). No pressure. (Okay, a little pressure.)
+            </p>
+          </div>
+        </article>
+
+        <!-- SLIDE 11: FINALE - ACHIEVEMENT UNLOCKED & SHARE -->
+        <article class="slide" data-theme="finale" role="group" aria-roledescription="slide" aria-label="11 of 11" data-marker-name="Slide 11: 2026 Achievement Unlocked">
+          <div class="slide-inner">
+            <span class="kicker">Finale &bull; 2026 Persona Unlocked</span>
+            <div class="achievement-box">
+              <div class="achievement-banner">
+                <span>NEW ACHIEVEMENT!</span>
+                <span>RARITY: 1 OF 1 (LAFAYETTE, LA)</span>
+              </div>
+              <h2 class="achievement-title">THE VANILLA AI CAT-WRANGLER</h2>
+              <p class="lead" style="color:#f5f5fa">
+                You survived 2026 by writing 65,532 words of deeply curious web dev tutorials, spite-building a PWA replacement for Microsoft To Do in 96 hours, finally giving TypeScript a hug a decade late, and keeping your git log brutally honest.
+              </p>
+              <div class="achievement-reward">
+                <strong>Reward</strong>
+                A suspiciously fast Eleventy build, infinite CodePen embeds, a permanent exemption from writing React boilerplate, and official permission to keep your header Christmas lights up since November 2nd.
+              </div>
+            </div>
+
+            <div class="spin-card">
+              <div>
+                <span class="stat-label" style="display:block;margin-bottom:4px">2026 Memory Roulette</span>
+                <span id="post-roulette-result">Hit spin to revisit a random post from your 2026 archive.</span>
+              </div>
+              <button type="button" class="btn-ghost" id="btn-spin-post">Spin a 2026 Post</button>
+            </div>
+
+            <div class="cta-row">
+              <button type="button" class="btn-primary" id="btn-download-card">Download Share Card (PNG)</button>
+              <button type="button" class="btn-ghost" id="btn-copy-summary">Copy Text Summary</button>
+              <button type="button" class="btn-ghost" id="btn-confetti">Fire Confetti</button>
+              <button type="button" class="btn-ghost" id="btn-restart">Replay From Start</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="visually-hidden" id="carousel-status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <!-- Native Modal Dialog: Full 2026 Post Explorer -->
+  <dialog class="explorer-dialog" id="explorer-dialog" aria-labelledby="explorer-title">
+    <div class="dialog-shell">
+      <div class="dialog-head">
+        <h2 id="explorer-title">All 96 Posts of 2026</h2>
+        <button type="button" class="hud-btn" id="btn-close-explorer">Close</button>
+      </div>
+      <div class="dialog-filters">
+        <label class="visually-hidden" for="post-search">Filter posts by title</label>
+        <input id="post-search" type="search" placeholder="Search 2026 posts (e.g., Astro, AI, TypeScript, Cat)..." autocomplete="off">
+        <label class="visually-hidden" for="post-tag-filter">Filter by tag</label>
+        <select id="post-tag-filter">
+          <option value="">All Tags (96)</option>
+        </select>
+      </div>
+      <ul class="post-list" id="post-list"></ul>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module">
+    const ALL_POSTS = [{"d":"2026-11-30","t":"Using SearchApi to Feed my Need for Mashups","w":652,"u":"https://www.raymondcamden.com/2026/11/30/using-searchapi-to-feed-my-need-for-mashups","tags":["music"]},{"d":"2026-11-24","t":"My To Do - Replacing what Microsoft is Killing","w":244,"u":"https://www.raymondcamden.com/2026/11/24/my-to-do-replacing-what-microsoft-is-killing","tags":[]},{"d":"2026-11-22","t":"Links For You (11/22/26)","w":596,"u":"https://www.raymondcamden.com/2026/11/22/links-for-you-112226","tags":["links4you"]},{"d":"2026-11-20","t":"Microsoft To Do fan? I've got (bad) news for ya...","w":295,"u":"https://www.raymondcamden.com/2026/11/20/microsoft-to-do-fan-ive-got-bad-news-for-ya","tags":[]},{"d":"2026-11-14","t":"A Quick Demo of Gemini's Decisions API","w":1064,"u":"https://www.raymondcamden.com/2026/11/14/a-quick-demo-of-geminis-decisions-api","tags":["generative ai","javascript"]},{"d":"2026-11-13","t":"Porting My Bots to Netlify","w":442,"u":"https://www.raymondcamden.com/2026/11/13/porting-my-bots-to-netlify","tags":[]},{"d":"2026-11-10","t":"Migrating My Notes App to Supabase","w":999,"u":"https://www.raymondcamden.com/2026/11/10/migrating-my-notes-app-to-supabase","tags":["javascript"]},{"d":"2026-11-07","t":"TIL - Postman and OAuth","w":573,"u":"https://www.raymondcamden.com/2026/11/07/til-postman-and-oauth","tags":[]},{"d":"2026-11-05","t":"Getting Structured Data from Web Pages with AI and Re-usable Specs","w":875,"u":"https://www.raymondcamden.com/2026/11/05/getting-structured-data-from-web-pages-with-ai-and-re-usable-specs","tags":["generative ai","javascript"]},{"d":"2026-11-01","t":"Links For You (11/1/26)","w":359,"u":"https://www.raymondcamden.com/2026/11/01/links-for-you-11126","tags":["links4you"]},{"d":"2026-10-27","t":"Generating PDF Invoices from Word Templates with officeParser","w":552,"u":"https://www.raymondcamden.com/2026/10/27/generating-pdf-invoices-from-word-templates-with-officeparser","tags":["javascript"]},{"d":"2026-10-23","t":"Building the Unicorn-themed app of my dreams with TinyJS","w":706,"u":"https://www.raymondcamden.com/2026/10/23/building-the-unicorn-themed-app-of-my-dreams-with-tinyjs","tags":["javascript"]},{"d":"2026-10-21","t":"Adding a PDF Display to Eleventy","w":271,"u":"https://www.raymondcamden.com/2026/10/21/adding-a-pdf-display-to-eleventy","tags":["eleventy"]},{"d":"2026-10-19","t":"Links For You (10/19/26)","w":388,"u":"https://www.raymondcamden.com/2026/10/19/links-for-you-101926","tags":["links4you"]},{"d":"2026-10-17","t":"Generating PDFs from Word Templates with officeParser","w":528,"u":"https://www.raymondcamden.com/2026/10/17/generating-pdfs-from-word-templates-with-officeparser","tags":["javascript"]},{"d":"2026-10-12","t":"Adding Google Auth to TinyJS","w":906,"u":"https://www.raymondcamden.com/2026/10/12/adding-google-auth-to-tinyjs","tags":["javascript"]},{"d":"2026-10-08","t":"Tiny Apps with TinyJS","w":744,"u":"https://www.raymondcamden.com/2026/10/08/tiny-apps-with-tinyjs","tags":["javascript"]},{"d":"2026-10-06","t":"Adding My Latest CodePens to My Blog","w":459,"u":"https://www.raymondcamden.com/2026/10/06/adding-my-latest-codepens-to-my-blog","tags":["eleventy"]},{"d":"2026-10-02","t":"A Not-So-Simple RSS App in TypeScript","w":533,"u":"https://www.raymondcamden.com/2026/10/02/a-not-so-simple-rss-app-in-typescript","tags":["javascript","typescript","alpinejs"]},{"d":"2026-09-26","t":"A Simple Weather App in TypeScript","w":1192,"u":"https://www.raymondcamden.com/2026/09/26/a-simple-weather-app-in-typescript","tags":["javascript","typescript","alpinejs"]},{"d":"2026-09-22","t":"A Simple Alpine.js Template with Vite and TypeScript","w":648,"u":"https://www.raymondcamden.com/2026/09/22/a-simple-alpinejs-template-with-vite-and-typescript","tags":["javascript","typescript","alpinejs"]},{"d":"2026-09-20","t":"Links For You (9/20/26)","w":436,"u":"https://www.raymondcamden.com/2026/09/20/links-for-you-92026","tags":["links4you"]},{"d":"2026-09-18","t":"It's only a decade late, I'll learn TypeScript!","w":1319,"u":"https://www.raymondcamden.com/2026/09/18/its-only-a-decade-late-ill-learn-typescript","tags":["javascript","typescript"]},{"d":"2026-09-06","t":"Building a Document Q&A System with On-Device AI","w":591,"u":"https://www.raymondcamden.com/2026/09/06/building-a-document-qa-system-with-on-device-ai","tags":["generative ai","javascript"]},{"d":"2026-09-02","t":"My Family Allowance - a Simple Allowance Tracking Site","w":289,"u":"https://www.raymondcamden.com/2026/09/02/my-family-allowance-a-simple-allowance-tracking-site","tags":["astro"]},{"d":"2026-09-01","t":"Weather Nerd? Check out My OSX Radar Widget","w":154,"u":"https://www.raymondcamden.com/2026/09/01/weather-nerd-check-out-my-osx-radar-widget","tags":[]},{"d":"2026-08-26","t":"Like LEGO? Got a Mac? Get My Screensaver","w":265,"u":"https://www.raymondcamden.com/2026/08/26/like-lego-got-a-mac-get-my-screensaver","tags":[]},{"d":"2026-08-23","t":"Links For You (8/23/26)","w":533,"u":"https://www.raymondcamden.com/2026/08/23/links-for-you-82326","tags":["links4you"]},{"d":"2026-08-22","t":"Using the Cursor SDK to Build a Project Documenter","w":1161,"u":"https://www.raymondcamden.com/2026/08/22/using-the-cursor-sdk-to-build-a-project-documenter","tags":["generative ai","python"]},{"d":"2026-08-11","t":"<file-preview> - A simple web component for file previews","w":320,"u":"https://www.raymondcamden.com/2026/08/11/file-preview-a-simple-web-component-for-file-previews","tags":["web components","javascript"]},{"d":"2026-08-02","t":"Links For You (8/2/26)","w":381,"u":"https://www.raymondcamden.com/2026/08/02/links-for-you-8226","tags":["links4you"]},{"d":"2026-07-29","t":"Updating my Watch Site for Algolia Support","w":1014,"u":"https://www.raymondcamden.com/2026/07/29/updating-my-watch-site-for-algolia-support","tags":["generative ai"]},{"d":"2026-07-24","t":"Building Agentically and Celebrating Watches","w":2231,"u":"https://www.raymondcamden.com/2026/07/24/building-agentically-and-celebrating-watches","tags":["generative ai"]},{"d":"2026-07-20","t":"Copying HTML Tables as Text, Markdown, and CSV","w":466,"u":"https://www.raymondcamden.com/2026/07/20/copying-html-tables-as-text-markdown-and-csv","tags":["javascript"]},{"d":"2026-07-18","t":"Links For You (7/18/26)","w":382,"u":"https://www.raymondcamden.com/2026/07/18/links-for-you-71826","tags":["links4you"]},{"d":"2026-07-11","t":"TIL - Algolia Makes Creating an MCP Server Stupid Easy","w":1804,"u":"https://www.raymondcamden.com/2026/07/11/til-algolia-makes-creating-an-mcp-server-stupid-easy","tags":["algolia","generative ai"]},{"d":"2026-07-08","t":"Turning my Cursor Performance Work into a Repeatable Skill","w":1844,"u":"https://www.raymondcamden.com/2026/07/08/turning-cursor-performance-work-repeatable-skill","tags":["generative ai","eleventy"]},{"d":"2026-07-07","t":"Asking Cursor to Review My Blog for Performance","w":1864,"u":"https://www.raymondcamden.com/2026/07/07/asking-cursor-to-review-my-blog-for-performance","tags":["generative ai","eleventy"]},{"d":"2026-07-06","t":"My New Role - Helping AI Adoption at Cursor","w":102,"u":"https://www.raymondcamden.com/2026/07/06/my-new-role-helping-ai-adoption-at-cursor","tags":["generative ai"]},{"d":"2026-07-05","t":"Links For You (7/5/26)","w":416,"u":"https://www.raymondcamden.com/2026/07/05/links-for-you-7526","tags":["links4you"]},{"d":"2026-07-03","t":"Building Custom Form Selection Boxes - Working on Accessibility","w":378,"u":"https://www.raymondcamden.com/2026/07/03/building-custom-form-selection-boxes-working-on-accessibility","tags":["css"]},{"d":"2026-07-01","t":"Building Custom Form Selection Blocks - no JS, all CSS","w":530,"u":"https://www.raymondcamden.com/2026/07/01/building-custom-form-selection-blocks-no-js-all-css","tags":["css"]},{"d":"2026-06-26","t":"Decoding VINs with an API","w":678,"u":"https://www.raymondcamden.com/2026/06/26/decoding-vins-with-api","tags":["javascript"]},{"d":"2026-06-24","t":"Parsing Arbitrary Dates in Strings with Chrono and a Web Component","w":694,"u":"https://www.raymondcamden.com/2026/06/24/parsing-arbitrary-dates-in-strings-with-chrono-and-a-web-component","tags":["javascript"]},{"d":"2026-06-22","t":"Use AI to not use AI (as much)","w":751,"u":"https://www.raymondcamden.com/2026/06/22/use-ai-to-not-use-ai-as-much","tags":["python","generative ai"]},{"d":"2026-06-21","t":"Links For You (6/21/26)","w":447,"u":"https://www.raymondcamden.com/2026/06/21/links-for-you-62126","tags":["links4you"]},{"d":"2026-06-19","t":"Building a Form Handling Service in Val Town","w":1401,"u":"https://www.raymondcamden.com/2026/06/19/building-a-form-handling-service-in-val-town","tags":["serverless","javascript"]},{"d":"2026-06-16","t":"Creating a Dynamic Favicon with Cloudinary","w":520,"u":"https://www.raymondcamden.com/2026/06/16/creating-a-dynamic-favicon-with-cloudinary","tags":["javascript"]},{"d":"2026-06-11","t":"Testing Diffbot's Web Search API","w":692,"u":"https://www.raymondcamden.com/2026/06/11/testing-diffbots-web-search-api","tags":[]},{"d":"2026-06-07","t":"Can GenAI help you win in Vegas? (2026)","w":898,"u":"https://www.raymondcamden.com/2026/06/07/can-genai-help-you-win-in-vegas-2026","tags":["generative ai","javascript","alpinejs"]},{"d":"2026-06-02","t":"AI versus a Grue","w":740,"u":"https://www.raymondcamden.com/2026/06/02/ai-versus-a-grue","tags":["javascript","generative ai"]},{"d":"2026-06-01","t":"Creating a Heavy Rain Alert with RainDrop and Val Town","w":577,"u":"https://www.raymondcamden.com/2026/06/01/creating-a-heavy-rain-alert-with-raindrop-and-val-town","tags":["javascript","serverless"]},{"d":"2026-05-27","t":"Looking for My Next Role - Hire Me","w":86,"u":"https://www.raymondcamden.com/2026/05/27/looking-for-my-next-role-hire-me","tags":[]},{"d":"2026-05-20","t":"Dang good Office parsing on the web with officeParser","w":408,"u":"https://www.raymondcamden.com/2026/05/20/dang-good-office-parsing-on-the-web-with-officeparser","tags":["javascript"]},{"d":"2026-05-19","t":"My First AI Skill for My Blog","w":712,"u":"https://www.raymondcamden.com/2026/05/19/my-first-ai-skill-for-my-blog","tags":["generative ai"]},{"d":"2026-05-17","t":"Links For You (5/17/26)","w":279,"u":"https://www.raymondcamden.com/2026/05/17/links-for-you-51726","tags":["links4you"]},{"d":"2026-05-15","t":"Is it hotter or colder this year?","w":488,"u":"https://www.raymondcamden.com/2026/05/15/is-it-hotter-or-colder-this-year","tags":["javascript"]},{"d":"2026-05-14","t":"Send me a message in a panel...","w":497,"u":"https://www.raymondcamden.com/2026/05/14/send-me-a-message-in-a-panel","tags":["python","javascript"]},{"d":"2026-05-13","t":"What was that song, the one with the words?","w":820,"u":"https://www.raymondcamden.com/2026/05/13/what-was-that-song-the-one-with-the-words","tags":["javascript","generative ai"]},{"d":"2026-05-04","t":"Using Val Town and Gemini for Sports Ball Stuff","w":296,"u":"https://www.raymondcamden.com/2026/05/04/using-val-town-and-gemini-for-sports-ball-stuff","tags":["serverless","generative ai"]},{"d":"2026-04-30","t":"Animated video backgrounds via a Web Component and ColorThief","w":359,"u":"https://www.raymondcamden.com/2026/04/30/animated-video-backgrounds-via-a-web-component-and-colorthief","tags":["javascript"]},{"d":"2026-04-26","t":"Links For You (4/26/26)","w":428,"u":"https://www.raymondcamden.com/2026/04/26/links-for-you-42626","tags":["links4you"]},{"d":"2026-04-25","t":"Another Game: My Little Mortal Combat","w":471,"u":"https://www.raymondcamden.com/2026/04/25/another-game-my-little-mortal-combat","tags":["javascript"]},{"d":"2026-04-20","t":"Building a Simple Markdown PWA App","w":694,"u":"https://www.raymondcamden.com/2026/04/20/building-a-simple-markdown-pwa-app","tags":["javascript"]},{"d":"2026-04-17","t":"Summarizing Docs with Built-in AI","w":574,"u":"https://www.raymondcamden.com/2026/04/17/summarizing-docs-with-built-in-ai","tags":["javascript","generative ai"]},{"d":"2026-04-11","t":"Testing OCR with Chrome Built-in AI","w":1001,"u":"https://www.raymondcamden.com/2026/04/11/testing-ocr-with-chrome-built-in-ai","tags":["javascript","generative ai"]},{"d":"2026-04-05","t":"Links For You (4/5/26)","w":361,"u":"https://www.raymondcamden.com/2026/04/05/links-for-you-4526","tags":["links4you"]},{"d":"2026-04-01","t":"You've gained a new achievement","w":845,"u":"https://www.raymondcamden.com/2026/04/01/youve-gained-a-new-achievement","tags":["generative ai","javascript"]},{"d":"2026-03-28","t":"Checking if a Movie has a Post or Mid Credit Scene","w":525,"u":"https://www.raymondcamden.com/2026/03/28/checking-if-a-movie-has-a-post-or-mid-credit-scene","tags":["javascript"]},{"d":"2026-03-25","t":"Two bots walk into a bar...","w":849,"u":"https://www.raymondcamden.com/2026/03/25/two-bots-walk-into-a-bar","tags":["javascript","generative ai"]},{"d":"2026-03-23","t":"Implementing OAuth in Astro","w":1690,"u":"https://www.raymondcamden.com/2026/03/23/implementing-oauth-in-astro","tags":["javascript","astro"]},{"d":"2026-03-22","t":"Links For You (3/22/26)","w":394,"u":"https://www.raymondcamden.com/2026/03/22/links-for-you-32226","tags":["links4you"]},{"d":"2026-03-18","t":"Finding Your Most Popular Bluesky Followers","w":671,"u":"https://www.raymondcamden.com/2026/03/18/finding-your-most-popular-bluesky-followers","tags":["javascript"]},{"d":"2026-03-11","t":"Testing Live Content Collections in Astro V6","w":786,"u":"https://www.raymondcamden.com/2026/03/11/testing-live-content-collections-in-astro-v6","tags":["javascript","astro"]},{"d":"2026-03-10","t":"Building My Own Social Network Poster in Astro","w":818,"u":"https://www.raymondcamden.com/2026/03/10/building-my-own-social-network-poster-in-astro","tags":["javascript","astro"]},{"d":"2026-03-08","t":"Links For You (3/8/26)","w":630,"u":"https://www.raymondcamden.com/2026/03/08/links-for-you-3826","tags":["links4you"]},{"d":"2026-03-04","t":"Dynamically Adjusting Image Text for Contrast","w":615,"u":"https://www.raymondcamden.com/2026/03/04/dyanimically-adjusting-image-text-for-contrast","tags":["javascript"]},{"d":"2026-03-03","t":"Using Astro for a Combined RSS View and Generator","w":705,"u":"https://www.raymondcamden.com/2026/03/03/using-astro-for-a-combined-rss-view-and-generator","tags":["javascript","astro"]},{"d":"2026-03-01","t":"Using Val Town to Get Me to the Movies","w":464,"u":"https://www.raymondcamden.com/2026/03/01/using-val-town-to-get-me-to-the-movies","tags":["serverless"]},{"d":"2026-02-27","t":"ColdFusion Wrappers for Bluesky and Mastodon","w":134,"u":"https://www.raymondcamden.com/2026/02/27/coldfusion-wrappers-for-bluesky-and-mastodon","tags":[]},{"d":"2026-02-22","t":"Links For You (2/22/26)","w":418,"u":"https://www.raymondcamden.com/2026/02/22/links-for-you-22226","tags":["links4you"]},{"d":"2026-02-16","t":"Three Plug-N-Play CSS Libraries","w":851,"u":"https://www.raymondcamden.com/2026/02/16/three-plug-n-play-css-libraries","tags":["css"]},{"d":"2026-02-13","t":"I threw thousands of files at Astro and you won't believe what happened next...","w":660,"u":"https://www.raymondcamden.com/2026/02/13/i-threw-thousands-of-files-at-astro-and-you-wont-believe-what-happened-next","tags":["javascript","astro"]},{"d":"2026-02-09","t":"Creating Reddit Summaries with URL Context and Gemini","w":470,"u":"https://www.raymondcamden.com/2026/02/09/creating-reddit-summaries-with-url-context-and-gemini","tags":["python","generative ai"]},{"d":"2026-02-08","t":"Links For You (2/8/26)","w":427,"u":"https://www.raymondcamden.com/2026/02/08/links-for-you-2826","tags":["links4you"]},{"d":"2026-02-05","t":"Building a Bluesky Sentiment Dashboard with Alpine and Chrome AI","w":884,"u":"https://www.raymondcamden.com/2026/02/05/building-a-bluesky-sentiment-dashboard-with-alpine-and-chrome-ai","tags":["javascript","generative ai","alpinejs"]},{"d":"2026-02-02","t":"Building an RSS Aggregator with Astro","w":884,"u":"https://www.raymondcamden.com/2026/02/02/building-an-rss-aggregator-with-astro","tags":["javascript","astro"]},{"d":"2026-01-29","t":"Interrogate Your PDFs with Chrome AI","w":613,"u":"https://www.raymondcamden.com/2026/01/29/interrogate-your-pdfs-with-chrome-ai","tags":["javascript","generative ai"]},{"d":"2026-01-28","t":"Summarizing PDFs with On-Device AI","w":799,"u":"https://www.raymondcamden.com/2026/01/28/summarizing-pdfs-with-on-device-ai","tags":["javascript","generative ai"]},{"d":"2026-01-25","t":"Links For You (1/25/26)","w":349,"u":"https://www.raymondcamden.com/2026/01/25/links-for-you-12526","tags":["links4you"]},{"d":"2026-01-22","t":"Building a UI for Gemini File Stores","w":657,"u":"https://www.raymondcamden.com/2026/01/22/building-a-ui-for-gemini-file-stores","tags":["generative ai","python"]},{"d":"2026-01-17","t":"Using Chrome AI to Rewrite Monstrous JSON","w":2367,"u":"https://www.raymondcamden.com/2026/01/17/using-chrome-ai-to-rewrite-monstrous-json","tags":["javascript","generative ai"]},{"d":"2026-01-10","t":"Links For You (1/10/26)","w":512,"u":"https://www.raymondcamden.com/2026/01/10/links-for-you-11026","tags":["links4you"]},{"d":"2026-01-07","t":"Adding Hardcover.app Data to Eleventy","w":699,"u":"https://www.raymondcamden.com/2026/01/07/adding-hardcoverapp-data-to-eleventy","tags":["eleventy"]},{"d":"2026-01-05","t":"Turning Recipe Data into an Astro Content Collection","w":649,"u":"https://www.raymondcamden.com/2026/01/05/turning-recipe-data-into-an-astro-content-collection","tags":["javascript","astro"]},{"d":"2026-01-02","t":"An Astro site for my CSS Snippets","w":789,"u":"https://www.raymondcamden.com/2026/01/02/an-astro-site-for-my-css-snippets","tags":["javascript","astro"]}];
+    const MONTHLY_DATA = [{"m":"Jan","posts":9,"words":7434,"note":"Astro recipes, Hardcover.app & Chrome AI PDFs"},{"m":"Feb","posts":8,"words":4728,"note":"RSS in Astro, Bluesky sentiment & 1 ColdFusion post"},{"m":"Mar","posts":11,"words":8147,"note":"Tied for busiest! OAuth in Astro, Val Town & movie credits"},{"m":"Apr","posts":8,"words":4733,"note":"DCC Achievements, My Little Mortal Combat & Chrome AI OCR"},{"m":"May","posts":8,"words":3586,"note":"5 posts in 7 days, first AI blog skill & officeParser"},{"m":"Jun","posts":11,"words":7928,"note":"Tied for busiest! AI vs Grue, Vegas GenAI & VIN decoder"},{"m":"Jul","posts":10,"words":10501,"note":"Wordiest month! 10.5K words, perf skills, Algolia MCP & watches"},{"m":"Aug","posts":5,"words":2660,"note":"RenderATL talk, <file-preview> & macOS LEGO screensaver"},{"m":"Sep","posts":7,"words":4629,"note":"PLOT TWIST: Finally learned TypeScript (only a decade late!)"},{"m":"Oct","posts":9,"words":5087,"note":"TinyJS unicorns, CodePen feed & Word-to-PDF invoices"},{"m":"Nov","posts":10,"words":6099,"note":"Bot migration to Netlify & spite-built My To Do in 4 days"},{"m":"Dec","posts":0,"words":0,"note":"Still writing! Re-run on Dec 31 to fill this bar.","tbd":true}];
+    const HISTORY_DATA = [{"year":2003,"count":222},{"year":2004,"count":186},{"year":2005,"count":575},{"year":2006,"count":739},{"year":2007,"count":824},{"year":2008,"count":605},{"year":2009,"count":500},{"year":2010,"count":396},{"year":2011,"count":408},{"year":2012,"count":343},{"year":2013,"count":296},{"year":2014,"count":272},{"year":2015,"count":252},{"year":2016,"count":148},{"year":2017,"count":154},{"year":2018,"count":84},{"year":2019,"count":66},{"year":2020,"count":84},{"year":2021,"count":67},{"year":2022,"count":100},{"year":2023,"count":118},{"year":2024,"count":144},{"year":2025,"count":146},{"year":2026,"count":96}];
+    const REAL_COMMITS = [{"date":"2026-01-02","msg":"first post for 2026","tag":"Genesis"},{"date":"2026-01-08","msg":"forgot i had Now at the bottom","tag":"Oops"},{"date":"2026-02-17","msg":"add the freaking moon to the my site","tag":"The Moon Saga"},{"date":"2026-02-19","msg":"fix da moon; git push","tag":"The Moon Saga"},{"date":"2026-02-27","msg":"new moon shit","tag":"The Moon Saga"},{"date":"2026-02-27","msg":"fucking csp","tag":"Security Pain"},{"date":"2026-03-05","msg":"goddamn typo","tag":"Editing"},{"date":"2026-03-17","msg":"new ugly pic of my ugly face","tag":"Portrait Arc"},{"date":"2026-03-25","msg":"dumb post no one will read...","tag":"Imposter Syndrome"},{"date":"2026-04-27","msg":"nicer pic of ray","tag":"Character Growth"},{"date":"2026-05-20","msg":"dont die on missing env","tag":"Defensive Coding"},{"date":"2026-06-01","msg":"my commit messages are my therapy","tag":"Peak Honesty"},{"date":"2026-06-01","msg":"new post no one will read and whats the point even to anything","tag":"Existential"},{"date":"2026-06-11","msg":"hope to hell this works","tag":"Relatable"},{"date":"2026-06-19","msg":"fucking awesome new blog post","tag":"Redemption Arc"},{"date":"2026-07-09","msg":"no ads, dont need the 34027","tag":"Vibes"},{"date":"2026-07-20","msg":"i can dev again, woot","tag":"Joy"},{"date":"2026-10-30","msg":"new fucking resume","tag":"Career"},{"date":"2026-11-02","msg":"Add temporary Christmas lights CSS to header","tag":"Early Holiday"},{"date":"2026-11-06","msg":"fix sw hopefully","tag":"Service Worker Prayer"}];
+
+    const track = document.querySelector('#carousel-track');
+    const slides = [...track.querySelectorAll('.slide')];
+    const markersNav = document.querySelector('#carousel-markers');
+    const prevBtn = document.querySelector('[data-direction="previous"]');
+    const nextBtn = document.querySelector('[data-direction="next"]');
+    const statusRegion = document.querySelector('#carousel-status');
+    const counterEl = document.querySelector('#slide-counter');
+    const autoplayBtn = document.querySelector('#btn-autoplay');
+    const viewModeBtn = document.querySelector('#btn-view-mode');
+    const explorerBtn = document.querySelector('#btn-explorer');
+    const explorerDialog = document.querySelector('#explorer-dialog');
+    const closeExplorerBtn = document.querySelector('#btn-close-explorer');
+    const toastEl = document.querySelector('#toast');
+
+    const prefersReducedMotion = () =>
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    let currentIndex = 0;
+    let settledIndex = 0;
+    let pendingTarget = null;
+    let hasInteracted = false;
+    let autoplayTimer = null;
+    let scrollRaf = null;
+    let scrollFallbackTimer = null;
+    let toastTimer = null;
+
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.hidden = false;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toastEl.hidden = true;
+      }, 2600);
+    }
+
+    /* 1. Build Accessible Carousel Markers */
+    const markerButtons = slides.map((slide, idx) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'marker-btn';
+      btn.setAttribute('aria-label', slide.dataset.markerName || `Go to slide ${idx + 1}`);
+      btn.addEventListener('click', () => {
+        hasInteracted = true;
+        stopAutoplay();
+        goToSlide(idx);
+      });
+      markersNav.append(btn);
+      return btn;
+    });
+
+    function getNearestSlideIndex() {
+      const center = track.scrollLeft + track.clientWidth / 2;
+      let nearest = 0;
+      let bestDist = Infinity;
+      slides.forEach((slide, i) => {
+        const slideCenter = slide.offsetLeft + slide.offsetWidth / 2;
+        const dist = Math.abs(slideCenter - center);
+        if (dist < bestDist) {
+          bestDist = dist;
+          nearest = i;
+        }
+      });
+      return nearest;
+    }
+
+    function updateLiveIndicators(idx) {
+      currentIndex = idx;
+      counterEl.textContent = `${String(idx + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
+      markerButtons.forEach((btn, i) => {
+        if (i === idx) {
+          btn.setAttribute('aria-current', 'true');
+        } else {
+          btn.removeAttribute('aria-current');
+        }
+        btn.dataset.visited = i < idx ? 'true' : 'false';
+      });
+      slides.forEach((s, i) => {
+        s.classList.toggle('is-active', i === idx);
+      });
+      const themeAccent = getComputedStyle(slides[idx]).getPropertyValue('--accent').trim();
+      if (themeAccent) {
+        document.documentElement.style.setProperty('--accent', themeAccent);
+      }
+    }
+
+    function updateControlDisabledStates(idx) {
+      const prevWasFocused = document.activeElement === prevBtn;
+      const nextWasFocused = document.activeElement === nextBtn;
+      prevBtn.disabled = idx === 0;
+      nextBtn.disabled = idx === slides.length - 1;
+      if (prevBtn.disabled && prevWasFocused) nextBtn.focus();
+      if (nextBtn.disabled && nextWasFocused) prevBtn.focus();
+    }
+
+    function animateCountersInSlide(slide) {
+      if (prefersReducedMotion() || slide.dataset.counted === 'true') return;
+      slide.dataset.counted = 'true';
+      slide.querySelectorAll('[data-count]').forEach(el => {
+        const target = Number(el.dataset.count);
+        const start = performance.now();
+        const duration = 700;
+        const step = (now) => {
+          const p = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = Math.round(target * eased).toLocaleString('en-US');
+          if (p < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      });
+    }
+
+    function onScrollSettled() {
+      if (document.body.classList.contains('mode-grid')) return;
+      const idx = getNearestSlideIndex();
+      if (pendingTarget !== null && idx !== pendingTarget) {
+        // Ignore stale settle if another scroll is still moving to pendingTarget
+        const targetOffset = slides[pendingTarget].offsetLeft;
+        if (Math.abs(track.scrollLeft - targetOffset) > 12) return;
+      }
+      pendingTarget = null;
+      updateLiveIndicators(idx);
+      updateControlDisabledStates(idx);
+      animateCountersInSlide(slides[idx]);
+
+      if (hasInteracted && idx !== settledIndex) {
+        statusRegion.textContent = `Slide ${idx + 1} of ${slides.length}`;
+        if (idx === slides.length - 1 && !prefersReducedMotion()) {
+          launchConfetti();
+        }
+      }
+      settledIndex = idx;
+    }
+
+    const hudEl = document.querySelector('.hud');
+    const syncHudHeight = () => {
+      if (!hudEl) return;
+      document.documentElement.style.setProperty('--hud-h', `${Math.ceil(hudEl.getBoundingClientRect().height)}px`);
+    };
+    syncHudHeight();
+    if ('ResizeObserver' in window && hudEl) {
+      new ResizeObserver(syncHudHeight).observe(hudEl);
+    } else {
+      window.addEventListener('resize', syncHudHeight);
+    }
+
+    function goToSlide(idx) {
+      const clamped = Math.max(0, Math.min(slides.length - 1, idx));
+      if (document.body.classList.contains('mode-grid')) {
+        slides[clamped].scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
+        updateLiveIndicators(clamped);
+        return;
+      }
+      pendingTarget = clamped;
+      updateLiveIndicators(clamped);
+      const targetSlide = slides[clamped];
+      const delta = targetSlide.offsetLeft - track.scrollLeft;
+      if (Math.abs(delta) < 2) {
+        onScrollSettled();
+        return;
+      }
+      track.scrollTo({
+        left: targetSlide.offsetLeft,
+        behavior: prefersReducedMotion() ? 'auto' : 'smooth'
+      });
+    }
+
+    prevBtn.addEventListener('click', () => {
+      hasInteracted = true;
+      stopAutoplay();
+      const base = pendingTarget !== null ? pendingTarget : getNearestSlideIndex();
+      goToSlide(base - 1);
+    });
+
+    nextBtn.addEventListener('click', () => {
+      hasInteracted = true;
+      stopAutoplay();
+      const base = pendingTarget !== null ? pendingTarget : getNearestSlideIndex();
+      goToSlide(base + 1);
+    });
+
+    document.querySelector('#btn-start').addEventListener('click', () => {
+      hasInteracted = true;
+      goToSlide(1);
+    });
+
+    document.querySelector('#btn-restart').addEventListener('click', () => {
+      hasInteracted = true;
+      goToSlide(0);
+    });
+
+    /* Scroll tracking + scrollend with fallback */
+    const supportsScrollEnd = 'onscrollend' in window;
+    track.addEventListener('scroll', () => {
+      hasInteracted = true;
+      if (pendingTarget === null) {
+        if (!scrollRaf) {
+          scrollRaf = requestAnimationFrame(() => {
+            scrollRaf = null;
+            const idx = getNearestSlideIndex();
+            if (idx !== currentIndex) updateLiveIndicators(idx);
+          });
+        }
+      }
+      if (!supportsScrollEnd) {
+        clearTimeout(scrollFallbackTimer);
+        scrollFallbackTimer = setTimeout(onScrollSettled, 130);
+      }
+    }, { passive: true });
+
+    if (supportsScrollEnd) {
+      track.addEventListener('scrollend', onScrollSettled);
+    }
+
+    /* Keyboard arrow navigation (respecting focused inputs/dialogs/buttons) */
+    document.addEventListener('keydown', (e) => {
+      if (explorerDialog.open || document.body.classList.contains('mode-grid')) return;
+      const tag = document.activeElement?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        hasInteracted = true;
+        stopAutoplay();
+        const base = pendingTarget !== null ? pendingTarget : getNearestSlideIndex();
+        goToSlide(base + 1);
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        hasInteracted = true;
+        stopAutoplay();
+        const base = pendingTarget !== null ? pendingTarget : getNearestSlideIndex();
+        goToSlide(base - 1);
+      }
+    });
+
+    /* Autoplay (opt-in, visible Pause/Autoplay toggle without redundant aria-pressed) */
+    function stopAutoplay() {
+      if (!autoplayTimer) return;
+      clearInterval(autoplayTimer);
+      autoplayTimer = null;
+      autoplayBtn.textContent = 'Autoplay';
+    }
+
+    autoplayBtn.addEventListener('click', () => {
+      if (document.body.classList.contains('mode-grid')) {
+        setGridMode(false);
+      }
+      if (autoplayTimer) {
+        stopAutoplay();
+        showToast('Autoplay paused');
+      } else {
+        hasInteracted = true;
+        autoplayBtn.textContent = 'Pause';
+        showToast('Autoplay on (5s per slide)');
+        autoplayTimer = setInterval(() => {
+          const next = (currentIndex + 1) % slides.length;
+          goToSlide(next);
+          if (next === slides.length - 1) stopAutoplay();
+        }, 5000);
+      }
+    });
+
+    /* Story vs All-in-One Scroll Mode */
+    function setGridMode(enable) {
+      document.body.classList.toggle('mode-grid', enable);
+      viewModeBtn.setAttribute('aria-pressed', String(enable));
+      viewModeBtn.textContent = enable ? 'Story Mode' : 'All-in-One View';
+      if (enable) {
+        stopAutoplay();
+      } else {
+        slides[currentIndex].scrollIntoView({ behavior: 'auto', inline: 'center' });
+      }
+    }
+
+    viewModeBtn.addEventListener('click', () => {
+      setGridMode(!document.body.classList.contains('mode-grid'));
+    });
+
+    document.querySelector('#btn-cover-grid').addEventListener('click', () => {
+      setGridMode(true);
+    });
+
+    /* 2. Monthly Interactive Bar Chart */
+    const monthBarsEl = document.querySelector('#month-bars');
+    const monthCalloutEl = document.querySelector('#month-callout');
+    const metricPostsBtn = document.querySelector('#metric-posts');
+    const metricWordsBtn = document.querySelector('#metric-words');
+    let activeMetric = 'posts';
+    let selectedMonthIdx = 6; // July default highlight
+
+    function renderMonthlyChart() {
+      monthBarsEl.innerHTML = '';
+      const maxVal = Math.max(...MONTHLY_DATA.map(d => d[activeMetric]));
+      MONTHLY_DATA.forEach((d, idx) => {
+        const col = document.createElement('div');
+        col.className = 'month-col';
+
+        const val = document.createElement('span');
+        val.className = 'month-val';
+        val.textContent = d.tbd ? 'TBD' : (activeMetric === 'words' ? (d.words / 1000).toFixed(1) + 'k' : d.posts);
+
+        const bar = document.createElement('button');
+        bar.type = 'button';
+        bar.className = 'month-bar-btn' + (d.tbd ? ' is-tbd' : '');
+        const pct = d.tbd ? 22 : Math.max(16, Math.round((d[activeMetric] / maxVal) * 100));
+        bar.style.height = `${pct}%`;
+        bar.setAttribute('aria-pressed', String(idx === selectedMonthIdx));
+        bar.setAttribute('aria-label', `${d.m} 2026: ${d.posts} posts, ${d.words.toLocaleString()} words`);
+        bar.addEventListener('click', () => {
+          selectedMonthIdx = idx;
+          renderMonthlyChart();
+          updateMonthCallout(d);
+        });
+
+        const lbl = document.createElement('span');
+        lbl.className = 'month-label';
+        lbl.textContent = d.m;
+
+        col.append(val, bar, lbl);
+        monthBarsEl.append(col);
+      });
+    }
+
+    function updateMonthCallout(d) {
+      monthCalloutEl.innerHTML = `<span><strong>${d.m} 2026:</strong> ${d.tbd ? '0 posts yet — ' : `<strong>${d.posts} posts</strong> (${d.words.toLocaleString()} words) — `} ${d.note}</span><span class="stat-label">Monthly Spotlight</span>`;
+    }
+
+    metricPostsBtn.addEventListener('click', () => {
+      activeMetric = 'posts';
+      metricPostsBtn.setAttribute('aria-pressed', 'true');
+      metricWordsBtn.setAttribute('aria-pressed', 'false');
+      renderMonthlyChart();
+    });
+
+    metricWordsBtn.addEventListener('click', () => {
+      activeMetric = 'words';
+      metricWordsBtn.setAttribute('aria-pressed', 'true');
+      metricPostsBtn.setAttribute('aria-pressed', 'false');
+      renderMonthlyChart();
+    });
+
+    renderMonthlyChart();
+
+    /* 3. Cat Stamp Interactive Counter */
+    let pawCount = 0;
+    const pawEl = document.querySelector('#paw-counter');
+    const pawVerdicts = [
+      'PASSED WITH PURRS',
+      'CERTIFIED ENTERPRISE FELINE READY',
+      'CAT-STOVE.JPG APPROVED',
+      'MAXIMUM PURR VELOCITY',
+      'OVERQUALIFIED CAT DEMO ARCHITECT'
+    ];
+    document.querySelector('#btn-cat-stamp').addEventListener('click', () => {
+      pawCount++;
+      const verdict = pawVerdicts[Math.min(pawVerdicts.length - 1, Math.floor(pawCount / 2))];
+      pawEl.textContent = `Status: ${verdict} (${pawCount} paw ${pawCount === 1 ? 'stamp' : 'stamps'})`;
+    });
+
+    /* 4. Real 2026 Git Commit Roulette */
+    let commitCursor = 0;
+    const commitOut = document.querySelector('#commit-roulette-text');
+    document.querySelector('#btn-commit-roulette').addEventListener('click', () => {
+      const c = REAL_COMMITS[commitCursor % REAL_COMMITS.length];
+      commitCursor++;
+      commitOut.textContent = `[${c.date}] "${c.msg}" — (${c.tag})`;
+    });
+
+    /* 5. 24-Year Archive History Chart */
+    const historyBarsEl = document.querySelector('#history-bars');
+    const historyCalloutEl = document.querySelector('#history-callout');
+    let selectedYear = 2026;
+    const maxHistory = Math.max(...HISTORY_DATA.map(d => d.count));
+
+    function renderHistoryChart() {
+      historyBarsEl.innerHTML = '';
+      HISTORY_DATA.forEach(item => {
+        const col = document.createElement('div');
+        col.className = 'year-col';
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'year-bar-btn'
+          + (item.year === 2026 ? ' is-current' : '')
+          + (item.year === 2007 ? ' is-peak' : '');
+        const pct = Math.max(12, Math.round((item.count / maxHistory) * 100));
+        btn.style.height = `${pct}%`;
+        btn.setAttribute('aria-pressed', String(item.year === selectedYear));
+        btn.setAttribute('aria-label', `${item.year}: ${item.count} blog posts`);
+        btn.addEventListener('click', () => {
+          selectedYear = item.year;
+          renderHistoryChart();
+          const extra = item.year === 2007
+            ? ' — All-time record! (2.26 posts/day!)'
+            : item.year === 2026
+              ? ' — And counting! Just 4 away from 100.'
+              : item.year === 2003
+                ? ' — Where it all began.'
+                : '';
+          historyCalloutEl.innerHTML = `<span><strong>${item.year}:</strong> <strong>${item.count} posts</strong>${extra}</span><span class="stat-label">24-Year Total: 6,825</span>`;
+        });
+
+        const lbl = document.createElement('span');
+        lbl.className = 'year-lbl';
+        lbl.textContent = String(item.year).slice(2);
+
+        col.append(btn, lbl);
+        historyBarsEl.append(col);
+      });
+    }
+    renderHistoryChart();
+
+    /* 6. Random 2026 Post Roulette */
+    const rouletteEl = document.querySelector('#post-roulette-result');
+    document.querySelector('#btn-spin-post').addEventListener('click', () => {
+      const pick = ALL_POSTS[Math.floor(Math.random() * ALL_POSTS.length)];
+      rouletteEl.innerHTML = `<a href="${pick.u}" target="_blank" rel="noopener">${pick.t}</a> <span style="color:var(--text-muted);font-family:var(--font-mono);font-size:0.8rem">(${pick.d} &bull; ${pick.w} words)</span>`;
+    });
+
+    /* 7. Full 96-Post Explorer Native <dialog> */
+    const postListEl = document.querySelector('#post-list');
+    const searchInput = document.querySelector('#post-search');
+    const tagSelect = document.querySelector('#post-tag-filter');
+
+    const tagCounts = {};
+    ALL_POSTS.forEach(p => p.tags.forEach(t => {
+      const key = t.toLowerCase();
+      tagCounts[key] = (tagCounts[key] || 0) + 1;
+    }));
+    Object.entries(tagCounts).sort((a, b) => b[1] - a[1]).forEach(([tag, count]) => {
+      const opt = document.createElement('option');
+      opt.value = tag;
+      opt.textContent = `${tag} (${count})`;
+      tagSelect.append(opt);
+    });
+
+    function renderPostExplorer() {
+      const q = searchInput.value.trim().toLowerCase();
+      const selectedTag = tagSelect.value;
+      const filtered = ALL_POSTS.filter(p => {
+        const matchesQ = !q || p.t.toLowerCase().includes(q) || p.d.includes(q);
+        const matchesTag = !selectedTag || p.tags.some(t => t.toLowerCase() === selectedTag);
+        return matchesQ && matchesTag;
+      });
+      postListEl.innerHTML = '';
+      if (!filtered.length) {
+        const li = document.createElement('li');
+        li.textContent = 'No 2026 posts matched that filter.';
+        postListEl.append(li);
+        return;
+      }
+      filtered.forEach(p => {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = p.u;
+        a.target = '_blank';
+        a.rel = 'noopener';
+        a.textContent = p.t;
+
+        const meta = document.createElement('span');
+        meta.className = 'post-meta';
+        meta.textContent = `${p.d} • ${p.w}w`;
+
+        li.append(a, meta);
+        postListEl.append(li);
+      });
+    }
+
+    searchInput.addEventListener('input', renderPostExplorer);
+    tagSelect.addEventListener('change', renderPostExplorer);
+
+    explorerBtn.addEventListener('click', () => {
+      stopAutoplay();
+      renderPostExplorer();
+      explorerDialog.showModal();
+    });
+
+    closeExplorerBtn.addEventListener('click', () => explorerDialog.close());
+    explorerDialog.addEventListener('click', (e) => {
+      if (e.target === explorerDialog) explorerDialog.close();
+    });
+
+    /* 8. Copy Text Summary */
+    document.querySelector('#btn-copy-summary').addEventListener('click', async () => {
+      const summary = [
+        'RAYMOND CAMDEN // 2026 UNWRAPPED (Jan–Nov)',
+        '• 96 blog posts (6,825 all-time since 2003)',
+        '• 65,532 words | 9,522 lines of code | 335 code blocks',
+        '• Top Obsessions: JavaScript (48), Generative/Browser AI (26), Links For You (18), Astro (9)',
+        '• Plot Twist: Learned TypeScript (only a decade late!)',
+        '• Cat Compliance: 23 cat-powered posts',
+        '• Git Therapy: 180 commits (68 literally called "new post")',
+        '• React tutorials written: 0',
+        '• Achievement Unlocked: THE VANILLA AI CAT-WRANGLER'
+      ].join('\n');
+      try {
+        await navigator.clipboard.writeText(summary);
+        showToast('Copied 2026 Unwrapped summary!');
+      } catch {
+        showToast('Clipboard unavailable in this context');
+      }
+    });
+
+    /* 9. Downloadable 1200x630 PNG Share Card (Pure Canvas, Zero Deps) */
+    document.querySelector('#btn-download-card').addEventListener('click', () => {
+      const canvas = document.createElement('canvas');
+      canvas.width = 1200;
+      canvas.height = 630;
+      const ctx = canvas.getContext('2d');
+
+      // Background gradient
+      const bg = ctx.createLinearGradient(0, 0, 1200, 630);
+      bg.addColorStop(0, '#090914');
+      bg.addColorStop(0.55, '#131126');
+      bg.addColorStop(1, '#0b1416');
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, 1200, 630);
+
+      // Decorative radial glow
+      const glow = ctx.createRadialGradient(220, 140, 20, 220, 140, 420);
+      glow.addColorStop(0, 'rgba(198, 255, 74, 0.22)');
+      glow.addColorStop(1, 'rgba(198, 255, 74, 0)');
+      ctx.fillStyle = glow;
+      ctx.fillRect(0, 0, 1200, 630);
+
+      // Border frame
+      ctx.strokeStyle = '#ffd166';
+      ctx.lineWidth = 4;
+      ctx.strokeRect(28, 28, 1144, 574);
+
+      // Header kicker
+      ctx.fillStyle = '#c6ff4a';
+      ctx.font = '700 22px ui-monospace, monospace';
+      ctx.fillText('RAYMONDCAMDEN.COM // 2026 UNWRAPPED (JAN – NOV)', 64, 88);
+
+      // Main Title
+      ctx.fillStyle = '#ffffff';
+      ctx.font = '900 66px system-ui, -apple-system, sans-serif';
+      ctx.fillText('THE VANILLA AI', 64, 174);
+      ctx.fillStyle = '#ffd166';
+      ctx.fillText('CAT-WRANGLER', 64, 246);
+
+      // 4 KPI Boxes
+      const kpis = [
+        ['96', 'BLOG POSTS'],
+        ['65,532', 'WORDS TYPED'],
+        ['23', 'CAT POSTS'],
+        ['0', 'REACT DEMOS']
+      ];
+      kpis.forEach(([num, lbl], i) => {
+        const x = 64 + i * 272;
+        const y = 296;
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.06)';
+        ctx.fillRect(x, y, 250, 134);
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.16)';
+        ctx.lineWidth = 1.5;
+        ctx.strokeRect(x, y, 250, 134);
+        ctx.fillStyle = i === 3 ? '#ff4d6d' : '#38f2d4';
+        ctx.font = '900 46px system-ui, sans-serif';
+        ctx.fillText(num, x + 22, y + 70);
+        ctx.fillStyle = '#b2b5cc';
+        ctx.font = '700 17px ui-monospace, monospace';
+        ctx.fillText(lbl, x + 22, y + 108);
+      });
+
+      // Footer tagline
+      ctx.fillStyle = '#f5f5fa';
+      ctx.font = '600 24px system-ui, sans-serif';
+      ctx.fillText('9,522 lines of code  •  180 git commits (68 called "new post")  •  5 talks', 64, 496);
+      ctx.fillStyle = '#b2b5cc';
+      ctx.font = '500 20px ui-monospace, monospace';
+      ctx.fillText('6,825 total blog posts since 2003  •  Finally learned TypeScript in September', 64, 542);
+
+      const link = document.createElement('a');
+      link.download = 'raymond-camden-2026-unwrapped.png';
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+      showToast('Downloaded PNG share card!');
+    });
+
+    /* 10. Confetti Engine (Strictly honors prefers-reduced-motion) */
+    const confettiCanvas = document.querySelector('#confetti-canvas');
+    const cCtx = confettiCanvas.getContext('2d');
+    let confettiPieces = [];
+    let confettiRunning = false;
+
+    function launchConfetti() {
+      if (prefersReducedMotion()) {
+        showToast('Confetti skipped (Reduced Motion enabled)');
+        return;
+      }
+      confettiCanvas.width = window.innerWidth;
+      confettiCanvas.height = window.innerHeight;
+      const colors = ['#c6ff4a', '#38f2d4', '#ff4d6d', '#ffd166', '#a855f7', '#52a9ff'];
+      for (let i = 0; i < 95; i++) {
+        confettiPieces.push({
+          x: Math.random() * confettiCanvas.width,
+          y: -20 - Math.random() * 140,
+          w: 7 + Math.random() * 7,
+          h: 5 + Math.random() * 6,
+          vx: (Math.random() - 0.5) * 3.5,
+          vy: 2.8 + Math.random() * 4.5,
+          rot: Math.random() * Math.PI * 2,
+          vrot: (Math.random() - 0.5) * 0.18,
+          color: colors[i % colors.length],
+          life: 1
+        });
+      }
+      if (!confettiRunning) {
+        confettiRunning = true;
+        requestAnimationFrame(tickConfetti);
+      }
+    }
+
+    function tickConfetti() {
+      cCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+      confettiPieces = confettiPieces.filter(p => p.y < confettiCanvas.height + 30 && p.life > 0.02);
+      for (const p of confettiPieces) {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.rot += p.vrot;
+        p.vy += 0.05;
+        if (p.y > confettiCanvas.height * 0.72) p.life -= 0.025;
+        cCtx.save();
+        cCtx.globalAlpha = Math.max(0, p.life);
+        cCtx.translate(p.x, p.y);
+        cCtx.rotate(p.rot);
+        cCtx.fillStyle = p.color;
+        cCtx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+        cCtx.restore();
+      }
+      if (confettiPieces.length) {
+        requestAnimationFrame(tickConfetti);
+      } else {
+        confettiRunning = false;
+        cCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+      }
+    }
+
+    document.querySelector('#btn-confetti').addEventListener('click', launchConfetti);
+
+    /* Initial sync on load (silent to live region) */
+    updateLiveIndicators(0);
+    updateControlDisabledStates(0);
+  </script>
+</body>
+</html>
