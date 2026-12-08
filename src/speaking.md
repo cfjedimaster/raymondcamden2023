@@ -17,7 +17,15 @@ just <a href="/contact">drop me a line</a>, and I'll get back to you as soon as 
 
 <h3>My Next Events</h3>
 
+<p>
+<a href="https://www.meetup.com/techacademy/events/317694297/">Tech Talk: Building for the Web in the Age of AI with Raymond Camden</a><br/>
+The Tech Academy<br/>
+Online, January 8, 2027
+</p>
+
+<!--
 Nothing planned currently. Invite me to speak at your event! 
+-->
 
 <h3>My Past Events</h3>
 
