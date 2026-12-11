@@ -58,7 +58,10 @@ body_class: home-template
                     <li><a href="/" {% if page.url == "/" %}class="active"{% endif %}>Home</a></li>
                     <li><a href="/about" {% if page.url == "/about/" %}class="active"{% endif %}>About</a></li>
                     <li><a href="/speaking" {% if page.url == "/speaking/" %}class="active"{% endif %}>Speaking</a></li>
+                    {% comment %}
                     <li><a href="/stuff" {% if page.url == "/stuff/" %}class="active"{% endif %}>Stuff</a></li>
+                    {% endcomment %}
+                    <li><a href="https://portfolio.raymondcamden.com">Portfolio</a></li>
                 </ul>
                 <div class="search-box">
                     <input type="text" placeholder="Search posts..." id="search" aria-label="Search posts">
