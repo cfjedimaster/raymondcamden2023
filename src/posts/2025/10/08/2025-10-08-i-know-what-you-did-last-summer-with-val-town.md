@@ -11,6 +11,11 @@ description: An update to my horror themed web app
 
 With Halloween a few weeks away, it's officially spooky season. My wife and I usually plan our costumes *months* in advance (mine's been ready since July or so) and we love decorating the house (and yard) with all kind of fun and darkly horrific decorations. Two years ago, I built a great Halloween-themed web app using Glitch and Cloudflare: [I Know What You Did Last Summer (With Glitch and Cloudflare)](https://www.raymondcamden.com/2023/08/04/i-know-what-you-did-last-summer-with-glitch-and-cloudflare)
 
+{% callout %}
+Val.Town is being shut down, so I moved the project here: <https://randomhorrormovie.netlify.app/>. You can also find a link
+in the footer to the latest code.
+{% endcallout %}
+
 Unfortunately, [Glitch](https://glitch.com/) is no more. These things happen and I have to thank the Glitch folks for creating an incredibly cool resource and also helping people safely migrate off their platform. One of my projects was the Halloween project from two years ago. While the serverless function was running on Cloudflare, and I could have moved the HTML resources there, I decided to try another platform, [val.town](https://www.val.town/dashboard).
 
 val.town is a service I've played with a few times before (most recently earlier this year with my [park ride timer app](https://www.raymondcamden.com/2025/05/15/finding-your-next-amusement-park-ride-with-apis)) but haven't really dug deep into it. Initially I only considered val.town as a cool serverless host, but you can host complete web apps there as well.  Their [home page](https://www.val.town) cheekily refer to themselves as "Zapier for know-code engineers", which I just love. They've got a [generous free tier](https://www.val.town/pricing) so you can test things out. If you want to learn more, check out their [docs](https://docs.val.town/) and signup. (Tell em I sent you. For every 500 referrals I get a brownie point!) 
