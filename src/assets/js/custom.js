@@ -2,7 +2,7 @@ let searchInput;
 
 document.addEventListener('DOMContentLoaded', () => {
 
-    searchInput = document.getElementById('search');
+    searchInput = document.querySelector('#search');
     let searchButton = document.querySelector('.search-box button');
 
     if (searchInput && searchButton) {
@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
         //doRecommendations();
     }
 
-    let moonPhaseSpan = document.getElementById('moonPhase');
+    let moonPhaseSpan = document.querySelector('#moonPhase');
     if (!moonPhaseSpan) return;
 
     let currentPhase = getCurrentMoonPhase();
@@ -62,14 +62,17 @@ document.addEventListener('DOMContentLoaded', () => {
     moonPhaseSpan.title = `Current lunar phase: ${currentPhase}`;
     moonPhaseSpan.textContent = letter;
 
-    registerTools();
-
 });
 
 function performSearch() {
     const query = searchInput.value.trim();
     if (query) {
-        window.location.href = `/search/?search=${encodeURIComponent(query)}`;
+        const target = `/search/?search=${encodeURIComponent(query)}`;
+        if (typeof window.__siteNavigate === 'function') {
+            window.__siteNavigate(target);
+        } else {
+            window.location.href = target;
+        }
     }
 }
 
@@ -191,26 +194,289 @@ function getCurrentMoonPhase() {
     return 'New Moon'; // Should loop back to new moon
 }
 
-async function registerTools() {
-    if (!('modelContext' in navigator)) return;
-    console.log('modelContext exists');
+(() => {
+    const ALGOLIA_APP_ID = '0FJBPN4K5D';
+    const ALGOLIA_SEARCH_KEY = '8f741f50b983176875b65e252402b140';
+    const ALGOLIA_INDEX = 'raymondcamden';
+    const SUBSCRIBE_API = '/api/newsletter-signup?email=';
+    const SITE_HOSTS = new Set(['www.raymondcamden.com', 'raymondcamden.com']);
 
-    const listCategories = {
-        name: "listCategories",
-        description: "List categories available for blog posts",
-        inputSchema: {
-            type: "object",
-            properties: {},
-        },
-        execute: () => {
-            console.log('mcp tool running');
-            return ['ai', 'javascript', 'apis', 'web standards'];
-        },
-        annotations: { readOnlyHint: false, untrustedContentHint: true },
-    };
+    let siteIndexPromise = null;
 
-    const controller = new AbortController();
-    navigator.modelContext.registerTool(listCategories, { signal: controller.signal });
-    console.log('mcp tool registered');
+    function textResult(data) {
+        const text = typeof data === 'string' ? data : JSON.stringify(data, null, 2);
+        return { content: [{ type: 'text', text }] };
+    }
 
-}
+    function normalizeSitePath(rawUrl) {
+        if (typeof rawUrl !== 'string' || !rawUrl.trim()) {
+            throw new Error('A non-empty path or site URL is required.');
+        }
+
+        const parsed = new URL(rawUrl.trim(), window.location.origin);
+        const isCurrentOrigin = parsed.origin === window.location.origin;
+        const isProdSite = SITE_HOSTS.has(parsed.hostname.toLowerCase());
+
+        if (!isCurrentOrigin && !isProdSite) {
+            throw new Error(`Refusing to navigate outside this site: ${rawUrl}`);
+        }
+
+        if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') {
+            throw new Error(`Unsupported URL protocol: ${parsed.protocol}`);
+        }
+
+        return `${parsed.pathname}${parsed.search}${parsed.hash}`;
+    }
+
+    function navigateSite(rawUrl) {
+        const targetPath = normalizeSitePath(rawUrl);
+        if (typeof window.__siteNavigate === 'function') {
+            return window.__siteNavigate(targetPath);
+        }
+        window.location.assign(targetPath);
+        return targetPath;
+    }
+
+    async function loadSiteIndex() {
+        if (!siteIndexPromise) {
+            siteIndexPromise = fetch('/site-index.json').then(async (res) => {
+                if (!res.ok) {
+                    siteIndexPromise = null;
+                    throw new Error(`Failed to load /site-index.json (${res.status})`);
+                }
+                return res.json();
+            });
+        }
+        return siteIndexPromise;
+    }
+
+    function stripHtml(value) {
+        if (typeof value !== 'string') return '';
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(value, 'text/html');
+        return (doc.body.textContent || '').replace(/\s+/g, ' ').trim();
+    }
+
+    function registerSiteTools() {
+        if (!document.modelContext || typeof document.modelContext.registerTool !== 'function') {
+            return;
+        }
+
+        // 1. Search blog posts via Algolia
+        document.modelContext.registerTool({
+            name: 'posts.search',
+            description:
+                'Search Raymond Camden\'s blog posts by keyword or topic. Returns matching post titles, relative URLs (which can be passed to site.navigate), publication dates, and short excerpts, plus a link to the full search page.',
+            inputSchema: {
+                type: 'object',
+                properties: {
+                    query: {
+                        type: 'string',
+                        description: 'Search keywords or phrase (e.g. "eleventy", "web components", "generative ai").',
+                    },
+                    limit: {
+                        type: 'integer',
+                        minimum: 1,
+                        maximum: 20,
+                        description: 'Maximum number of matching posts to return (default 5).',
+                    },
+                },
+                required: ['query'],
+            },
+            annotations: {
+                readOnlyHint: true,
+                idempotentHint: true,
+            },
+            async execute({ query, limit = 5 }) {
+                const trimmed = typeof query === 'string' ? query.trim() : '';
+                if (!trimmed) {
+                    return textResult({ error: 'Search query cannot be empty.' });
+                }
+
+                const hitsPerPage = Math.min(Math.max(Number(limit) || 5, 1), 20);
+                const endpoint = `https://${ALGOLIA_APP_ID}-dsn.algolia.net/1/indexes/${ALGOLIA_INDEX}/query`;
+
+                const response = await fetch(endpoint, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'X-Algolia-Application-Id': ALGOLIA_APP_ID,
+                        'X-Algolia-API-Key': ALGOLIA_SEARCH_KEY,
+                    },
+                    body: JSON.stringify({
+                        query: trimmed,
+                        hitsPerPage,
+                        attributesToRetrieve: ['title', 'url', 'date', 'categories', 'tags'],
+                        attributesToSnippet: ['content:30'],
+                    }),
+                });
+
+                if (!response.ok) {
+                    throw new Error(`Search request failed (${response.status})`);
+                }
+
+                const data = await response.json();
+                const results = (data.hits || []).map((hit) => ({
+                    title: hit.title,
+                    url: hit.url ? normalizeSitePath(hit.url) : '',
+                    date: hit.date ? new Date(hit.date).toISOString().slice(0, 10) : '',
+                    categories: hit.categories || [],
+                    snippet: stripHtml(hit._snippetResult?.content?.value || ''),
+                }));
+
+                return textResult({
+                    query: trimmed,
+                    totalMatches: data.nbHits ?? results.length,
+                    searchPageUrl: `/search/?search=${encodeURIComponent(trimmed)}`,
+                    results,
+                });
+            },
+        });
+
+        // 2. Navigate to a page on the site
+        document.modelContext.registerTool({
+            name: 'site.navigate',
+            description:
+                'Navigate the visitor\'s browser to a page on Raymond Camden\'s site. Accepts relative paths like "/", "/about/", "/speaking/", "/now/", "/subscribe/", "/categories/", "/search/?search=cats", or any blog post URL returned by posts.search or posts.getRecent.',
+            inputSchema: {
+                type: 'object',
+                properties: {
+                    path: {
+                        type: 'string',
+                        description: 'Relative path or site URL to open (e.g. "/about/", "/categories/javascript/", or a post URL).',
+                    },
+                },
+                required: ['path'],
+            },
+            annotations: {
+                readOnlyHint: false,
+                idempotentHint: true,
+            },
+            async execute({ path }) {
+                const targetPath = navigateSite(path);
+                return textResult({
+                    navigated: true,
+                    url: targetPath,
+                });
+            },
+        });
+
+        // 3. List all real blog categories
+        document.modelContext.registerTool({
+            name: 'posts.listCategories',
+            description:
+                'List all blog post categories on the site along with post counts and category page URLs.',
+            inputSchema: {
+                type: 'object',
+                properties: {},
+            },
+            annotations: {
+                readOnlyHint: true,
+                idempotentHint: true,
+            },
+            async execute() {
+                const index = await loadSiteIndex();
+                return textResult({
+                    totalCategories: index.categories.length,
+                    categories: index.categories,
+                });
+            },
+        });
+
+        // 4. Get recent blog posts (optionally filtered by category)
+        document.modelContext.registerTool({
+            name: 'posts.getRecent',
+            description:
+                'Get the most recent blog posts published on the site, optionally filtered by category slug. Returns title, relative URL, date, categories, tags, and excerpt.',
+            inputSchema: {
+                type: 'object',
+                properties: {
+                    limit: {
+                        type: 'integer',
+                        minimum: 1,
+                        maximum: 25,
+                        description: 'Number of recent posts to return (default 5, max 25).',
+                    },
+                    category: {
+                        type: 'string',
+                        description: 'Optional category name or slug to filter recent posts by (case-insensitive).',
+                    },
+                },
+            },
+            annotations: {
+                readOnlyHint: true,
+                idempotentHint: true,
+            },
+            async execute({ limit = 5, category } = {}) {
+                const index = await loadSiteIndex();
+                const max = Math.min(Math.max(Number(limit) || 5, 1), 25);
+                let posts = index.recentPosts || [];
+
+                if (typeof category === 'string' && category.trim()) {
+                    const normalize = (value) => value.trim().toLowerCase().replace(/[-\s]+/g, ' ');
+                    const needle = normalize(category);
+                    posts = posts.filter((post) =>
+                        (post.categories || []).some((cat) => normalize(cat) === needle)
+                    );
+                }
+
+                return textResult({
+                    count: Math.min(posts.length, max),
+                    posts: posts.slice(0, max),
+                });
+            },
+        });
+
+        // 5. Subscribe an email address to the blog newsletter (confirm first!)
+        document.modelContext.registerTool({
+            name: 'newsletter.subscribe',
+            description:
+                'Subscribe a visitor\'s email address to Raymond Camden\'s daily blog newsletter. Always confirm the email address with the visitor before calling.',
+            inputSchema: {
+                type: 'object',
+                properties: {
+                    email: {
+                        type: 'string',
+                        format: 'email',
+                        description: 'The visitor\'s email address to subscribe.',
+                    },
+                },
+                required: ['email'],
+            },
+            annotations: {
+                readOnlyHint: false,
+                destructiveHint: true,
+            },
+            async execute({ email }) {
+                const cleaned = typeof email === 'string' ? email.trim() : '';
+                if (!cleaned || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cleaned)) {
+                    return textResult({ subscribed: false, error: 'Please provide a valid email address.' });
+                }
+
+                const statusEl = document.querySelector('#subStatus') || document.querySelector('#statusP');
+                const emailInput = document.querySelector('#subEmail') || document.querySelector('#emailField');
+                if (emailInput) emailInput.value = cleaned;
+                if (statusEl) statusEl.textContent = 'Attempting to subscribe you...';
+
+                const response = await fetch(`${SUBSCRIBE_API}${encodeURIComponent(cleaned)}`);
+                if (response.status === 404) {
+                    const msg = 'Newsletter signup endpoint is unavailable in static-only dev mode (run with Netlify Dev to test /api/newsletter-signup).';
+                    if (statusEl) statusEl.textContent = msg;
+                    return textResult({ subscribed: false, error: msg });
+                }
+
+                const result = await response.json();
+                if (result.creation_date) {
+                    if (statusEl) statusEl.textContent = 'You have been subscribed!';
+                    return textResult({ subscribed: true, email: cleaned, message: 'Subscribed to the newsletter.' });
+                }
+
+                const detail = result.detail || 'Subscription request was not accepted.';
+                if (statusEl) statusEl.textContent = `There was an error: ${detail}`;
+                return textResult({ subscribed: false, email: cleaned, error: detail });
+            },
+        });
+    }
+
+    registerSiteTools();
+})();

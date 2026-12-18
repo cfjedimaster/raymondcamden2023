@@ -1,0 +1,53 @@
+---
+permalink: /site-index.json
+eleventyExcludeFromCollections: true
+---
+{% assign recent = collections.posts | reverse -%}
+{
+  "pages": [
+    { "name": "Home", "url": "/", "description": "Latest blog posts and intro" },
+    { "name": "About", "url": "/about/", "description": "Biography and background" },
+    { "name": "Speaking", "url": "/speaking/", "description": "Conference talks and presentations" },
+    { "name": "Now", "url": "/now/", "description": "What Raymond is currently working on, reading, and watching" },
+    { "name": "Search", "url": "/search/", "description": "Full-text search across all blog posts" },
+    { "name": "Categories", "url": "/categories/", "description": "Browse all post categories" },
+    { "name": "All Posts", "url": "/all/", "description": "Complete archive of every blog post" },
+    { "name": "Subscribe", "url": "/subscribe/", "description": "Newsletter and RSS feed signup" },
+    { "name": "Sponsors", "url": "/sponsors/", "description": "Sponsorship and support options" },
+    { "name": "Contact", "url": "/contact/", "description": "How to get in touch" },
+    { "name": "Resume", "url": "/resume/", "description": "Career history and resume" }
+  ],
+  "categories": [
+    {% for cat in collections.categories -%}
+    {% assign catPosts = collections.posts | getByCategory: cat -%}
+    {
+      "name": {{ cat | fixcattag | titlecase | json }},
+      "slug": {{ cat | json }},
+      "url": {{ cat | myEscape | prepend: "/categories/" | append: "/" | json }},
+      "count": {{ catPosts | size }}
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor -%}
+  ],
+  "recentPosts": [
+    {% for post in recent limit:25 -%}
+    {% assign rawExcerpt = post.data.description -%}
+    {% unless rawExcerpt %}{% assign rawExcerpt = post.templateContent | algExcerpt | strip | slice: 0, 220 %}{% endunless -%}
+    {
+      "title": {{ post.data.title | json }},
+      "url": {{ post.url | json }},
+      "date": {{ post.date | date: "%Y-%m-%d" | json }},
+      "categories": [
+        {% for cat in post.data.categories -%}
+        {{ cat | json }}{% unless forloop.last %},{% endunless %}
+        {% endfor -%}
+      ],
+      "tags": [
+        {% for tag in post.data.tags -%}
+        {{ tag | json }}{% unless forloop.last %},{% endunless %}
+        {% endfor -%}
+      ],
+      "excerpt": {{ rawExcerpt | json }}
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor -%}
+  ]
+}
