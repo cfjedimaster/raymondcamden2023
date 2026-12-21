@@ -8,6 +8,7 @@ body_class: post-template
 		<h1>{{title | escape}}</h1>
 		<div class="post-meta">
 			<time datetime="{{ page.date | date: "%Y-%m-%d" }}">{{ page.date | date: "%B %e, %Y" }}</time>
+			| <span class="neatstats-counter" data-style="plain" data-label="Views: " style="color: var(--text-muted);font-size: 0.9rem;"></span>
 			<span class="categories">
 				{% for cat in categories %}
 					<a href="/categories/{{ cat | downcase | myEscape}}">{{cat}}</a>

@@ -1,31 +1,31 @@
 export default async (req, context) => {
   let buttondownKey = process.env.BUTTONDOWNKEY;
-  let goatCounterKey = process.env.GOATCOUNTER_API_KEY;
+  let neatStatsKey = process.env.NEATSTATS_KEY;
 
-  let [buttondownRequest, goatCounterRequest] = await Promise.all([
+  let [buttondownRequest, neatStatsRequest] = await Promise.all([
     fetch('https://api.buttondown.email/v1/subscribers?type=regular', {
       headers: {
         Authorization: `Token ${buttondownKey}`,
       },
     }),
-    fetch('https://raymondcamden.goatcounter.com/api/v0/stats/hits', {
+    fetch('https://neatstats.net/api/v1/sites/www.raymondcamden.com/pages?range=7d', {
       headers: {
-        Authorization: `Bearer ${goatCounterKey}`,
+        Authorization: `Bearer ${neatStatsKey}`,
       },
     }),
   ]);
 
-  if (!buttondownRequest.ok || !goatCounterRequest.ok) {
+  if (!buttondownRequest.ok || !neatStatsRequest.ok) {
     return Response.json({ error: 'Unable to load stats.' }, { status: 502 });
   }
 
-  let [buttondownData, goatCounterData] = await Promise.all([
+  let [buttondownData, neatStatsData] = await Promise.all([
     buttondownRequest.json(),
-    goatCounterRequest.json(),
+    neatStatsRequest.json(),
   ]);
 
-  let topPages = goatCounterData.hits
-    .map(hit => ({ path: hit.path, title: hit.title, count: hit.count }))
+  let topPages = Object.entries(neatStatsData.data)
+    .map(([path, count]) => ({ path, title: path, count }))
     .sort((a, b) => b.count - a.count)
     .slice(0, 10);
 
@@ -36,5 +36,5 @@ export default async (req, context) => {
 };
 
 export const config = {
-  path:"/api/get-stats"
+  path: "/api/get-stats"
 }
