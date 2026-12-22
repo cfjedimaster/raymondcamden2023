@@ -49,56 +49,26 @@ permalink: /stats.json
 	lastPost = collections.posts[collections.posts.length-1];
 
 	avgWords = totalWords/collections.posts.length;
-%>
 
-{
-	"totalPosts":<%=  collections.posts.length %>,
-	"totalCategories": <%= Object.keys(cats).length %>,
-	"totalTags": <%= Object.keys(tags).length %>,
-	"totalWords": <%= totalWords %>,
-	"averageWordsPerPost": <%= avgWords %>,
-	"firstPost": {
-		"title":"<%= firstPost.data.title %>",
-		"published":"<%= firstPost.data.date %>",
-		"url":"<%= site.url %><%= firstPost.url %>"
-	},
-	"lastPost": {
-		"title":"<%= lastPost.data.title %>",
-		"published":"<%= lastPost.data.date %>",
-		"url":"<%= site.url %><%= lastPost.url %>"
-	},
-	"postsPerCategory":[
-		<% 
-		let doneOne = false;
-		for(let cat in cats) {
-		%> 
-			<% if(doneOne) {  %>
-				,
-			<% 
-				} else { 
-					doneOne = true;
-				}
-			%>
-			{ "name": "<%= cat %>" , "size": <%= cats[cat] %> }
-		<% } %>
-	],
-	"postsPerTag":[
-		<% 
-		doneOne = false;
-		for(let tag in tags) {
-		%> 
-		<% if(doneOne) {  %>
-				,
-			<% 
-				} else { 
-					doneOne = true;
-				}
-			%>
-
-			{ "name": "<%= tag %>" , "size": <%= tags[tag] %> }
-		<% } %>
-	],
-	"dates":"<%= dateOb.join(',') %>",
-	"yearCatTagStats": <%- JSON.stringify(yearCatTagStats) %>
-
-}
+	let stats = {
+		totalPosts: collections.posts.length,
+		totalCategories: Object.keys(cats).length,
+		totalTags: Object.keys(tags).length,
+		totalWords,
+		averageWordsPerPost: avgWords,
+		firstPost: {
+			title: firstPost.data.title,
+			published: firstPost.data.date,
+			url: `${site.url}${firstPost.url}`
+		},
+		lastPost: {
+			title: lastPost.data.title,
+			published: lastPost.data.date,
+			url: `${site.url}${lastPost.url}`
+		},
+		postsPerCategory: Object.entries(cats).map(([name, size]) => ({ name, size })),
+		postsPerTag: Object.entries(tags).map(([name, size]) => ({ name, size })),
+		dates: dateOb.join(','),
+		yearCatTagStats
+	};
+%><%- JSON.stringify(stats, null, '\t') %>
