@@ -9,9 +9,7 @@ permalink: /2006/02/19/book-review-stephen-kings-cell
 guid: 1110
 ---
 
-<iframe align="left" 
-		src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=0743292332&nou=1&fc1=000000&IS2=1&lt1=_top&lc1=0000ff&bc1=000000&bg1=ffffff&f=ifr" 
-		style="width:120px;height:240px;margin-right: 10px" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/0743292332?tag=raymondcamden-20" rel="sponsored nofollow">Cell on Amazon</a>
 
 I still remember the first King book I read - Carrie. I was pretty young, probably too young, but I remember really enjoying the book and trying to pick up every other King book I could find. I continued to do so as I grew up, but I noticed something. During my college years, it seemed like King began to slip. Books like "Rose Madder" and "Bag of Bones" simply just, well, sucked. It seemed like King had lot his edge. Not all his books were bad, but for the first time I found myself not rushing out to buy his books as soon as they were released. In fact, I still have a few books in my collection that I just haven't bothered to read yet.
 

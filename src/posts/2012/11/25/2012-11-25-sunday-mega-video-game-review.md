@@ -25,7 +25,7 @@ The graphics are top notch as well as the sound track, but after playing for 10 
 
 Over all - this is definitely my favorite Forza yet. 
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=B0050SYDEQ&nou=1&ref=qf_sp_asin_til&fc1=000000&IS2=1&lt1=_top&m=amazon&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/B0050SYDEQ?tag=raymondcamden-20" rel="sponsored nofollow">Forza Horizon on Amazon</a>
 
 <h2>Black Ops 2</h2>
 
@@ -35,7 +35,7 @@ I've spent more time in multi-player though and I'm really enjoying it. MP in BO
 
 Over all, I'm not quite sure I'd recommend this. I know MP is huge for some folks, but I expect both a strong SP and MP in a COD game. (Note I said in a COD game, not all games. I very rarely do MP outside of COD.) I'm definitely going to finish the SP for BO2 and hope it improves a bit.
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=B007XVTR3K&nou=1&ref=qf_sp_asin_til&fc1=000000&IS2=1&lt1=_top&m=amazon&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/B007XVTR3K?tag=raymondcamden-20" rel="sponsored nofollow">Call of Duty: Black Ops II on Amazon</a>
 
 <h2>Halo 4</h2>
 
@@ -49,4 +49,4 @@ And what about MP? To be honest, I don't like Halo MP. I know I said that for CO
 
 Finally, Halo 4 was purchased via my Amazon Wish List. Unfortunately, Amazon does a pretty poor job of telling me who gets me what. So if you are reading this and your purchased this for me, thank you!
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=B0050SYX8W&nou=1&ref=qf_sp_asin_til&fc1=000000&IS2=1&lt1=_top&m=amazon&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/B0050SYX8W?tag=raymondcamden-20" rel="sponsored nofollow">Halo 4 on Amazon</a>

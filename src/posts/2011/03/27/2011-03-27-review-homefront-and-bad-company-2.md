@@ -13,7 +13,7 @@ I recently finished two <i>very</i> different shooters (for the XBox 360) and th
 <!--more-->
 <h2>Homefront</h2>
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?lt1=_top&bc1=000000&IS2=1&nou=1&bg1=FFFFFF&fc1=000000&lc1=0000FF&t=raymondcamden-20&o=1&p=8&l=as1&m=amazon&f=ifr&ref=qf_sp_asin_til&asins=B003Q53VZC" style="width:120px;height:240px;float:left;margin-right:10px" scrolling="no" marginwidth="0" marginheight="0" frameborder="0" ></iframe>
+<a href="https://www.amazon.com/dp/B003Q53VZC?tag=raymondcamden-20" rel="sponsored nofollow">Homefront on Amazon</a>
 
 Homefront - the game that apparently everyone hates. All I heard was about how badly this game was reviewed. Apparently it even sent the company's stock prices into a tailspin. I'm not sure about other reviewers, but I freaking loved it. The basic premise is simple. In the future, a unified Korea has grown extremely powerful and attempts to take over the United States. That sounds pretty far fetched, but the intro video to the game makes you a believer. 
 
@@ -39,7 +39,7 @@ One last note - the difficulty in Homefront is pretty darn hard. It never got to
 
 <h2>Battlefield: Bad Company 2</h2>
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=B003VWGBC0&nou=1&ref=qf_sp_asin_til&fc1=000000&IS2=1&lt1=_top&m=amazon&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr" style="width:120px;height:240px;float:left;margin-right:10px" scrolling="no" marginwidth="0" marginheight="0" frameborder="0" ></iframe>
+<a href="https://www.amazon.com/dp/B003VWGBC0?tag=raymondcamden-20" rel="sponsored nofollow">Battlefield: Bad Company 2 on Amazon</a>
 
 I really had no expectations for Bad Company 2. I never played the first part and had not tried a Battlefield game since I had a PC back 5 years or so ago. I had hoped for a Modern Warfare clone. Considering that I consider Modern Warfare to be one of the best games ever made, a clone would be fine by me. I was pretty surprised though. The tone of the game is very different from Modern Warfare, primarily in terms of the humor in the game. Don't get me wrong - you've got serious stuff going on - lots of drama, but the game has a lot more joking around than MW. Primarily this is via the cast of characters in your group. Each of the three guys with you have a distinct personality and all bring something to the game. It just made the game more personable I think then the Modern Warfare series. Speaking of MW, Bad Company 2 has a few zingers towards that game which are <i>incredibly</i> funny if you're paying attention. The story is pretty cool too. Not as dramatic as Homefront, but certainly good enough. This may sound crazy - but towards the beginning I was reminded a bit of "Lost". I won't say why as it would be a mild spoiler, but maybe those of you who played will agree with me. (Or just call me crazy - go for it. ;)
 

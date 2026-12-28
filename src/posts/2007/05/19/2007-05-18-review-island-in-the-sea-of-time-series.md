@@ -9,7 +9,7 @@ permalink: /2007/05/19/review-island-in-the-sea-of-time-series
 guid: 2050
 ---
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=0451456750&fc1=000000&IS2=1&lt1=_top&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr&npa=1" style="width:120px;height:240px;padding-right: 10px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0" align="left"></iframe>
+<a href="https://www.amazon.com/dp/0451456750?tag=raymondcamden-20" rel="sponsored nofollow">Island in the Sea of Time on Amazon</a>
 
 A few weeks ago I finished the "Island in the Sea of Time" series. This is a trilogy by S. M. Stirling. If you read my <a href="http://ray.camdenfamily.com/index.cfm/2006/2/7/Review-Dies-the-Fire-by-S-M-Stirling">review</a> of "Dies the Fire", then you know that I enjoy his stories but find his writing a bit lacking. What is interesting is that this series, which is older than the other books I read by Stirling, is much better written than his newer books. 
 

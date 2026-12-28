@@ -41,5 +41,4 @@ Probably the only negative I can think of is that there is no multiplayer, but h
 Sound good? Buy it via the link below and I get like a dollar or so that I'll put to my next video game.
 </p>
 
-<iframe style="width:120px;height:240px;" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=qf_sp_asin_til&ad_type=product_link&tracking_id=raymondcamden-20&marketplace=amazon&region=US&placement=B00DHF39KS&asins=B00DHF39KS&linkId=YBJZG64A2F3K24MZ&show_border=true&link_opens_in_new_window=false">
-</iframe>
+<a href="https://www.amazon.com/dp/B00DHF39KS?tag=raymondcamden-20" rel="sponsored nofollow">Wolfenstein: The New Order on Amazon</a>

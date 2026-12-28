@@ -22,9 +22,9 @@ Now I've heard that Halo 3 multiplayer and co-op is much better, but it is hard 
 <table>
 <tr>
 <td>
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=B000MKA60W&fc1=000000&IS2=1&lt1=_top&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/B000MKA60W?tag=raymondcamden-20" rel="sponsored nofollow">BioShock on Amazon</a>
 </td><td>
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=B000FRU0NU&fc1=000000&IS2=1&lt1=_top&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/B000FRU0NU?tag=raymondcamden-20" rel="sponsored nofollow">Halo 3 on Amazon</a>
 </td>
 </tr>
 </table>

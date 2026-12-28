@@ -9,7 +9,7 @@ permalink: /2007/02/25/lost-planet-review
 guid: 1859
 ---
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=B000G75AXY&fc1=000000&IS2=1&lt1=_top&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr&npa=1" style="width:120px;height:240px;margin-right: 10px" scrolling="no" marginwidth="0" marginheight="0" frameborder="0" align="left"></iframe>
+<a href="https://www.amazon.com/dp/B000G75AXY?tag=raymondcamden-20" rel="sponsored nofollow">Lost Planet: Extreme Condition on Amazon</a>
 
 I just finished playing Lost Planet for the XBox 360 and I thought I'd pass along my thoughts. Lost Planet is an arcade style shooter set on a desolate freezing cold planet. Much of the fighting takes place against the Akrid, a bug like race that reminded me a <i>lot</i> of Starship Troopers. You also fight against other humans, and there is quite a bit of mech fighting as well. 
 

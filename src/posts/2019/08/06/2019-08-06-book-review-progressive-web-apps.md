@@ -9,8 +9,7 @@ permalink: /2019/08/06/book-review-progressive-web-apps
 description: A look at Jason Grigsby's book on Progressive Web Apps
 ---
 
-<iframe style="width:120px;height:240px;float:left;margin-right:15px;margin-bottom:15px" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=tf_til&ad_type=product_link&tracking_id=raymondcamd06-20&marketplace=amazon&region=US&placement=1937557723&asins=1937557723&linkId=be13df8b41534b43b28503145215a5a7&show_border=true&link_opens_in_new_window=true&price_color=333333&title_color=0066c0&bg_color=ffffff">
-</iframe> 
+<a href="https://www.amazon.com/dp/1937557723?tag=raymondcamd06-20" rel="sponsored nofollow">Progressive Web Apps on Amazon</a> 
 
 A while ago the author of ["Progressive Web Apps"](https://abookapart.com/products/progressive-web-apps), [Jason Grigsby](https://twitter.com/grigs), graciously shared with me an advance copy of his book. Things happened and I fell a bit behind, but I finally found time to finish reading the book and thought I'd share my opinion. 
 Progressive Web Apps (PWAs) are easily one of the hottest topics now. I've been doing my own part to learn, write, and present, on the topic for about two years now, but honestly feel like I'm still just scratching the surface. It doesn't help that the technology behind PWA feels like it's changing every day. Not only do you have new APIs to learn, you have entirely new browser behaviors to figure out as well. It's a huge topic and one that I think will continue to be talked about heavily for years to come. 

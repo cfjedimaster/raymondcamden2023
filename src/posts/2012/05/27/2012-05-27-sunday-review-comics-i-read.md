@@ -37,7 +37,7 @@ I just started reading Fantastic Four. I wanted to read one "mainstream" comic, 
 
 If I had to recommend only one comic it would be "Locke and Key" by Joe Hill (who is also a damn good prose author as well). A very dark fantasy/horror series, it just wrapped up its fifth set and is wrapping up with a final story line. (I know some folks don't want to take a chance on a comic that never ends.) I'd also recommend "The Cape". 
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=1607064138&nou=1&ref=qf_sp_asin_til&fc1=000000&IS2=1&lt1=_top&m=amazon&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr" style="width:120px;height:240px;float:left;margin-right:10px" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/1607064138?tag=raymondcamden-20" rel="sponsored nofollow">Sweets on Amazon</a>
 
 For my final recommendation, try picking up "Sweets". This book was written by a local creator, Kody Chamberlain. I've known Kody for some time now and his work is pretty damn stellar. I made him promise me to draw me into his next series in exchange for some software I wasn't using anymore. All I hope is that I don't end up as a murder victim.
 

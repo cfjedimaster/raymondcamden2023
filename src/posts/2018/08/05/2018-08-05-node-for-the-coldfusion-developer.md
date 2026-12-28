@@ -407,8 +407,7 @@ You can find my Node junk here - <https://www.raymondcamden.com/tags/nodejs>.
 
 Buy the book! Yes, this book here... (and if you do I get a few cents):
 
-<iframe style="width:120px;height:240px;" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=qf_sp_asin_til&ad_type=product_link&tracking_id=raymondcamd06-20&marketplace=amazon&region=US&placement=1491949309&asins=1491949309&linkId=aaabe8497495881b7850161f9ff63aaf&show_border=true&link_opens_in_new_window=false&price_color=333333&title_color=0066c0&bg_color=ffffff">
-    </iframe>
+<a href="https://www.amazon.com/dp/1491949309?tag=raymondcamd06-20" rel="sponsored nofollow">Web Development with Node and Express on Amazon</a>
 
 I will warn you. This book is old and a new version is coming sometime soon. However, this book is so damn good - I'm serious - that I'd buy it even if out of date. I have a physical and ebook copy - that's how good it is. It was *perfect* for me as a ColdFusion developer because it focused heavily on how to do 'web stuff' in Express and used terminology I was already familiar with. I can't recommend this enough - so buy a few copies today!
 

@@ -9,7 +9,7 @@ permalink: /2010/03/19/quick-review-clean-code-by-robert-martin
 guid: 3755
 ---
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?lt1=_top&bc1=000000&IS2=1&nou=1&bg1=FFFFFF&fc1=000000&lc1=0000FF&t=raymondcamden-20&o=1&p=8&l=as1&m=amazon&f=ifr&asins=0132350882" style="width:120px;height:240px;float:left;margin-right:5px;margin-bottom:5px" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/0132350882?tag=raymondcamden-20" rel="sponsored nofollow">Clean Code on Amazon</a>
 
 A few months ago, <a href="http://www.briankotek.com/blog/">Brian Kotek</a> recommended I pick up a book called "Clean Code" by Robert C. Martin. I picked it up, put it in my "To Read" queue, and promptly forgot about it for a while. Then one day I had a long plane ride coming up and as I was wrapping up another book, I threw in "Clean Code" so I'd have something to start reading. (Am I the only who absolutely fears being on a plane with nothing to do?) 
 

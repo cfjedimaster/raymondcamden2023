@@ -18,9 +18,9 @@ Oh yeah - and I watched 300 in HD-DVD as well. I had seen it at the movies so I 
 <table>
 <tr>
 <td>
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=B000JGWD64&fc1=000000&IS2=1&lt1=_top&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr&npa=1" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/s?k=This%20Film%20Is%20Not%20Yet%20Rated&amp;tag=raymondcamden-20" rel="sponsored nofollow">This Film Is Not Yet Rated on Amazon</a>
 </td><td>
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=B000FZEU0Q&fc1=000000&IS2=1&lt1=_top&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr&npa=1" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/B000FZEU0Q?tag=raymondcamden-20" rel="sponsored nofollow">CSA: The Confederate States of America on Amazon</a>
 </td>
 </tr>
 </table>

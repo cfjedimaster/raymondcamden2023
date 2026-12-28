@@ -9,7 +9,7 @@ permalink: /2009/10/25/review-halo-odst
 guid: 3576
 ---
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?lt1=_top&bc1=000000&IS2=1&nou=1&bg1=FFFFFF&fc1=000000&lc1=0000FF&t=raymondcamden-20&o=1&p=8&l=as1&m=amazon&f=ifr&asins=B001HWB68K" style="width:120px;height:240px;margin-right:10px" scrolling="no" marginwidth="0" marginheight="0" frameborder="0" align="left"></iframe> 
+<a href="https://www.amazon.com/dp/B001HWB68K?tag=raymondcamden-20" rel="sponsored nofollow">Halo 3: ODST on Amazon</a> 
 
 This weekend I wrapped up Halo 3:ODST, the latest game in the venerable Halo saga. If you remember, I wasn't terribly happy with <a href="http://www.raymondcamden.com/index.cfm/2007/10/13/BioShock-versus-Halo-3">Halo 3</a>. It was something of a letdown from from Halo 2. Sure, it has great multiplayer, but while I enjoy MP I'm much more of a single player guy. I play at odd times and for short intervals typically (which is my primary Warcraft character will take years to hit 85) so I prefer a solid SP experience with an engaging story. Halo:ODST is everything I had wanted Halo 3 to be. Not just one story, but multiple. You play as the rookie member of a squad that has been separated. As you hunt down your squad mates you get to play through their experiences. This gives you multiple narratives that weave together quite well. It also gives you a nicely varied game play. Oh, and to add to that, there is a third storyline told through audio logs that is quite well done as well. 
 

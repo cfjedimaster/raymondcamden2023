@@ -9,7 +9,7 @@ permalink: /2008/10/05/review-star-wars-the-force-unleashed
 guid: 3042
 ---
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=B000R0URCE&fc1=000000&IS2=1&lt1=_top&m=amazon&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr" style="width:120px;height:240px;margin-right:10px;margin-bottom:10px" scrolling="no" marginwidth="0" marginheight="0" frameborder="0" align="left"></iframe>
+<a href="https://www.amazon.com/dp/B000R0URCE?tag=raymondcamden-20" rel="sponsored nofollow">Star Wars: The Force Unleashed on Amazon</a>
 
 Ok, so I'm a bit of a Star Wars <a href="http://www.raymondcamden.com/images/tat.jpg">nut</a> and I may not be the best person to write an <i>objective</i> review of a Star Wars game, but I have to say Star Wars: The Force Unleashed (TFU) is easily one of the best Star Wars games I've played, and the best on the latest generation video game consoles. Read on for more...
 <br clear="left">

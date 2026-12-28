@@ -23,5 +23,4 @@ If you have any interest at all in learning how to build games with web standard
 
 p.s. As a slightly off topic aside, this was my first introduction to <a href="http://modernizr.com/">Modernizr</a>. While I had certainly heard of it before, I had never actually used it. The game you develop in the book makes heavy use of it and I'm happy I had a chance to actually use it. I didn't know it had a loader feature with fallback support. That was pretty darn neat.
 
-<iframe style="width:120px;height:240px;" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=tf_til&ad_type=product_link&tracking_id=raymondcamden-20&marketplace=amazon&region=US&placement=1593275757&asins=1593275757&linkId=CZW66LERCBO724WG&show_border=true&link_opens_in_new_window=false">
-</iframe>
+<a href="https://www.amazon.com/dp/1593275757?tag=raymondcamden-20" rel="sponsored nofollow">Build an HTML5 Game on Amazon</a>

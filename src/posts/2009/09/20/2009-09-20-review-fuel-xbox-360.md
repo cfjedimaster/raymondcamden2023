@@ -9,7 +9,7 @@ permalink: /2009/09/20/review-fuel-xbox-360
 guid: 3533
 ---
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?lt1=_top&bc1=000000&IS2=1&nou=1&bg1=FFFFFF&fc1=000000&lc1=0000FF&t=raymondcamden-20&o=1&p=8&l=as1&m=amazon&f=ifr&asins=B001OAKUZU" style="width:120px;height:240px;align:left;margin-right:5px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0" align="left"></iframe>
+<a href="https://www.amazon.com/dp/B001OAKUZU?tag=raymondcamden-20" rel="sponsored nofollow">Fuel on Amazon</a>
 
 Fuel is an interesting concept for a racer, but unfortunately, I don't think the game ends up being worthwhile. It certainly starts off with an interesting concept. Global warming has wrecked the planet, created horrible storms, and most of humanity has retreated into protected cities. This leaves vast stretches of the country uninhabited and a perfect playground for racers. Right off the bat I thought this was interested. An "end of the world" type scenario where, for the most part, the world didn't actually end but instead turned into a playground. So not so much Mad Max per se, but something a bit more light. The world has an very blasted/ground up look to it. Forest fires, flooding, and storms have taken their toll and the game reflects this well. The closet example I can think of is the world of Fall Out 3. Both games do a good job with the environment. So what's the actual game like?
 

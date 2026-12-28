@@ -9,7 +9,7 @@ permalink: /2007/06/25/review-i-am-legend
 guid: 2147
 ---
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=031286504X&fc1=000000&IS2=1&lt1=_top&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr&npa=1" style="width:120px;height:240px;padding-right: 10px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0" align="left"></iframe>
+<a href="https://www.amazon.com/dp/031286504X?tag=raymondcamden-20" rel="sponsored nofollow">I Am Legend on Amazon</a>
 
 Last week I saw the trailer for the new Will Smith movie, <a href="http://iamlegend.warnerbros.com/">I Am Legend</a>. I thought it looked pretty cool, so I did some digging and discovered that it was based on a book by Richard Matheson. The concept sounded pretty interesting, so I ordered it via Amazon. Let me just say - there is no way in heck that Will Smith will be able to pull off this movie anywhere near as cool as the book was. The basic premise involves a man who is the sole survivor of a plague that has turned the world into vampires. What makes this story so darn interesting (and frankly blows away Ann Rice's yawnfest) is how deeply you get into the mind of the main character. 
 

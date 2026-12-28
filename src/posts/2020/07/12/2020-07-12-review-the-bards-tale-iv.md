@@ -9,8 +9,7 @@ permalink: /2020/07/12/review-the-bards-tale-iv
 description: A review of Bard's Tale IV
 ---
 
-<iframe style="width:120px;height:240px;float:left;margin-right:10px" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=tf_til&ad_type=product_link&tracking_id=raymondcamd06-20&marketplace=amazon&region=US&placement=B07TPVN3RR&asins=B07TPVN3RR&linkId=83b5fb2a2046991ad92824c0c7b431c6&show_border=true&link_opens_in_new_window=true&price_color=333333&title_color=0066c0&bg_color=ffffff">
-</iframe>
+<a href="https://www.amazon.com/dp/B07TPVN3RR?tag=raymondcamd06-20" rel="sponsored nofollow">The Bard's Tale IV: Director's Cut on Amazon</a>
 
 It's been sometime since I've posted a video game review. (My last one was a [review](https://www.raymondcamden.com/2018/11/09/a-review-of-my-arcade1up-machine) of my Arcade1Up machine and I still love it!) As I'm spending a lot more times indoors lately (thank you Corona!) I've had a chance to play quite a bit more and I figured it couldn't hurt to start up the review process again. I first ran across "Bards Table IV" (BT4 from now on) while perusing the list of games available on XBox Game Pass. This is their "Netflix-style" service that offers a library of games you can play for a monthly fee. At first, I thought it was a different game. 
 

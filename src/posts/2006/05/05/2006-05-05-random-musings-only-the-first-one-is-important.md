@@ -13,7 +13,7 @@ I fixed a bug with <a href="http://www.blogcfc.com">BlogCFC 5</a> where subscrib
 <!--more-->
 Still here? I did warn you this wasn't unimportant. Of course, it wouldn't be my blog if I didn't talk about Lost at least once. I must have been the last person to know about <a href="http://www.jayandjack.com/">The Lost Podcast</a>. I'm listening to it now and it's pretty good. I definitely agree with their assertion that "Henry" is the best thing on the show now. They also have a dang good <a href="http://jayandjack.com/wiki/index.php?title=The_Lost_Experience">wiki</a> on the Lost Experience. 
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=1401302769&fc1=000000&IS2=1&lt1=_top&lc1=0000ff&bc1=000000&bg1=ffffff&npa=1&f=ifr" style="width:120px;height:240px;margin-right: 10px" scrolling="no" marginwidth="0" marginheight="0" frameborder="0" align="left"></iframe>
+<a href="https://www.amazon.com/dp/1401302769?tag=raymondcamden-20" rel="sponsored nofollow">Bad Twin on Amazon</a>
 
 You can now also buy a novel from one of the Lost castaways: "Bad Twin", written by Gary Troup. The story was mentioned in the last episode. We saw Sawyer reading it and he was anxious to see how it ended. I've added it to my wishlist since, well, I can't <i>not</i> feed my Lost addiction.
 <br clear="left">

@@ -9,12 +9,7 @@ permalink: /2006/07/25/review-sin-city-monster-house
 guid: 1427
 ---
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=B000BCKFWK&fc1=000000&IS2=1&lt1=_top&lc1=0000ff&bc1=000000&bg1=ffffff&npa=1&f=ifr" 
-style="width:120px;height:240px;margin-right: 10px" 
-scrolling="no" 
-marginwidth="0" 
-marginheight="0" 
-frameborder="0" align="left"></iframe>
+<a href="https://www.amazon.com/dp/B000BCKFWK?tag=raymondcamden-20" rel="sponsored nofollow">Sin City on Amazon</a>
 
 So, I'm probably the last person to get around to seeing Sin City. It was wishlisted to me a few weeks ago and I finally made time to sit down and watch it. I have to say - this movie more than makes up for the director shoving "Shark Boy and Lava Girls" onto the world. This is easily one of the best films I've seen in a long time. The visual style is amazing and really brings the comic to life. I loved the different stories and how they worked together. I was reminded quite a bit of Pulp Fiction when watching it. 
 
