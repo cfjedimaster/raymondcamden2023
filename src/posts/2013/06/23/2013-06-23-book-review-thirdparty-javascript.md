@@ -9,7 +9,9 @@ permalink: /2013/06/23/book-review-thirdparty-javascript
 guid: 4970
 ---
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=1617290548&nou=1&ref=qf_sp_asin_til&fc1=000000&IS2=1&lt1=_top&m=amazon&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr" style="width:120px;height:240px;float:left;margin-right:10px;margin-bottom:10px" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe> "Third-Party JavaScript", by <a href="http://benv.ca/">Ben Vinegar</a> and <a href="http://anton.kovalyov.net/">Anton Kovalyov</a> is a fascinating deep dive into the practice of building JavaScript-based services to be used by others. If you have ever made use of Google Adsense, Disqus, or even a simple Twitter widget, then you've been a consumer of a third-party JavaScript application. 
+<p><a href="https://www.amazon.com/dp/1617290548?tag=raymondcamden-20" rel="sponsored nofollow">Third-Party JavaScript on Amazon</a></p>
+
+ "Third-Party JavaScript", by <a href="http://benv.ca/">Ben Vinegar</a> and <a href="http://anton.kovalyov.net/">Anton Kovalyov</a> is a fascinating deep dive into the practice of building JavaScript-based services to be used by others. If you have ever made use of Google Adsense, Disqus, or even a simple Twitter widget, then you've been a consumer of a third-party JavaScript application. 
 
 On the surface, you may think that such a book would have limited appeal. Many of us write JavaScript and many of us may even use such third-party tools, but the percentage of those who need to <i>author</i> such things is probably pretty limited. In my years in web development, I've never had a client ask me for one and I've only built one once. (See <a href="http://www.raymondcamden.com/index.cfm/2013/4/5/Quick-Code-Sample--Add-your-Behance-portfolio-to-your-web-site">this blog entry</a> on a Behance widget I built.)
 

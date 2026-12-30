@@ -9,8 +9,9 @@ permalink: /2015/03/01/sunday-ot-rise-of-the-runelords
 guid: 5743
 ---
 
-<iframe style="width:120px;height:240px;float:left;margin-right:10px" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=qf_sp_asin_til&ad_type=product_link&tracking_id=raymondcamden-20&marketplace=amazon&region=US&placement=1601255500&asins=1601255500&linkId=DLA5R4D6RXHB5ELF&show_border=true&link_opens_in_new_window=false">
-</iframe>  It has been a while since I've posted a game review, but it's also been a while since I've been able to play one. Yesterday one of my boys and I played a round of "Rise of the Runelords", a fairly complex card game by Paizo Publishing. Rise of the Runelords (RoR) is a deck building game which is easily my favorite type of game now. I got into Magic back in college, but couldn't afford, and simply didn't <i>want to</i>, spend a lot of money on deck packs. That's why I really dig games that have a similar experience without requiring a constant stream of purchases. Technically RoR also has purchases, but from what I see they act more like DLC in a video game - adding additional adventures. 
+<p><a href="https://www.amazon.com/dp/1601255500?tag=raymondcamden-20" rel="sponsored nofollow">Pathfinder Adventure Card Game: Rise of the Runelords on Amazon</a></p>
+
+  It has been a while since I've posted a game review, but it's also been a while since I've been able to play one. Yesterday one of my boys and I played a round of "Rise of the Runelords", a fairly complex card game by Paizo Publishing. Rise of the Runelords (RoR) is a deck building game which is easily my favorite type of game now. I got into Magic back in college, but couldn't afford, and simply didn't <i>want to</i>, spend a lot of money on deck packs. That's why I really dig games that have a similar experience without requiring a constant stream of purchases. Technically RoR also has purchases, but from what I see they act more like DLC in a video game - adding additional adventures. 
 
 <!--more-->
 

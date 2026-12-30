@@ -17,10 +17,10 @@ Over the past month and a half I've devoured the Merchant Princes series by Char
 Broadly, the series is Sliders meets Game of Thrones meets Tom Clancy. The books revolved around a woman who discovers she is descended from royalty - but royalty in an alternate universe where history is somewhat different than our own. I'm a sucker for Alt-History books in general, but this series brings in Alt-History with a dose of military/spy action and political/economic discussions too. I was worried the series would fall apart towards the end but it never let up. 
 </p>
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=B00HFU5AUS&nou=1&ref=qf_sp_asin_til&fc1=000000&IS2=1&lt1=_top&m=amazon&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr" style="width:120px;height:240px;float:left" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/B00HFU5AUS?tag=raymondcamden-20" rel="sponsored nofollow">The Bloodline Feud on Amazon</a>
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=B00HFU5BP2&nou=1&ref=qf_sp_asin_til&fc1=000000&IS2=1&lt1=_top&m=amazon&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr" style="width:120px;height:240px;float:left" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/B00HFU5BP2?tag=raymondcamden-20" rel="sponsored nofollow">The Traders' War on Amazon</a>
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=B00HFU5BJ8&nou=1&ref=qf_sp_asin_til&fc1=000000&IS2=1&lt1=_top&m=amazon&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr" style="width:120px;height:240px;float:left" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/B00HFU5BJ8?tag=raymondcamden-20" rel="sponsored nofollow">The Revolution Trade on Amazon</a>
 
 <br clear="left">

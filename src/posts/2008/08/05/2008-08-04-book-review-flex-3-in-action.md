@@ -9,7 +9,7 @@ permalink: /2008/08/05/book-review-flex-3-in-action
 guid: 2957
 ---
 
-<iframe src="http://rcm-na.amazon-adsystem.comm/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=1933988746&fc1=000000&IS2=1&lt1=_top&m=amazon&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr&nou=1" style="width:120px;height:240px;padding-right:10px"  scrolling="no" marginwidth="0" marginheight="0" frameborder="0" align="left"></iframe>
+<a href="https://www.amazon.com/dp/1933988746?tag=raymondcamden-20" rel="sponsored nofollow">Flex 3 in Action on Amazon</a>
 
 I've had the pleasure of getting a review copy (PDF no less, which is darn handy) of the soon to be released <b>Flex 3 in Action</b>. Authored by Tariq Ahmed, with Jon Hirschi, Abdul Qabiz, Faisal Abid, and Frank Krul. This book will be released on September 15 and is published by Manning Publications. So what did I think?
 <!--more-->

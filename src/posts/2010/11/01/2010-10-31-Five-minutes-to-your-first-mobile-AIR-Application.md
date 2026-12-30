@@ -32,7 +32,7 @@ You may notice that you can also build an ActionScript Mobile Project as well. F
 
 <p>
 
-Ok, so now you should have your code up, specifically a file called HelloWorldHome.mxml. If you've never seen Flex before, well, you've got a bit to learn later. (I recommend: <a href="http://www.amazon.com/gp/product/1935182420?ie=UTF8&tag=raymondcamden-20&linkCode=as2&camp=1789&creative=9325&creativeASIN=1935182420">Flex 4 in Action: Revised Edition of Flex 3 in Action</a><img src="http://www.assoc-amazon.com/e/ir?t=raymondcamden-20&l=as2&o=1&a=1935182420" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" />) If you do know Flex, note that AIR 2.5 adds new features specifically for mobile. For now though let's keep it simple. Add a s:label tag as shown below.
+Ok, so now you should have your code up, specifically a file called HelloWorldHome.mxml. If you've never seen Flex before, well, you've got a bit to learn later. (I recommend: <a href="http://www.amazon.com/gp/product/1935182420?ie=UTF8&tag=raymondcamden-20&linkCode=as2&camp=1789&creative=9325&creativeASIN=1935182420">Flex 4 in Action: Revised Edition of Flex 3 in Action</a>) If you do know Flex, note that AIR 2.5 adds new features specifically for mobile. For now though let's keep it simple. Add a s:label tag as shown below.
 
 <p>
 

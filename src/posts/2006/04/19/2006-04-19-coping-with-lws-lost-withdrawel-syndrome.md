@@ -15,5 +15,7 @@ First - a <a href="http://news.yahoo.com/s/eo/20060419/en_tv_eo/18835">spoiler  
 
 Secondly - there are a few Lost sites out there, but my favorite is <a href="http://lost.cubit.net/">Sledgeweb's Lost</a>. I mainly like it for the <a href="http://lost.cubit.net/investigations.php">Investigations</a> page, which has a nice listing of the "cool" bits of each show, and stuff you may have missed. For example, I had not seen the logo on Henry Gale's balloon.
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=B000EHSVDM&fc1=000000&IS2=1&lt1=_top&lc1=0000ff&bc1=000000&bg1=ffffff&npa=1&f=ifr" style="width:120px;height:240px;margin-right: 10px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0" align="left"></iframe> You can also buy the soundtrack now, which may sound silly, but I listened to it today and it was actually pretty good. 
+<p><a href="https://www.amazon.com/dp/B000EHSVDM?tag=raymondcamden-20" rel="sponsored nofollow">Lost (Original Television Soundtrack) on Amazon</a></p>
+
+ You can also buy the soundtrack now, which may sound silly, but I listened to it today and it was actually pretty good. 
 <br clear="left">

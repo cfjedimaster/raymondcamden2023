@@ -14,8 +14,7 @@ It has been a while since I posted a video game review so today I'm going to mak
 </p>
 <!--more-->
 <p>
-<iframe style="width:120px;height:240px;float:left;margin-right:10px" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=qf_sp_asin_til&ad_type=product_link&tracking_id=raymondcamden-20&marketplace=amazon&region=US&placement=B00BGAA0SU&asins=B00BGAA0SU&linkId=LFBSQ5F6PDXZY5UL&show_border=true&link_opens_in_new_window=false">
-</iframe>
+<a href="https://www.amazon.com/dp/B00BGAA0SU?tag=raymondcamden-20" rel="sponsored nofollow">inFAMOUS: Second Son on Amazon</a>
 
 First up is Infamous Second Son for the PlayStation 4. I wasn't planning on getting <i>any</i> of the new consoles. None of them really seemed all that appealing to be honest. But I got a surprise gift of some AMEX gift checks and thought I'd give the PS4 a try. I had a PS3 but honestly didn't play it much. Not that I didn't like it, but I only had a few games for it. The games I did have I enjoyed quite a bit. The new XBox was more expensive and had features I didn't quite care about. The PS4 was cheaper and seemed like a better fit, so I took the plunge. 
 </p>
@@ -27,8 +26,7 @@ Outside of the UI being a bit weird to me as I'm more used to the 360, I really 
 <br clear="left">
 
 <p>
-<iframe style="width:120px;height:240px;float:left;margin-right:10px" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=tf_til&ad_type=product_link&tracking_id=raymondcamden-20&marketplace=amazon&region=US&placement=B00BI83EVU&asins=B00BI83EVU&linkId=N5RCVXPODQXAALZM&show_border=true&link_opens_in_new_window=false">
-</iframe>
+<a href="https://www.amazon.com/dp/B00BI83EVU?tag=raymondcamden-20" rel="sponsored nofollow">Watch Dogs on Amazon</a>
 Conversely, Watch Dogs was a very frustrating game. It's definitely more the GTA model. My introduction to the game was incredibly confusing. Time and time again I'd fail something because I did something wrong without even knowing what I was doing <i>was</i> wrong. Like GTA, there's about 200 different activities you can do as opposed to playing the main missions and I find that distracting as hell. Maybe it's the OCD in me but I see all these minigames and feel like if I don't do them, I'm somehow missing out on something important. I'm not... but it's a hard feeling to shake.
 </p>
 
@@ -42,8 +40,7 @@ I don't want to spoil it, but there is one mission towards the end that is aweso
 
 <br clear="left">
 <p>
-<iframe style="width:120px;height:240px;float:left;margin-right:10px" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=tf_til&ad_type=product_link&tracking_id=raymondcamden-20&marketplace=amazon&region=US&placement=B005C2D2MO&asins=B005C2D2MO&linkId=2IOCFNKAKVZNYE4H&show_border=true&link_opens_in_new_window=false">
-</iframe>
+<a href="https://www.amazon.com/dp/B005C2D2MO?tag=raymondcamden-20" rel="sponsored nofollow">Dishonored on Amazon</a>
 
 Finally a 360 game - Dishonored. This was a gift from someone, and if you are that person, please let me know. It arrived while I was out of town and my wife didn't keep the receipt. I didn't know anything about this game and I don't even remember when I added it to my wish list, but what a surprise. The setting is incredible - a mishmash of magic and steam punk set in a vaguely European industrial revolution setting. You play as an assassin, but can choose when and where to apply stealth. I typically suck at stealth games so I'm glad Dishonored made it optional. Everything about this game just really worked well for me - the setting, the gameplay, the story. I definitely recommend it and if this is the last 360 game I play, I'll be happy to end on such a high note. 
 </p>

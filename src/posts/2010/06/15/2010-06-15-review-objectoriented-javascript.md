@@ -9,7 +9,9 @@ permalink: /2010/06/15/review-objectoriented-javascript
 guid: 3847
 ---
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?lt1=_top&bc1=000000&IS2=1&nou=1&bg1=FFFFFF&fc1=000000&lc1=0000FF&t=raymondcamden-20&o=1&p=8&l=as1&m=amazon&f=ifr&asins=1847194141" style="width:120px;height:240px;margin-right:10px" scrolling="no" marginwidth="0" marginheight="0" frameborder="0" align="left"></iframe> I've been slowly making my way through Stoyan Stefanov's book, "Object-Oriented JavaScript", and I'm really torn on how exactly to rate it. It's not that I didn't like the book - I loved it and will explain why - but I feel that the book may be improperly titled. My biggest concern here is that folks will see the title and think the book is something that it is not. Don't get me wrong - this book is gold - but it may not be for you.
+<p><a href="https://www.amazon.com/dp/1847194141?tag=raymondcamden-20" rel="sponsored nofollow">Object-Oriented JavaScript on Amazon</a></p>
+
+ I've been slowly making my way through Stoyan Stefanov's book, "Object-Oriented JavaScript", and I'm really torn on how exactly to rate it. It's not that I didn't like the book - I loved it and will explain why - but I feel that the book may be improperly titled. My biggest concern here is that folks will see the title and think the book is something that it is not. Don't get me wrong - this book is gold - but it may not be for you.
 <!--more-->
 First off - let me explain my history with JavaScript and what I think about my current level of skill. I first played with JavaScript the day it was released (back before a marketing baboon made them rename it to JavaScript). I got quite good with it - even doing a bit of DHTML for Netscape (which was like working for Google back then). But as I got more and more into ColdFusion, and as got it to be more of a pain in the rear to write JavaScript for multiple browsers (yeah, I'm looking at you IE), I gradually gave up doing <i>anything</i> with the language.
 

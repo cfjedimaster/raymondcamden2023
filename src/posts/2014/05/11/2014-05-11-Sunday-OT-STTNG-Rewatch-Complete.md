@@ -64,7 +64,7 @@ I've long had a deep love of Star Trek ships. All of them - both the good guys a
 </p>
 
 <p>
-<a href="http://www.amazon.com/gp/product/1416532439/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1416532439&linkCode=as2&tag=raymondcamden-20&linkId=A3RZODYRQBWWYRVJ"><img border="0" src="http://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=1416532439&Format=_SL250_&ID=AsinImage&MarketPlace=US&ServiceVersion=20070822&WS=1&tag=raymondcamden-20" ></a><img src="http://ir-na.amazon-adsystem.com/e/ir?t=raymondcamden-20&l=as2&o=1&a=1416532439" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" />
+<a href="http://www.amazon.com/gp/product/1416532439/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1416532439&linkCode=as2&tag=raymondcamden-20&linkId=A3RZODYRQBWWYRVJ">Ships of the Line on Amazon</a>
 </p>
 
 <p>

@@ -9,7 +9,7 @@ permalink: /2020/10/21/review-learning-progressive-web-apps-by-john-wargo
 description: A review of "Learning Progressive Web Apps" by John Wargo, an excellent book on PWAs
 ---
 
-<iframe style="width:120px;height:240px;margin-right: 10px; margin-bottom:10px;float:left" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=tf_til&ad_type=product_link&tracking_id=raymondcamd06-20&marketplace=amazon&region=US&placement=0136484220&asins=0136484220&linkId=29eff65342dc4695c0d2a68faa15ae91&show_border=true&link_opens_in_new_window=true&price_color=333333&title_color=0066c0&bg_color=ffffff"></iframe> 
+<a href="https://www.amazon.com/dp/0136484220?tag=raymondcamd06-20" rel="sponsored nofollow">Learning Progressive Web Apps on Amazon</a> 
 
 <p>
 Normally a book review goes like this. I get the book. I read it. I write up a summary of my thoughts, grab the Amazon Affiliate link (I've made almost four dollars this year, folks!), and then post it. Typically all within a month or two. Again, that's the *normal* process. This year has been... somewhat far removed from normal which I'm going to use for my excuse when I try to explain why a book I read near the end of last year and was released in March is just now getting up on my blog in late October. 

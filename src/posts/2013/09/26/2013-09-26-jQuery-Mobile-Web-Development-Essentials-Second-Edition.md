@@ -25,4 +25,4 @@ Another option is via the Amazon link below. I get a small kickback when you do 
 I am proud of this book as I think it really helps explain jQuery Mobile in a simple, easy to approach manner. I hope you like it too.
 </p>
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=1782167897&nou=1&ref=qf_sp_asin_til&fc1=000000&IS2=1&lt1=_top&m=amazon&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/1782167897?tag=raymondcamden-20" rel="sponsored nofollow">jQuery Mobile Web Development Essentials on Amazon</a>

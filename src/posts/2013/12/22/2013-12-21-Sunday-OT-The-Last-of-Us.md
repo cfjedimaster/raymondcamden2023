@@ -49,4 +49,4 @@ One more small little thing I liked. At one point I got stuck. I was in a floode
 Next up for me is Uncharted 2. Before I wrap up what should be me last video game post of the year, I have to say that this was probably the best year in gaming I've seen. Between "Bioshock Infinite", "The Last of Us", and the new "Tomb Raider", I'm really impressed with how deep, unique, and just how strong the medium is becoming. I hope the trend continues for next year.
 </p>
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=B007CM0K86&nou=1&ref=qf_sp_asin_til&fc1=000000&IS2=1&lt1=_top&m=amazon&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/B007CM0K86?tag=raymondcamden-20" rel="sponsored nofollow">The Last of Us on Amazon</a>

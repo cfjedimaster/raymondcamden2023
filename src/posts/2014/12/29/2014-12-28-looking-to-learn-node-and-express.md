@@ -9,8 +9,7 @@ permalink: /2014/12/29/looking-to-learn-node-and-express
 guid: 5494
 ---
 
-<iframe style="width:120px;height:240px;float:left;margin-right:10px" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=qf_sp_asin_til&ad_type=product_link&tracking_id=raymondcamden-20&marketplace=amazon&region=US&placement=1491949309&asins=1491949309&linkId=SNCFNLZB7ZGJTOOP&show_border=true&link_opens_in_new_window=false">
-</iframe>
+<a href="https://www.amazon.com/dp/1491949309?tag=raymondcamden-20" rel="sponsored nofollow">Web Development with Node and Express on Amazon</a>
 
 This isn't a formal book review per se, more of an FYI, but I wanted to share a quick note about one of the best books I've read yet on Node. If you are interested in learning Node, and specifically want to learn a framework at the same time, I highly recommend "Web Development with Node and Express" by Ethan Brown. The book does an amazing job of introducing both Node and Express at the same time. I've mentioned it before, but it was Express that really made Node seem useful to me. 
 

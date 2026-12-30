@@ -9,7 +9,7 @@ permalink: /2012/06/24/review-railsea
 guid: 4656
 ---
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=0345524527&nou=1&ref=qf_sp_asin_til&fc1=000000&IS2=1&lt1=_top&m=amazon&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr" style="width:120px;height:240px;float:left;margin-right:10px;margin-bottom:10px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/0345524527?tag=raymondcamden-20" rel="sponsored nofollow">Railsea on Amazon</a>
 
 If you've ever gotten me into a book discussion than you've most likely heard me praise China Miéville. In my mind, Miéville is the most fascinating author writing today. His works are difficult. Not in terms of language, although he does love to make up words quite a bit, but in terms of the worlds he creates. This is probably a poor analogy, but reading Miéville is painful in much the same way as a new exercise will hit muscles you don't use often. His stories involve concepts that your brain simply wants to reject outright, and that's what I love about him. To be clear, his books are <i>not</i> always great, and sometimes you can tell he is trying to be weird just for weird's sake. But when it works - his writing is absolutely incredible. 
 

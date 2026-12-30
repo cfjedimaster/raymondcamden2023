@@ -43,15 +43,13 @@ Video Games
 
 As I've done the past couple years, most of my time was spent playing older games. "Games with Gold" has been an incredible source of value for me. I'd say over half my time has been playing games I got for free via the program. They're old, but still darn fun. As for new games, I'll focus on the two I've played most recently.
 
-<iframe style="width:120px;height:240px;float:left;margin-right:10px" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=qf_sp_asin_til&ad_type=product_link&tracking_id=raymondcamd06-20&marketplace=amazon&region=US&placement=B072MYK2TS&asins=B072MYK2TS&linkId=4b5d502aa8dc2b47b6963d0685cbe672&show_border=true&link_opens_in_new_window=false&price_color=333333&title_color=0066c0&bg_color=ffffff">
-    </iframe> 
+<a href="https://www.amazon.com/s?k=Wolfenstein%20II%3A%20The%20New%20Colossus&amp;tag=raymondcamd06-20" rel="sponsored nofollow">Wolfenstein II: The New Colossus on Amazon</a> 
 	
 My favorite game of the year is Wolfenstein 2. I enjoyed the heck out of the first game - both for it's genre (alt-history is my favorite) and just for plain being fun, and the sequel more than lived up to it's predecessor. It has a great (if somewhat silly at times) story and was just as fun as the previous game. I loved the very small RPG aspects of it and everything about it was great. I can't believe I got it for only 25 dollars. That was a steal. I can see by the link on the left that it's not that cheap anymore, but I can definitely recommend it at full price.
 
 <br clear="left">
 
-<iframe style="width:120px;height:240px;float:left;margin-right:10px" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=qf_sp_asin_til&ad_type=product_link&tracking_id=raymondcamd06-20&marketplace=amazon&region=US&placement=B0787FQF8G&asins=B0787FQF8G&linkId=848bc216eba080dba686d492df7e8d7d&show_border=true&link_opens_in_new_window=false&price_color=333333&title_color=0066c0&bg_color=ffffff">
-    </iframe> 
+<a href="https://www.amazon.com/dp/B0787FQF8G?tag=raymondcamd06-20" rel="sponsored nofollow">Star Wars Battlefront II on Amazon</a> 
 	
 Sigh. I enjoyed the last Battlefront, even though it had no single player, and even though I sucked at the MP. It was beautiful. Like, what I would think is perfect Star Wars MP. Well almost perfect. I felt like advancement was incredibly slow and after a while, I just gave up hope of ever reaching the top level. So when BF2 was announced with a single player (SP) story I was incredibly excited. Even better, it put you in the Empire, which I thought was even more exciting. 
 
@@ -70,8 +68,7 @@ Oh, and apparently everyone in the world is mad about the loot crates. Screw tha
 Movies
 ===
 
-<iframe style="width:120px;height:240px;float:left;margin-right:10px" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=qf_sp_asin_til&ad_type=product_link&tracking_id=raymondcamd06-20&marketplace=amazon&region=US&placement=B0743QPS8L&asins=B0743QPS8L&linkId=de445f9ddc029a2cbc2f077a0ff08fce&show_border=true&link_opens_in_new_window=false&price_color=333333&title_color=0066c0&bg_color=ffffff">
-    </iframe>
+<a href="https://www.amazon.com/dp/B0743QPS8L?tag=raymondcamd06-20" rel="sponsored nofollow">Atomic Blonde on Amazon</a>
 
 So yeah, there was a new [Star Wars](https://www.raymondcamden.com/2017/12/15/review-the-last-jedi/) movie a few weeks ago. The more time passes, the more I like it, but I've already written up my thoughts on this a few weeks ago. Instead, I want to talk about another movie - Atomic Blonde.
 

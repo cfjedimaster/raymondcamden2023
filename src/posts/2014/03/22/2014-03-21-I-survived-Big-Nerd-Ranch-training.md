@@ -41,10 +41,8 @@ The classroom had these little stands for your books. This let you prop up the b
 Oh - and the books? Easily two of the best technical books I've read. Both were very clear, easy to follow, and had great sample apps and challenges. While I obviously recommend the training, if you can't make that then I'd easily recommend either of the books by themselves as well. 
 </p>
 
-<iframe style="width:120px;height:240px;float:left;margin-right:10px" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="http://ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&Operation=GetAdHtml&ID=OneJS&OneJS=1&source=ac&ref=qf_sp_asin_til&ad_type=product_link&tracking_id=raymondcamden-20&marketplace=amazon&region=US&placement=0321942051&asins=0321942051&show_border=true&link_opens_in_new_window=false&MarketPlace=US">
-</iframe>
-<iframe style="width:120px;height:240px;" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="http://ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&Operation=GetAdHtml&ID=OneJS&OneJS=1&source=ac&ref=tf_til&ad_type=product_link&tracking_id=raymondcamden-20&marketplace=amazon&region=US&placement=032194206X&asins=032194206X&show_border=true&link_opens_in_new_window=false&MarketPlace=US">
-</iframe>
+<a href="https://www.amazon.com/dp/0321942051?tag=raymondcamden-20" rel="sponsored nofollow">iOS Programming: The Big Nerd Ranch Guide on Amazon</a>
+<a href="https://www.amazon.com/dp/032194206X?tag=raymondcamden-20" rel="sponsored nofollow">Objective-C Programming: The Big Nerd Ranch Guide on Amazon</a>
 
 <br clear="left">
 

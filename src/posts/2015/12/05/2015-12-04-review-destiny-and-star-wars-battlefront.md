@@ -13,8 +13,7 @@ It isn't Sunday but here are two video game reviews for you. Next will be Fallou
 
 <h2>Destiny: The Taken King</h2>
 
-<iframe style="width:120px;height:240px;float:left;margin-right:10px" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=qf_sp_asin_til&ad_type=product_link&tracking_id=raymondcamden-20&marketplace=amazon&region=US&placement=B00ZJ20YQO&asins=B00ZJ20YQO&linkId=PFCLK7EPMIBKMXL7&show_border=true&link_opens_in_new_window=false">
-</iframe> 
+<a href="https://www.amazon.com/dp/B00ZJ20YQO?tag=raymondcamden-20" rel="sponsored nofollow">Destiny: The Taken King on Amazon</a> 
 
 I wasn't planning on getting Destiny because every time I've picked up a MMORPG I end up not playing and then feeling guilty when I pay for a month's usage that I didn't - well - use. There's no monthly fee for Destiny though and after seeing reviews of the Taken King DLC praising it for incredibly improving the game experience, I thought I'd check it out. 
 
@@ -38,8 +37,7 @@ The game has a cool mobile app companion as well as a web-based profile. Here's 
 
 <h2>Star Wars Battlefront</h2>
 
-<iframe style="width:120px;height:240px;float:left;margin-right:10px" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=qf_sp_asin_til&ad_type=product_link&tracking_id=raymondcamden-20&marketplace=amazon&region=US&placement=B016NZFGP4&asins=B016NZFGP4&linkId=ZK4HJ76UPQVI6DHA&show_border=true&link_opens_in_new_window=false">
-</iframe>
+<a href="https://www.amazon.com/dp/B016NZFGP4?tag=raymondcamden-20" rel="sponsored nofollow">Star Wars: Battlefront on Amazon</a>
 
 And now for something completely different... Star Wars Battlefront is another online only (well, <i>mostly</i>) game focused on PVP. Unlike Destiny, there's no story. The entire game is literally various different types of PVP matches with some training and 'fend off waves of attacks' solo play as well. (It feels like I'm dismissing the offline/solo matches. They are fun. They just aren't really the meat of the game.) But since most of us know the Star Wars story by heart, it isn't something that bothers me. What makes me happiest of all is that the setting is entirely within the original series. While I certainly do not hate the Prequels, it seems like it has been a long time since we've had a good game in that setting. 
 

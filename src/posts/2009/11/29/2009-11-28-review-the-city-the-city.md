@@ -9,7 +9,7 @@ permalink: /2009/11/29/review-the-city-the-city
 guid: 3626
 ---
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?lt1=_top&bc1=000000&IS2=1&nou=1&bg1=FFFFFF&fc1=000000&lc1=0000FF&t=raymondcamden-20&o=1&p=8&l=as1&m=amazon&f=ifr&asins=0345497511" style="width:120px;height:240px;margin-right:5px;margin-bottom:5px" scrolling="no" marginwidth="0" marginheight="0" frameborder="0" align="left"></iframe>
+<a href="https://www.amazon.com/dp/0345497511?tag=raymondcamden-20" rel="sponsored nofollow">The City &amp; The City on Amazon</a>
 
 I've mentioned my admiration for author China Mieville before. I think he is the best writer alive today. I've yet to read a book of his that wasn't both well written and incredibly fascinating. It's been a while since his last book so I was pleasantly surprised when I heard about his latest novel, "The City & The City." 
 

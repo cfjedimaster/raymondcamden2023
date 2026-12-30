@@ -14,13 +14,13 @@ I love that title - for those who don't get it - WACK = Web Application Construc
 <table>
 <tr>
 <td>
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=032151548X&fc1=000000&IS2=1&lt1=_top&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr&npa=1" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/032151548X?tag=raymondcamden-20" rel="sponsored nofollow">Adobe ColdFusion 8 Web Application Construction Kit, Volume 1 on Amazon</a>
 </td>
 <td>
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=0321515463&fc1=000000&IS2=1&lt1=_top&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr&npa=1" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/0321515463?tag=raymondcamden-20" rel="sponsored nofollow">Adobe ColdFusion 8 Web Application Construction Kit, Volume 2 on Amazon</a>
 </td>
 <td>
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=0321515471&fc1=000000&IS2=1&lt1=_top&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr&npa=1" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/0321515471?tag=raymondcamden-20" rel="sponsored nofollow">Adobe ColdFusion 8 Web Application Construction Kit, Volume 3 on Amazon</a>
 </td>
 </tr>
 </table>

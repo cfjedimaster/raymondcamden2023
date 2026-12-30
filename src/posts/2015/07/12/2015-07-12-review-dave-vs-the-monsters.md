@@ -30,15 +30,12 @@ You can get all three books below:
 
 <table><tr>
 <td>
-<iframe style="width:120px;height:240px;float:left" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=qf_sp_asin_til&ad_type=product_link&tracking_id=raymondcamden-20&marketplace=amazon&region=US&placement=B00N6PBEWY&asins=B00N6PBEWY&linkId=5F4646ZL46NQJHMN&show_border=true&link_opens_in_new_window=false">
-</iframe> 
+<a href="https://www.amazon.com/dp/B00N6PBEWY?tag=raymondcamden-20" rel="sponsored nofollow">Emergence: Dave vs. the Monsters on Amazon</a> 
 </td>
 <td>
-<iframe style="width:120px;height:240px;float:left" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=qf_sp_asin_til&ad_type=product_link&tracking_id=raymondcamden-20&marketplace=amazon&region=US&placement=0345539893&asins=0345539893&linkId=3JQD6WASXLURFFXO&show_border=true&link_opens_in_new_window=false">
-</iframe>
+<a href="https://www.amazon.com/dp/0345539893?tag=raymondcamden-20" rel="sponsored nofollow">Resistance: Dave vs. the Monsters on Amazon</a>
 </td>
 <td>
-<iframe style="width:120px;height:240px;float:left" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=qf_sp_asin_til&ad_type=product_link&tracking_id=raymondcamden-20&marketplace=amazon&region=US&placement=0345539915&asins=0345539915&linkId=KP7REBOOSKRVBF2Z&show_border=true&link_opens_in_new_window=false">
-</iframe>
+<a href="https://www.amazon.com/dp/0345539915?tag=raymondcamden-20" rel="sponsored nofollow">Ascendance: Dave vs. the Monsters on Amazon</a>
 </td>
 </tr></table>

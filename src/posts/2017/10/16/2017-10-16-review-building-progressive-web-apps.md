@@ -8,8 +8,7 @@ banner_image:
 permalink: /2017/10/16/review-building-progressive-web-apps
 ---
 
-<iframe style="width:120px;height:240px;float:left;margin-right:15px;margin-bottom:15px" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=qf_sp_asin_til&ad_type=product_link&tracking_id=raymondcamd06-20&marketplace=amazon&region=US&placement=1491961651&asins=1491961651&linkId=c66f6cdac864d7f565434fe402c147a3&show_border=true&link_opens_in_new_window=false&price_color=333333&title_color=0066c0&bg_color=ffffff">
-    </iframe>
+<a href="https://www.amazon.com/dp/1491961651?tag=raymondcamd06-20" rel="sponsored nofollow">Building Progressive Web Apps on Amazon</a>
 
 If you can't tell, I've been kind of on a PWA (Progressive Web Apps) kick the last few weeks. I want to thank [NCDevCon](http://ncdevcon.com/) for letting me speak on the topic which forced me to spend time learning it. I've been hearing about PWAs for a while now, and I've also sat in multiple presentations on the topic. But I have to be honest - I haven't attended many PWA talks that really made sense to me. (With the notable exception of my last two - one by [Simon MacDonald](https://www.simonmacdonald.com/) and another by [Tara Manicsic](https://tzmanics.com/).) Part of the problem is that as it is my job to give presentations, it's hard sometimes to be objective when sitting in the audience. But even with that, I've really felt that a lot of the talks haven't really "sold" PWAs well. In fact, it felt like most PWA talks seem to be 99% around doing caching with service workers, and PWAs are far more than that.
 

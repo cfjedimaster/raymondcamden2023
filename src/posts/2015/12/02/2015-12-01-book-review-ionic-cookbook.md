@@ -9,8 +9,7 @@ permalink: /2015/12/02/book-review-ionic-cookbook
 guid: 7189
 ---
 
-<iframe style="width:120px;height:240px;float:left;margin-right:10px" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=qf_sp_asin_til&ad_type=product_link&tracking_id=raymondcamden-20&marketplace=amazon&region=US&placement=1785287974&asins=1785287974&linkId=P7BLQIK2B6F342SD&show_border=true&link_opens_in_new_window=false">
-</iframe>
+<a href="https://www.amazon.com/dp/1785287974?tag=raymondcamden-20" rel="sponsored nofollow">Ionic Cookbook on Amazon</a>
 
 I've mentioned now multiple times that I'm a huge fan of "cookbook" style technical books. After I've learned the basics of a language, I love to see real, if small, examples of applications built in a language so I can get a feel for what it's like to actually develop with a particular platform. I was happy to get a review copy of what I believe is the first such book for the <a href="http://www.ionicframework.com">Ionic framework</a>, Hoc Phan's "Ionic Cookbook."
 

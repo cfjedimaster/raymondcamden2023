@@ -23,4 +23,4 @@ I think I can recommend this book if you've got some experience with patterns al
 
 For folks curious about what type of material I think <i>does</i> do a good job of having practical examples, I'd <strong>strongly</strong> recommend the new series by Elijah Manor: <a href="http://www.elijahmanor.com/2013/03/angry-birds-of-javascript-series.html">The Angry Birds of JavaScript</a> This is exactly what I'd like to see more of!
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=1449331815&nou=1&ref=qf_sp_asin_til&fc1=000000&IS2=1&lt1=_top&m=amazon&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/1449331815?tag=raymondcamden-20" rel="sponsored nofollow">Learning JavaScript Design Patterns on Amazon</a>

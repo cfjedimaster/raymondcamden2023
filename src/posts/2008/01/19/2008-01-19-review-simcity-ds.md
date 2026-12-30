@@ -9,7 +9,7 @@ permalink: /2008/01/19/review-simcity-ds
 guid: 2602
 ---
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=B000O5VJRY&fc1=000000&IS2=1&lt1=_top&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr" style="width:120px;height:240px; align:left; padding-right:10px" scrolling="no" marginwidth="0" marginheight="0" frameborder="0" align="left"></iframe>
+<a href="https://www.amazon.com/dp/B000O5VJRY?tag=raymondcamden-20" rel="sponsored nofollow">SimCity DS on Amazon</a>
 
 I've played many video games throughout my life, but I can think of only two that caused me to play until the sun rose. One was Civilization, in just about all it's incarnations. (I need to find a good Mac version I think.) The other game was SimCity. For those few people who <i>don't</i> know what SimCity is, it is a simple city simulator. You lay out various zones (residential, commercial, or industrial), lay down basic utilities, roads, etc, and then sit back and watch your city grow. If you place homes next to industries, your population will suffer. Take that along with a thousand other obscure rules and you have an amazingly fun, and addictive, little game.
 

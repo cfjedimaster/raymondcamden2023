@@ -9,8 +9,7 @@ permalink: /2006/03/30/review-elder-scrolls-iv-oblivion
 guid: 1179
 ---
 
-<iframe 
-align="left" src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=B000BI3QK2&fc1=000000&IS2=1&lt1=_top&lc1=0000ff&bc1=000000&bg1=ffffff&npa=1&f=ifr" style="width:120px;height:240px;margin-right: 10px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/B000BI3QK2?tag=raymondcamden-20" rel="sponsored nofollow">Elder Scrolls IV Oblivion on Amazon</a>
 
 Ok, so this is probably an unfair review. I've only been playing Oblivion for about three hours and I'm still a level noob. But if there was any one game I had to pick to really show off the power of the 360, this would be it. I cannot describe to you how good this game looks. No video preview will really do it justice. 
 

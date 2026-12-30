@@ -9,7 +9,7 @@ permalink: /2009/07/04/review-red-faction-guerrilla-xbox-360
 guid: 3422
 ---
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=B0014ULQB2&fc1=000000&IS2=1&lt1=_top&m=amazon&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr&nou=1" style="width:120px;height:240px;margin-right:10px;margin-bottom:10px;float:left" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/B0014ULQB2?tag=raymondcamden-20" rel="sponsored nofollow">Red Faction: Guerrilla on Amazon</a>
 
 Would you have guessed that blowing the crap out of things would be fun? Yeah, probably so, and it's been done before, but wow, does Red Faction Guerrilla (RF) make it a heck of a lot of fun. I never played the first game, so this was my first introduction to the series. The story is pretty simple. A while ago, the Earth Defense Force came to Mars to kick some bad guys butts. They did just that. But apparently things have not turned out so well on Mars. The EDF are generally a bunch of pricks and have turned the red planet into a police state. (Are you seeing any real life corollaries yet? Don't worry - it gets more obvious later.) Your character lands on Mars and about 5 minutes later is embroiled in the local rebellion against the EDF. The story though is secondary really. It's not bad, but the game play is what I really want to talk about.
 

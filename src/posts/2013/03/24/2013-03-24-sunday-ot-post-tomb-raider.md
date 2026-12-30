@@ -33,4 +33,4 @@ There is a strong "Lost" vibe to the game. The Island is mysterious and seems to
 
 Anyway, I definitely recommend it, and if you pick it up from the link below I get a little kick back.
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?lt1=_top&bc1=000000&IS2=1&nou=1&bg1=FFFFFF&fc1=000000&lc1=0000FF&t=raymondcamden-20&o=1&p=8&l=as1&m=amazon&f=ifr&ref=qf_sp_asin_til&asins=B004FSE52C" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/B004FSE52C?tag=raymondcamden-20" rel="sponsored nofollow">Tomb Raider on Amazon</a>

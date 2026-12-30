@@ -9,7 +9,7 @@ permalink: /2010/01/09/review-need-for-speed-shift
 guid: 3679
 ---
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?lt1=_top&bc1=000000&IS2=1&nou=1&bg1=FFFFFF&fc1=000000&lc1=0000FF&t=raymondcamden-20&o=1&p=8&l=as1&m=amazon&f=ifr&asins=B001TOMQTY" style="width:120px;height:240px;float:left;margin-right:10px;margin-bottom:10px" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<a href="https://www.amazon.com/dp/B001TOMQTY?tag=raymondcamden-20" rel="sponsored nofollow">Need for Speed: Shift on Amazon</a>
 
 When it comes to racing games, I tend to go between enjoying pure sims (like Forza, and in the past, Gran Turismo) and arcade types (Burnout, Need for Speed). When I heard that the Need for Speed series was going "serious" I was a bit unsure what the end product would be like. Need for Speed:Shift (Shift from now on) is an interesting racer. It's certainly a simulation style game, but it has a smattering of arcade elements that work really well. 
 

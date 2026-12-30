@@ -34,4 +34,4 @@ function onID3(event:Event):void {
 
 Where myid3info was a simple text control. Flex supports all the typical properties (album, artist, song name, etc). More information may be found at the Livedocs <a href="http://livedocs.macromedia.com/flex/2/langref/flash/media/ID3Info.html">page</a>. 
 
-I'd post a demo, but the last thing I need is a RIAA lawsuit. ;) FYI - I discovered this gem in the <a href="http://www.amazon.com/gp/product/0596526954?ie=UTF8&tag=raymondcamden-20&linkCode=as2&camp=1789&creative=9325&creativeASIN=0596526954">ActionScript 3.0 Cookbook</a><img src="http://www.assoc-amazon.com/e/ir?t=raymondcamden-20&l=as2&o=1&a=0596526954" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" />.
+I'd post a demo, but the last thing I need is a RIAA lawsuit. ;) FYI - I discovered this gem in the <a href="http://www.amazon.com/gp/product/0596526954?ie=UTF8&tag=raymondcamden-20&linkCode=as2&camp=1789&creative=9325&creativeASIN=0596526954">ActionScript 3.0 Cookbook</a>.

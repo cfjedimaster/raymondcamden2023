@@ -9,7 +9,7 @@ permalink: /2008/07/06/review-world-war-z
 guid: 2917
 ---
 
-<iframe src="http://rcm-na.amazon-adsystem.com/e/cm?t=raymondcamden-20&o=1&p=8&l=as1&asins=0307346617&fc1=000000&IS2=1&lt1=_top&lc1=0000FF&bc1=000000&bg1=FFFFFF&f=ifr&nou=1" style="width:120px;height:240px;padding-right:10px" scrolling="no" marginwidth="0" marginheight="0" frameborder="0" align="left"></iframe>
+<a href="https://www.amazon.com/dp/0307346617?tag=raymondcamden-20" rel="sponsored nofollow">World War Z on Amazon</a>
 
 One of the books that came up at the SciFi BOF back at CFUNITED was World War Z. The book is written as if it were non-fiction. It is a collection of numerous interviews from folks who have survived a zombie war. It's ten years past the end of the major fighting (although a few pockets of zombies still exist) but in general the view point is of a world that has survived the worst of it. 
 

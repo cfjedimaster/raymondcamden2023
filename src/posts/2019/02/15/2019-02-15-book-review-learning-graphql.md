@@ -37,5 +37,4 @@ Secondly, and this complaint will only make sense if you know GraphQL, and I'm n
 
 Alright - that's it. As I said, definitely pick up this book if you need to get up to speed on GraphQL and if you have read it, leave me a comment below telling me what you think. The link below is an affiliate link and if you purchase, I will get lots and lots of money and can have more time to write posts like this, so give it a click!
 
-<iframe style="width:120px;height:240px;" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ac&ref=tf_til&ad_type=product_link&tracking_id=raymondcamd06-20&marketplace=amazon&region=US&placement=1492030716&asins=1492030716&linkId=e799f347c4259ef28a98ec299df032d5&show_border=true&link_opens_in_new_window=true&price_color=333333&title_color=0066c0&bg_color=ffffff">
-    </iframe>
+<a href="https://www.amazon.com/dp/1492030716?tag=raymondcamd06-20" rel="sponsored nofollow">Learning GraphQL on Amazon</a>
