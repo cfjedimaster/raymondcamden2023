@@ -9,7 +9,7 @@ permalink: /2008/11/07/Managing-relationships-with-Transfer-or-the-ORM-meets-Dr-
 guid: 3090
 ---
 
-As I mentioned in <a href="http://www.raymondcamden.com/index.cfm/2008/11/6/Building-CRUD-with-Transfer-2">yesterday's blog post</a>, our simple application with one table isn't terribly realistic. Easy to build - yes. Real world? Not even close. Today we are going to work with some new data in our Transfer sample application, and talk a bit about how Transfer can help manage relationships between types of data.
+As I mentioned in <a href="https://www.raymondcamden.com/2008/11/06/Building-CRUD-with-Transfer-2">yesterday's blog post</a>, our simple application with one table isn't terribly realistic. Easy to build - yes. Real world? Not even close. Today we are going to work with some new data in our Transfer sample application, and talk a bit about how Transfer can help manage relationships between types of data.
 <!--more-->
 First, let's talk at a high level what we are doing. I've decided that my employees need to be organized into departments. Departments could be complex, with a manager, budget, etc, but for this application I've decided to simply use a name value. I created my table (and don't worry, I'll include a backup in today's zip) and then went into transfer.xml to describe the object to Transfer:
 

@@ -26,4 +26,4 @@ I'm doing a code review for a client (which I've been doing a lot lately and boy
 &lt;cfdump var="#application.rsscache#"&gt;
 </code>
 
-All I do is check for an application variable. If it doesn't exist, or the 'created' value for the cache is more than cacheMinutes old, I reload from cffeed. While not as fancy as a <a href="http://www.raymondcamden.com/index.cfm/2007/10/15/Doing-HTTP-Conditional-Gets-in-ColdFusion">conditional get</a>, it is certainly a lot simpler.
+All I do is check for an application variable. If it doesn't exist, or the 'created' value for the cache is more than cacheMinutes old, I reload from cffeed. While not as fancy as a <a href="https://www.raymondcamden.com/2007/10/15/Doing-HTTP-Conditional-Gets-in-ColdFusion">conditional get</a>, it is certainly a lot simpler.

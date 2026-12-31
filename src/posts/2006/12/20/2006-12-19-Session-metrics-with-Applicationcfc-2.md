@@ -9,7 +9,7 @@ permalink: /2006/12/20/Session-metrics-with-Applicationcfc-2
 guid: 1726
 ---
 
-This is just a quick follow up to <a href="http://ray.camdenfamily.com/index.cfm/2006/12/19/Session-metrics-with-Applicationcfc">yesterday's post</a> on the session logging demo I showed. 
+This is just a quick follow up to <a href="https://www.raymondcamden.com/2006/12/19/Session-metrics-with-Applicationcfc">yesterday's post</a> on the session logging demo I showed. 
 
 First - David Crowther mentioned that I could cut two database queries down to one by just doing the insert in the onSessionEnd method. I don't think this is such a big deal - but it does make things a bit simpler so I made the change. 
 

@@ -30,4 +30,4 @@ This is really simple (hence the quickie title) once you use ColdFusion's <a hre
 
 I looped from 12 to 1, and for each value, simply "added" it by using the negative value. The dateFormat was completely arbitrary. You can output the value anyway you want. 
 
-And a quick personal note to "a reader" (I didn't put her name in as it was rather unique), I feel your pain. If it makes you feel any better, I'm going through it <a href="http://www.raymondcamden.com/index.cfm/2008/8/16/Pardon-me-while-I-have-a-brain-cramp-or-three">as well</a>, but it does get better with practice!
+And a quick personal note to "a reader" (I didn't put her name in as it was rather unique), I feel your pain. If it makes you feel any better, I'm going through it <a href="https://www.raymondcamden.com/2008/08/16/Pardon-me-while-I-have-a-brain-cramp-or-three">as well</a>, but it does get better with practice!

@@ -20,7 +20,7 @@ Also, where does one find reference material on the available style attributes t
 Thank you for any information you can provide.
 </blockquote>
 
-No problem Joe, let's tackle this question by question. First, the blog post about a second y-axis can be found here: <a href="http://www.raymondcamden.com/index.cfm/2008/11/11/Ask-a-Jedi-Two-yAxis-for-ColdFusion-Charts">Ask a Jedi: Two Y Axis for ColdFusion Charts</a>. In that post, the solution was to use XML that told the chart to treat the Nth series (charting is 0 based) as a second Y Axis. To set the title for the second Y Axis requires new XML:
+No problem Joe, let's tackle this question by question. First, the blog post about a second y-axis can be found here: <a href="https://www.raymondcamden.com/2008/11/11/Ask-a-Jedi-Two-yAxis-for-ColdFusion-Charts">Ask a Jedi: Two Y Axis for ColdFusion Charts</a>. In that post, the solution was to use XML that told the chart to treat the Nth series (charting is 0 based) as a second Y Axis. To set the title for the second Y Axis requires new XML:
 <!--more-->
 <code>
 &lt;frameChart is3d="false"&gt;
@@ -54,7 +54,7 @@ The relevant XML then is just:
 &lt;/elements&gt;
 </code>
 
-So, going back to the original example from the <a href="http://www.coldfusionjedi.com/index.cfm/2008/11/11/Ask-a-Jedi-Two-yAxis-for-ColdFusion-Charts">last blog entry</a>, I can modify that original <series>. Here is the complete version with both a second Y Axis title and the dashed line:
+So, going back to the original example from the <a href="https://www.raymondcamden.com/2008/11/11/Ask-a-Jedi-Two-yAxis-for-ColdFusion-Charts">last blog entry</a>, I can modify that original <series>. Here is the complete version with both a second Y Axis title and the dashed line:
 
 <code>
 &lt;cfset q = queryNew("year,sales","integer,integer")&gt;

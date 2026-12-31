@@ -9,7 +9,7 @@ permalink: /2005/12/01/Intermediate-Contest-Entry-8
 guid: 949
 ---
 
-Welcome to the eighth entry in the <a href="http://ray.camdenfamily.com/index.cfm/2005/10/30/Intermediate-ColdFusion-Contest">Intermediate ColdFusion Contest</a>. The earlier entries may be found at the end of this post. Today's entry is from Scott Johnson. Before reading on, please check his application <a href="http://ray.camdenfamily.com/demos/contest2/sjohnson/bj/blackjack.cfm">here</a>. You can download his code from the download link at the bottom. Please respect the copyright of the creator.
+Welcome to the eighth entry in the <a href="https://www.raymondcamden.com/2005/10/30/Intermediate-ColdFusion-Contest">Intermediate ColdFusion Contest</a>. The earlier entries may be found at the end of this post. Today's entry is from Scott Johnson. Before reading on, please check his application <a href="http://ray.camdenfamily.com/demos/contest2/sjohnson/bj/blackjack.cfm">here</a>. You can download his code from the download link at the bottom. Please respect the copyright of the creator.
 <!--more-->
 Wow. I like Flash Forms - but I was amazed at this one. I was certain he was using a normal Flash file, but I noticed the loader looked just like a normal Flash Form. I opened up the code and saw that I was right - Flash Forms. Now - to be honest - he is pushing things a bit. He uses Flash Remoting and certainly that is the kind of thing that may not work in future versions of ColdFusion. 
 
@@ -42,11 +42,11 @@ One last note. I had to modify the darn appPath variable everytime I moved the c
 
 Earlier Entries:
 <ul>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/29/Intermediate-Contest-Entry-7">Entry 7</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/28/Intermediate-Contest-Entry-6">Entry 6</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/23/Intermediate-Contest-Entry-4">Entry 5</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/21/Intermediate-Contest-Entry-4">Entry 4</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/18/Intermedia-Contest-Entry-3">Entry 3</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/17/Intermediate-Contest-Entry-2">Entry 2</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/16/Intermediate-Contest-Entry-1">Entry 1</a>
+<li><a href="https://www.raymondcamden.com/2005/11/29/Intermediate-Contest-Entry-7">Entry 7</a>
+<li><a href="https://www.raymondcamden.com/2005/11/28/Intermediate-Contest-Entry-6">Entry 6</a>
+<li><a href="https://www.raymondcamden.com/2005/11/23/Intermediate-Contest-Entry-4">Entry 5</a>
+<li><a href="https://www.raymondcamden.com/2005/11/21/Intermediate-Contest-Entry-4">Entry 4</a>
+<li><a href="https://www.raymondcamden.com/2005/11/18/Intermedia-Contest-Entry-3">Entry 3</a>
+<li><a href="https://www.raymondcamden.com/2005/11/17/Intermediate-Contest-Entry-2">Entry 2</a>
+<li><a href="https://www.raymondcamden.com/2005/11/16/Intermediate-Contest-Entry-1">Entry 1</a>
 </ul><p><a href='enclosures/D{% raw %}%3A%{% endraw %}5Cwebsites{% raw %}%5Ccamdenfamily%{% endraw %}5Csource{% raw %}%5Cmorpheus%{% endraw %}5Cblog{% raw %}%5Cenclosures%{% endraw %}2Fbj%2Ezip'>Download attached file.</a></p>

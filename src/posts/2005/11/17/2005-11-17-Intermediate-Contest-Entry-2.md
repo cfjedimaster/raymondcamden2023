@@ -9,7 +9,7 @@ permalink: /2005/11/17/Intermediate-Contest-Entry-2
 guid: 922
 ---
 
-Welcome to the second entry in the <a href="http://ray.camdenfamily.com/index.cfm/2005/10/30/Intermediate-ColdFusion-Contest">Intermediate ColdFusion Contest</a>. The earlier entry may be found at the end of this post. Today's entry is from Seth Petry-Johnson. Before reading on, please check his application <a href="http://ray.camdenfamily.com/demos/contest2/seth">here</a>. You can download his code from the download link at the bottom. (Remember that his code belongs to him!)
+Welcome to the second entry in the <a href="https://www.raymondcamden.com/2005/10/30/Intermediate-ColdFusion-Contest">Intermediate ColdFusion Contest</a>. The earlier entry may be found at the end of this post. Today's entry is from Seth Petry-Johnson. Before reading on, please check his application <a href="http://ray.camdenfamily.com/demos/contest2/seth">here</a>. You can download his code from the download link at the bottom. (Remember that his code belongs to him!)
 <!--more-->
 The first thing I noticed was a bug, a pretty bad one. Being the mischievous person I am, when the game asked me to enter a name, I decided not to. This gave me an infinite URL recursion error. I noticed later on that <i>any</i> error seemded to cause this. I decided to dig right into the code to see where the bug was. Turns out - this was quite the complex little application. To be honest, it took me a while to figure out the problem. This doesn't mean the application was bad - just that I had to spend a few minutes looking into his setup to follow the 'path' of the application. Due to the nature of the bug, I tried cflog. This helped me determine that the problem occurred in blackjack.cfm, not in application.cfm. (At this point, you may want to follow along in the source code.) Specifically, the issue occurred here:
 
@@ -51,7 +51,7 @@ I added a cfoutput right before the cflocation, along with a cfabort. I noticed 
 
 Turns out - my cgi.http_referer was blank! I'm guessing then what he should do is add a sanity check and maybe default to blackjack.cfm. (Which is what I did. I simply added it in the cflocation.)
 
-So, after all that complaining about one little bug - what do I like. First off - I forgot to mention something on the <a href="http://ray.camdenfamily.com/index.cfm/2005/11/16/Intermediate-Contest-Entry-1">first entry</a> - and this entry has it as well. I really like how both entries show you your card total. This is great for people who may not know the game very well. I'd probably add an option though to turn this off. (But that is way beyond the scope of the original specifications.)
+So, after all that complaining about one little bug - what do I like. First off - I forgot to mention something on the <a href="https://www.raymondcamden.com/2005/11/16/Intermediate-Contest-Entry-1">first entry</a> - and this entry has it as well. I really like how both entries show you your card total. This is great for people who may not know the game very well. I'd probably add an option though to turn this off. (But that is way beyond the scope of the original specifications.)
 
 Another thing I like - the validation (once the error handling bug if fixed) seems dead on. I tried a bet of "apple", I tried a bet of "-9", and the application caught them all. One thing it didn't catch was that it allowed a bet of 9.999999999. It seemed to just round it up, which is probably fair. Outside of that - it even seemed to handle the back button well, and my reloading without hitting anything. I may have missed something - but it looks like the application is pretty rock solid. 
 
@@ -65,9 +65,9 @@ dealerHitsBelow=17
 startingMoney=100.00
 </code>
 
-This is nice as it makes tweaking the core aspects of the game something a non-technical person could handle. (I discussed ini files in an <a href="http://ray.camdenfamily.com/index.cfm/2005/8/26/ColdFusion-101-Config-Files-AGoGo">earlier post</a>.)
+This is nice as it makes tweaking the core aspects of the game something a non-technical person could handle. (I discussed ini files in an <a href="https://www.raymondcamden.com/2005/08/26/ColdFusion-101-Config-Files-AGoGo">earlier post</a>.)
 
 Earlier Entries:
 <ul>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/16/Intermediate-Contest-Entry-1">Entry 1</a>
+<li><a href="https://www.raymondcamden.com/2005/11/16/Intermediate-Contest-Entry-1">Entry 1</a>
 </ul><p><a href='enclosures/D{% raw %}%3A%{% endraw %}5Cwebsites{% raw %}%5Ccamdenfamily%{% endraw %}5Csource{% raw %}%5Cmorpheus%{% endraw %}5Cblog{% raw %}%5Cenclosures%{% endraw %}2Fseth%2Ezip'>Download attached file.</a></p>

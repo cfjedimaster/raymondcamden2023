@@ -9,7 +9,7 @@ permalink: /2011/03/26/Another-experiment-in-jQuery-Mobile-swipe-navigation
 guid: 4172
 ---
 
-About a week or so ago I whipped up a simple demo that showed using swipe-based navigation within jQuery Mobile (<a href="http://www.raymondcamden.com/index.cfm/2011/3/14/Using-swipe-gestures-for-navigation-in-jQuery-Mobile">Using swipe gestures for navigation in jQuery Mobile</a>). The idea was simple - look at how jQuery Mobile could listen for swipe events and then use them to navigate to the next page instead of using the traditional button click. I don't know about you, but it's amazing how quickly the swipes seem to be becoming a standard way to work with an application. A few weeks back I found myself about to reach out to my desktop monitor to do a swipe against the screen. My daughter, all of 9, already learned that swipes work on an iPhone, and when I handed her my Nook, she just knew a swipe would work in a book. So I think there's a good reason to work with this type of user interaction. Today's blog entry is another example of this - an Art Browser.
+About a week or so ago I whipped up a simple demo that showed using swipe-based navigation within jQuery Mobile (<a href="https://www.raymondcamden.com/2011/03/14/Using-swipe-gestures-for-navigation-in-jQuery-Mobile">Using swipe gestures for navigation in jQuery Mobile</a>). The idea was simple - look at how jQuery Mobile could listen for swipe events and then use them to navigate to the next page instead of using the traditional button click. I don't know about you, but it's amazing how quickly the swipes seem to be becoming a standard way to work with an application. A few weeks back I found myself about to reach out to my desktop monitor to do a swipe against the screen. My daughter, all of 9, already learned that swipes work on an iPhone, and when I handed her my Nook, she just knew a swipe would work in a book. So I think there's a good reason to work with this type of user interaction. Today's blog entry is another example of this - an Art Browser.
 <!--more-->
 <p>
 
@@ -106,7 +106,7 @@ $(document).ready(function() {
 
 <p>
 
-Before we dive in - you should definitely read the <a href="http://www.coldfusionjedi.com/index.cfm/2011/3/14/Using-swipe-gestures-for-navigation-in-jQuery-Mobile">previous entry</a> to get up to speed with the basics. The first 16 lines or so represent my business logic. Normally this would <i>not</i> be in the page at all. For simplicity sake though I've got it included here. If you don't know ColdFusion (and I expect I'm getting visitors to the site lately who don't), the basic gist is - "Check the cache for an array of art data, and if it doesn't exist, query the database and check the file system for available images to store into my cache." At the end of this block we've got an array of art names and image urls. 
+Before we dive in - you should definitely read the <a href="https://www.raymondcamden.com/2011/03/14/Using-swipe-gestures-for-navigation-in-jQuery-Mobile">previous entry</a> to get up to speed with the basics. The first 16 lines or so represent my business logic. Normally this would <i>not</i> be in the page at all. For simplicity sake though I've got it included here. If you don't know ColdFusion (and I expect I'm getting visitors to the site lately who don't), the basic gist is - "Check the cache for an array of art data, and if it doesn't exist, query the database and check the file system for available images to store into my cache." At the end of this block we've got an array of art names and image urls. 
 
 <p>
 
@@ -114,7 +114,7 @@ The next block is also ColdFusion specific. It simply looks for a URL parameter 
 
 <p>
 
-Ok, now for the JavaScript. I begin with a jQuery selector based on the class of my page. Again, if you've read my <a href="http://www.coldfusionjedi.com/index.cfm/2011/3/14/Using-swipe-gestures-for-navigation-in-jQuery-Mobile">previous entry</a>, you will remember that I need my event listener to pick up new 'pages' as they come into the DOM. Since I have the same page being loaded with different data inside, the class based listener is going to pick up on the changes. (<b>I really think that this particular method is something I'm going to change later on. It just doesn't feel... 100% solid. Please keep that in mind. jQuery Mobile is new to me as well</b>)
+Ok, now for the JavaScript. I begin with a jQuery selector based on the class of my page. Again, if you've read my <a href="https://www.raymondcamden.com/2011/03/14/Using-swipe-gestures-for-navigation-in-jQuery-Mobile">previous entry</a>, you will remember that I need my event listener to pick up new 'pages' as they come into the DOM. Since I have the same page being loaded with different data inside, the class based listener is going to pick up on the changes. (<b>I really think that this particular method is something I'm going to change later on. It just doesn't feel... 100% solid. Please keep that in mind. jQuery Mobile is new to me as well</b>)
 
 <p>
 

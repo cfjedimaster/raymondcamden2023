@@ -9,7 +9,7 @@ permalink: /2009/12/15/ColdFusion-as-a-Service-Examples-HTMLjQuery
 guid: 3650
 ---
 
-Last week I <a href="http://www.raymondcamden.com/index.cfm/2009/12/5/ColdFusion-as-a-Service-Examples--Images">blogged</a> my first set of examples from RIAUnleashed. Today I thought I'd share a few more. Specifically - these examples are both HTML/jQuery based and do not make use of Flex at all. 
+Last week I <a href="https://www.raymondcamden.com/2009/12/05/ColdFusion-as-a-Service-Examples-Images">blogged</a> my first set of examples from RIAUnleashed. Today I thought I'd share a few more. Specifically - these examples are both HTML/jQuery based and do not make use of Flex at all. 
 
 The first thing I thought I'd point out is that you don't need to use the CFaaS CFCs as webservices. The documentation seems to imply this. However, when I tested CFaaS with simple HTTP requests, everything worked fine. I guess I shouldn't be surprised but again, the docs had led me to believe otherwise. I worked up a few simple demos, but here is one that demonstrates one way you could use CFaaS in a non-Flex context.
 

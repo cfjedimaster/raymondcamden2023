@@ -9,7 +9,7 @@ permalink: /2010/08/03/Building-your-first-HTMLAdobe-AIR-Application-Using-Aptan
 guid: 3896
 ---
 
-In my <a href="http://www.raymondcamden.com/index.cfm/2010/7/31/Building-your-first-HTMLAdobe-AIR-Application">last blog entry</a>, I covered some of the basics for getting started with HTML-based Adobe AIR applications. The intent was to give you a starting place for beginning to develop AIR applications. In today's entry I'm going to talk a bit more about Aptana and how you can use it to create HTML based AIR applications. After this I'll start getting into the demos I created for cfUnited and talking about the various features they demonstrate.
+In my <a href="https://www.raymondcamden.com/2010/07/31/Building-your-first-HTMLAdobe-AIR-Application">last blog entry</a>, I covered some of the basics for getting started with HTML-based Adobe AIR applications. The intent was to give you a starting place for beginning to develop AIR applications. In today's entry I'm going to talk a bit more about Aptana and how you can use it to create HTML based AIR applications. After this I'll start getting into the demos I created for cfUnited and talking about the various features they demonstrate.
 <!--more-->
 To begin, head over to <a href="http://www.aptana.com/">Aptana.com</a> and download the IDE. It is 100% free. I'd recommend the Stand Alone version if you've never used the Eclipse platform before. Shoot, I'm pretty used to Eclipse and I still prefer the standalone. This will weigh in at around 95 megs so grab a cup of coffee.
 

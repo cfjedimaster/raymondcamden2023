@@ -9,7 +9,7 @@ permalink: /2012/06/21/update-to-my-serverbased-login-phonegap-demo
 guid: 4653
 ---
 
-Back in November of last year I <a href="http://www.raymondcamden.com/index.cfm/2011/11/10/Example-of-serverbased-login-with-PhoneGap">blogged</a> an example of adding server-based login to a PhoneGap application. Essentially - how to create an HTML application on your mobile device that calls out to a remote server for authentication purposes. The blog post got quite a bit of traffic (and 100 comments at last count), but today a user pointed out an interesting issue and I thought it would be a great time to post an update to the demo with a fix in place.
+Back in November of last year I <a href="https://www.raymondcamden.com/2011/11/10/Example-of-serverbased-login-with-PhoneGap">blogged</a> an example of adding server-based login to a PhoneGap application. Essentially - how to create an HTML application on your mobile device that calls out to a remote server for authentication purposes. The blog post got quite a bit of traffic (and 100 comments at last count), but today a user pointed out an interesting issue and I thought it would be a great time to post an update to the demo with a fix in place.
 <!--more-->
 Basically, the user noticed something odd with login failures. The code I wrote supported caching the username and password values in LocalStorage and on application startup would automatically log you in. This worked fine - until your password was changed on the server. Consider the code below:
 
@@ -25,7 +25,7 @@ We listen for the pageinit event on the first page to fire off code that checks 
 
 This is a jQuery Mobile event. But PhoneGap has its own events - with the most critical of them being <a href="http://docs.phonegap.com/en/1.8.1/cordova_events_events.md.html#deviceready">deviceready</a>. You can't do anything device-related until this event fires. 
 
-So take a wild guess what happened. My jQuery Mobile page was up and running <i>before</i> my code was actually ready to speak to the device. (And if you are curious, I tested this using simple console messages. See my <a href="http://www.raymondcamden.com/index.cfm/2012/5/10/Setting-up-console-debugging-for-PhoneGap-and-Android">blog entry</a> for more on that topic.) For my user, I just told them to quickly switch to a browser-native alert() call. But I really wanted a 'proper' fix. 
+So take a wild guess what happened. My jQuery Mobile page was up and running <i>before</i> my code was actually ready to speak to the device. (And if you are curious, I tested this using simple console messages. See my <a href="https://www.raymondcamden.com/2012/05/10/Setting-up-console-debugging-for-PhoneGap-and-Android">blog entry</a> for more on that topic.) For my user, I just told them to quickly switch to a browser-native alert() call. But I really wanted a 'proper' fix. 
 
 This led to the question then: If I want my code to not do anything until deviceready is fired, what is the best way to handle it?
 

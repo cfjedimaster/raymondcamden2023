@@ -9,7 +9,7 @@ permalink: /2006/07/11/CFCs-and-the-Base-Component
 guid: 1392
 ---
 
-So I totally dropped the ball during my <a href="http://ray.camdenfamily.com/index.cfm/2006/6/28/CFC-Presentation-Posted">CFC presentation</a> at CFUNITED and forgot to mention one of the features of ColdFusion components. I didn't mention it as I rarely have a use for it.
+So I totally dropped the ball during my <a href="https://www.raymondcamden.com/2006/06/28/CFC-Presentation-Posted">CFC presentation</a> at CFUNITED and forgot to mention one of the features of ColdFusion components. I didn't mention it as I rarely have a use for it.
 <!--more-->
 If you look into your {% raw %}{cfinstall folder}{% endraw %}\wwwroot\WEB-INF\cftags folder, you will find an empty tag called component.cfc. Whenever you create a CFC, ColdFusion will automatically make it extend this CFC. 
 

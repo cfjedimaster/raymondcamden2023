@@ -9,7 +9,7 @@ permalink: /2007/07/27/More-on-ColdFusion-8-Server-Alerts
 guid: 2227
 ---
 
-A few days ago I blogged about <a href="http://www.raymondcamden.com/index.cfm/2007/7/25/Server-Monitor-Alerts-in-ColdFusion-8">server monitor alerts</a> in ColdFusion 8. I wanted to share a bit more information about them that I discovered this morning. Thanks to Tom Jordhal of Adobe for the help. 
+A few days ago I blogged about <a href="https://www.raymondcamden.com/2007/07/25/Server-Monitor-Alerts-in-ColdFusion-8">server monitor alerts</a> in ColdFusion 8. I wanted to share a bit more information about them that I discovered this morning. Thanks to Tom Jordhal of Adobe for the help. 
 
 I was looking at alerts on my system today when I found that I needed to restart ColdFusion. When I did - and returned to my Server Monitor page, the alerts were gone! Turns out the list is stored in RAM and if you restart ColdFusion, the list goes away.
 

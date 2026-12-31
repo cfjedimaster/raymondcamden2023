@@ -9,7 +9,7 @@ permalink: /2005/12/12/Intermediate-Contest-Entry-10
 guid: 968
 ---
 
-Welcome to the eleventh entry in the <a href="http://ray.camdenfamily.com/index.cfm/2005/10/30/Intermediate-ColdFusion-Contest">Intermediate ColdFusion Contest</a>. (Only one more to go after this!) The earlier entries may be found at the end of this post. Today's entry is from Tony Weeg. Before reading on, please check his application <a href="http://ray.camdenfamily.com/demos/contest2/weeg">here</a>. You can download his code from the download link at the bottom. Please respect the copyright of the creator.
+Welcome to the eleventh entry in the <a href="https://www.raymondcamden.com/2005/10/30/Intermediate-ColdFusion-Contest">Intermediate ColdFusion Contest</a>. (Only one more to go after this!) The earlier entries may be found at the end of this post. Today's entry is from Tony Weeg. Before reading on, please check his application <a href="http://ray.camdenfamily.com/demos/contest2/weeg">here</a>. You can download his code from the download link at the bottom. Please respect the copyright of the creator.
 <!--more-->
 So far - this is my favorite design - although it gets points off for the buttons being a bit confusing. I had to ask Tony what the ^ button did. (It increases your bet by whatever button you had hit last.) Outside of that - I love the look of this entry. Now - in previous entries I spoke about how you can't trust JavaScript. I quickly found two ways to break this application. First - the bet is a read only form field. However, the Web Developer extension for Firefox let's me turn that setting off. Remember when I said to not trust JavaScript? You can't trust read only form fields either. When I changed the value to a string, the application immediately threw an error. Oh - and guess what happens if you enter a negative number? I entered -99999999. I then made myself lose by hitting too much. Then my bank was nice and rich. 
 
@@ -122,14 +122,14 @@ What does everyone else think?
 
 Earlier Entries:
 <ul>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/12/9/Intermediate-Contest-Entry-10">Entry 10</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/12/7/Intermediate-Contest-Entry-9">Entry 9</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/12/1/Intermediate-Contest-Entry-8">Entry 8</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/29/Intermediate-Contest-Entry-7">Entry 7</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/28/Intermediate-Contest-Entry-6">Entry 6</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/23/Intermediate-Contest-Entry-4">Entry 5</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/21/Intermediate-Contest-Entry-4">Entry 4</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/18/Intermedia-Contest-Entry-3">Entry 3</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/17/Intermediate-Contest-Entry-2">Entry 2</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/16/Intermediate-Contest-Entry-1">Entry 1</a>
+<li><a href="https://www.raymondcamden.com/2005/12/09/Intermediate-Contest-Entry-10">Entry 10</a>
+<li><a href="https://www.raymondcamden.com/2005/12/07/Intermediate-Contest-Entry-9">Entry 9</a>
+<li><a href="https://www.raymondcamden.com/2005/12/01/Intermediate-Contest-Entry-8">Entry 8</a>
+<li><a href="https://www.raymondcamden.com/2005/11/29/Intermediate-Contest-Entry-7">Entry 7</a>
+<li><a href="https://www.raymondcamden.com/2005/11/28/Intermediate-Contest-Entry-6">Entry 6</a>
+<li><a href="https://www.raymondcamden.com/2005/11/23/Intermediate-Contest-Entry-4">Entry 5</a>
+<li><a href="https://www.raymondcamden.com/2005/11/21/Intermediate-Contest-Entry-4">Entry 4</a>
+<li><a href="https://www.raymondcamden.com/2005/11/18/Intermedia-Contest-Entry-3">Entry 3</a>
+<li><a href="https://www.raymondcamden.com/2005/11/17/Intermediate-Contest-Entry-2">Entry 2</a>
+<li><a href="https://www.raymondcamden.com/2005/11/16/Intermediate-Contest-Entry-1">Entry 1</a>
 </ul><p><a href='enclosures/D{% raw %}%3A%{% endraw %}5Cwebsites{% raw %}%5Ccamdenfamily%{% endraw %}5Csource{% raw %}%5Cmorpheus%{% endraw %}5Cblog{% raw %}%5Cenclosures%{% endraw %}2Fweeg%2Ezip'>Download attached file.</a></p>

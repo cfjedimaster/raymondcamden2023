@@ -9,7 +9,7 @@ permalink: /2006/02/23/Advanced-Contest-Clarifications
 guid: 1119
 ---
 
-After the <a href="http://ray.camdenfamily.com/index.cfm/2006/2/22/Advanced-Contest-Announced">announcement</a> of the new contest last night, I thought it might help if I add some clarifications.
+After the <a href="https://www.raymondcamden.com/2006/02/22/Advanced-Contest-Announced">announcement</a> of the new contest last night, I thought it might help if I add some clarifications.
 
 I do <b>not</b> expect to see "jedi" level type Flex code. Shoot, I'm not even skilled enough to "grade" Flex code. What I am looking for is very well written back end code in ColdFusion. 
 

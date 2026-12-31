@@ -9,7 +9,7 @@ permalink: /2005/11/21/Intermediate-Contest-Entry-4
 guid: 927
 ---
 
-Welcome to the fourth entry in the <a href="http://ray.camdenfamily.com/index.cfm/2005/10/30/Intermediate-ColdFusion-Contest">Intermediate ColdFusion Contest</a>. The earlier entries may be found at the end of this post. Today's entry is from Uipko Berghuis. Before reading on, please check his application <a href="http://ray.camdenfamily.com/demos/contest2/berghuis/blackjack">here</a>. You can download his code from the download link at the bottom. Please respect the copyright of the creator.
+Welcome to the fourth entry in the <a href="https://www.raymondcamden.com/2005/10/30/Intermediate-ColdFusion-Contest">Intermediate ColdFusion Contest</a>. The earlier entries may be found at the end of this post. Today's entry is from Uipko Berghuis. Before reading on, please check his application <a href="http://ray.camdenfamily.com/demos/contest2/berghuis/blackjack">here</a>. You can download his code from the download link at the bottom. Please respect the copyright of the creator.
 <!--more-->
 Let's get started. The first thing I noticed about this application was the use of JavaScript prompts for gathering information. I don't know why but I really don't like that. But that's not the end of the world. His other UI choices I like. It is very simple, but it works, although normally I would imagine BANK would be DEALER instead. 
 
@@ -42,9 +42,9 @@ So, as before, let me hear what other's think, and you can download the code fro
 
 Earlier Entries:
 <ul>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/18/Intermedia-Contest-Entry-3">Entry 3</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/17/Intermediate-Contest-Entry-2">Entry 2</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/16/Intermediate-Contest-Entry-1">Entry 1</a>
+<li><a href="https://www.raymondcamden.com/2005/11/18/Intermedia-Contest-Entry-3">Entry 3</a>
+<li><a href="https://www.raymondcamden.com/2005/11/17/Intermediate-Contest-Entry-2">Entry 2</a>
+<li><a href="https://www.raymondcamden.com/2005/11/16/Intermediate-Contest-Entry-1">Entry 1</a>
 </ul>
 
 This is the fourth entry. We have eight more to go. My feeling is that I'll get one more done this week, and then four or so next week, with a wrap up in early December, just in time to start the Advanced/Jedi/Guru/Warlord/ThunderTiki/etc contest - just in case you were worried you would be bored over the Christmas holidays. ;)<p><a href='enclosures/D{% raw %}%3A%{% endraw %}5Cwebsites{% raw %}%5Ccamdenfamily%{% endraw %}5Csource{% raw %}%5Cmorpheus%{% endraw %}5Cblog{% raw %}%5Cenclosures%{% endraw %}2Fberghuis%2Ezip'>Download attached file.</a></p>

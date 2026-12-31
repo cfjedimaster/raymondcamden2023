@@ -9,7 +9,7 @@ permalink: /2006/03/29/LOST-Review-for-March-29th
 guid: 1176
 ---
 
-Wow. After <a href="http://ray.camdenfamily.com/index.cfm/2006/3/22/Lost-Review-322">last week's</a> somewhat slow episode, this one really ramped stuff up. It was a Locke-centric episode, which is normally good, and this proved to be no exception. 
+Wow. After <a href="https://www.raymondcamden.com/2006/03/22/Lost-Review-322">last week's</a> somewhat slow episode, this one really ramped stuff up. It was a Locke-centric episode, which is normally good, and this proved to be no exception. 
 
 Let's cover the back story first. Locke is seen preparing to ask his girlfriend to marry him. Before he can do so, they find out that his father has passed away. Later on though his father shows up. We find out that he is hiding from some guys he stole a large sum of cash from. Locke's father asks him to bring the money to him, but when he does, Locke's girlfriend catches him and leaves him for good.
 

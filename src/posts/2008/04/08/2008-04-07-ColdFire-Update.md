@@ -9,7 +9,7 @@ permalink: /2008/04/08/ColdFire-Update
 guid: 2760
 ---
 
-While not the most <a href="http://www.raymondcamden.com/index.cfm/2008/4/8/I-hit-level-35-today-IRL">important news</a> today, Nathan has released a new update to <a href="http://coldfire.riaforge.org">ColdFire</a>. He talks about the update here:
+While not the most <a href="https://www.raymondcamden.com/2008/04/08/I-hit-level-35-today-IRL">important news</a> today, Nathan has released a new update to <a href="http://coldfire.riaforge.org">ColdFire</a>. He talks about the update here:
 
 <a href="http://www.mischefamily.com/nathan/index.cfm/2008/4/7/ColdFire-115159-Released">ColdFire 1.1.51.59 Released</a>
 

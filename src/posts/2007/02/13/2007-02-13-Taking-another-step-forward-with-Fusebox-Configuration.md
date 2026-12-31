@@ -9,7 +9,7 @@ permalink: /2007/02/13/Taking-another-step-forward-with-Fusebox-Configuration
 guid: 1833
 ---
 
-Well it is taking me a bit longer than I would like, but I am  getting more excited about Fusebox and don't want to lose too much steam in my learning of the framework. In my <a href="http://ray.camdenfamily.com/index.cfm/2007/2/5/Installing-Fusebox">first entry</a> I talked about installing Fusebox (summary: easy as pie). In the <a href="http://ray.camdenfamily.com/index.cfm/2007/2/7/Continuing-my-Fusebox-study">second entry</a> I talked about what happens during the Fusebox request cycle. (In other words, what happens when you load the application.) That entry focused mainly on the application life cycle.
+Well it is taking me a bit longer than I would like, but I am  getting more excited about Fusebox and don't want to lose too much steam in my learning of the framework. In my <a href="https://www.raymondcamden.com/2007/02/05/Installing-Fusebox">first entry</a> I talked about installing Fusebox (summary: easy as pie). In the <a href="https://www.raymondcamden.com/2007/02/07/Continuing-my-Fusebox-study">second entry</a> I talked about what happens during the Fusebox request cycle. (In other words, what happens when you load the application.) That entry focused mainly on the application life cycle.
 <!--more-->
 The <a href="http://www.fusebox.org/index.cfm?fuseaction=documentation.TheBasics">documentation</a> continues on to talk about the configuration and the Fusebox request lifecycle. A request of a Fusebox application will have the following parts:
 

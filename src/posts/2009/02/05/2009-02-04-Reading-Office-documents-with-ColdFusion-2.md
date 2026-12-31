@@ -9,9 +9,9 @@ permalink: /2009/02/05/Reading-Office-documents-with-ColdFusion-2
 guid: 3223
 ---
 
-Yesterday I wrote a <a href="http://www.raymondcamden.com/index.cfm/2009/2/4/Reading-Office-documents-with-ColdFusion">blog entry</a> on reading Microsoft Office documents with ColdFusion, Apache POI, and JavaLoader. One of the commenters, Leah, shared some code that made use of the latest beta of POI. This makes the reading quite a bit simpler. I had tried this myself but ran into trouble. Thanks to Leah, I'm now able to demonstrate a new version that is quite a bit simpler.
+Yesterday I wrote a <a href="https://www.raymondcamden.com/2009/02/04/Reading-Office-documents-with-ColdFusion">blog entry</a> on reading Microsoft Office documents with ColdFusion, Apache POI, and JavaLoader. One of the commenters, Leah, shared some code that made use of the latest beta of POI. This makes the reading quite a bit simpler. I had tried this myself but ran into trouble. Thanks to Leah, I'm now able to demonstrate a new version that is quite a bit simpler.
 <!--more-->
-First, make sure you have read the <a href="http://www.coldfusionjedi.com/index.cfm/2009/2/4/Reading-Office-documents-with-ColdFusion">previous entry</a>, as some of this won't make sense without the background information. The next thing you want to do is grab POI 3.5 (<a href=">http://www.apache.org/dyn/closer.cgi/poi/dev/">List of Mirror</a>) and unzip it. Copy all the JARs, all the lib contents, and the ooxml-lib files, into a new subfolder called jars2. "jars2" as a name isn't required of course. My previous version of this code used the jars folder for the 3.2 files so I figured I'd use jars2 for the 3.5 code.
+First, make sure you have read the <a href="https://www.raymondcamden.com/2009/02/04/Reading-Office-documents-with-ColdFusion">previous entry</a>, as some of this won't make sense without the background information. The next thing you want to do is grab POI 3.5 (<a href=">http://www.apache.org/dyn/closer.cgi/poi/dev/">List of Mirror</a>) and unzip it. Copy all the JARs, all the lib contents, and the ooxml-lib files, into a new subfolder called jars2. "jars2" as a name isn't required of course. My previous version of this code used the jars folder for the 3.2 files so I figured I'd use jars2 for the 3.5 code.
 
 Our initialization code is virtually the same as before:
 

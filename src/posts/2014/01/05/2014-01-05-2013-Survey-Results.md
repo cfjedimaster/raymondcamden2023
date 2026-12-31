@@ -10,7 +10,7 @@ guid: 5119
 ---
 
 <p>
-Thank you to everyone who took the time to respond to my <a href="http://www.raymondcamden.com/index.cfm/2013/12/18/Help-me-help-you">site survey</a> from last month. I had almost a hundred responses and I thought I'd share the results with my readers.
+Thank you to everyone who took the time to respond to my <a href="https://www.raymondcamden.com/2013/12/18/Help-me-help-you">site survey</a> from last month. I had almost a hundred responses and I thought I'd share the results with my readers.
 </p>
 <!--more-->
 <p>

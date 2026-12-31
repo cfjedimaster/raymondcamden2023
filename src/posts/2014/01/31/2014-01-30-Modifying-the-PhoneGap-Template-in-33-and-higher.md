@@ -22,5 +22,5 @@ In the screen shot below, I've got a folder called source. I've made a new proje
 </p>
 
 <p>
-And that's it. Pretty simple, right? I'll be creating a good blank project for my demos and placing it in Dropbox. Note that this option does <strong>not</strong> exist for the PhoneGap CLI at this time. Finally, don't know how to check your version and upgrade? Check my blog entry here: <a href="http://www.raymondcamden.com/index.cfm/2013/9/5/How-do-you-check-and-update-your-PhoneGap-version-in-30">How do you check (and update) your PhoneGap version in 3.0?</a>
+And that's it. Pretty simple, right? I'll be creating a good blank project for my demos and placing it in Dropbox. Note that this option does <strong>not</strong> exist for the PhoneGap CLI at this time. Finally, don't know how to check your version and upgrade? Check my blog entry here: <a href="https://www.raymondcamden.com/2013/09/05/How-do-you-check-and-update-your-PhoneGap-version-in-30">How do you check (and update) your PhoneGap version in 3.0?</a>
 </p>

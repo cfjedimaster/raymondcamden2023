@@ -15,7 +15,7 @@ Wow. First and foremost - if you download this episode off the internet (from un
 1-877-HANSORG
 </blockquote>
 
-I tried calling but wasn't able to get through (not surprising). I had mentioned a <a href="http://ray.camdenfamily.com/index.cfm/2006/4/24/ABC-launching-web-based-game-on-Lost-AKA-as-Crack-for-Geeks">real world game</a> and I think this must be part of it.
+I tried calling but wasn't able to get through (not surprising). I had mentioned a <a href="https://www.raymondcamden.com/2006/04/24/ABC-launching-web-based-game-on-Lost-AKA-as-Crack-for-Geeks">real world game</a> and I think this must be part of it.
 
 The episode itself was pretty intense. It focused on everyone's favorite character, Anna Lucia. We see why she left for Australia - she was a body guard for Jack's father. Jack apparently had another child and mistress out there. 
 

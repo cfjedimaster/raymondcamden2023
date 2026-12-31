@@ -42,7 +42,7 @@ Whether or not we are online, we need to set up the database. This is done via t
 
 <script src="https://gist.github.com/3722935.js?file=gistfile1.js"></script>
 
-I'm not going to detail how this works as I've covered it before (<a href="http://www.raymondcamden.com/index.cfm/2011/10/20/Example-of-PhoneGaps-Database-Support">Example of PhoneGap's Database Support</a>), but even if this is brand new to you I think you can get the idea.
+I'm not going to detail how this works as I've covered it before (<a href="https://www.raymondcamden.com/2011/10/20/example-of-phonegaps-database-support">Example of PhoneGap's Database Support</a>), but even if this is brand new to you I think you can get the idea.
 
 After the database is set up, our application needs to upload any existing data to Parse. We're going to skip that now though and look at the basic form handling aspects of the code. 
 

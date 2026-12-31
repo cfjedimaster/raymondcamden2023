@@ -9,7 +9,7 @@ permalink: /2008/07/14/Lemonade-Stand-The-Results-Are-In
 guid: 2932
 ---
 
-It's been a week since I announced the <a href="http://www.raymondcamden.com/index.cfm/2008/7/7/Friday-Puzzler-a-bit-early">Lemonade Stand</a> contest, and I hope folks weren't too disappointed when I delayed the results last Friday. Thankfully that whole mess is done with now. Last night I worked a bit more on my simulator, trying to clean up the results a bit, but the code itself is still a bit ugly. But who cares. What folks want to know is who won this little contest.
+It's been a week since I announced the <a href="https://www.raymondcamden.com/2008/07/07/Friday-Puzzler-a-bit-early">Lemonade Stand</a> contest, and I hope folks weren't too disappointed when I delayed the results last Friday. Thankfully that whole mess is done with now. Last night I worked a bit more on my simulator, trying to clean up the results a bit, but the code itself is still a bit ugly. But who cares. What folks want to know is who won this little contest.
 <!--more-->
 First, thanks to everyone who sent in an entry. There were 16 entries total. (In the results you will see 17, since I included one of my test functions.) Some of the functions were pretty darn intense. I was also surprised to see that folks put a bit more logic into their code then my simulator even considered. So for example, Mat Evans' code actually reduced his cup price if it was too hot. That makes sense. If it's a 100+ degrees outside folks won't be strolling around looking for lemonade. My code didn't actually take that into consideration but it's a good idea.
 

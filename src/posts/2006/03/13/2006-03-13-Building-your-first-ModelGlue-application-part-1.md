@@ -32,7 +32,7 @@ So, I had hope this would be a bit simpler, but as I typed it out, like most thi
 
 Assuming you have the server set up, and the Model-Glue zip downloaded, you will find a "modelglueapplicationtemplate" folder. This is a skeleton Model-Glue application that you can use as the basis of any new Model-Glue application. 
 
-<b>The first thing you want to do is...</b> edit the Application name in the Application.cfm file. I only mention this as I forgot to do so, and <a href="http://ray.camdenfamily.com/index.cfm/2006/1/15/ModelGlue-mistake-my-friend-made">went crazy</a> trying to debug an issue with this. The Application.cfm file should look like so (I've added line breaks to make it readable here):
+<b>The first thing you want to do is...</b> edit the Application name in the Application.cfm file. I only mention this as I forgot to do so, and <a href="https://www.raymondcamden.com/2006/01/15/ModelGlue-mistake-my-friend-made">went crazy</a> trying to debug an issue with this. The Application.cfm file should look like so (I've added line breaks to make it readable here):
 
 <code>
 &lt;cfsilent&gt;

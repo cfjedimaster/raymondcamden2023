@@ -10,7 +10,7 @@ guid: 5189
 ---
 
 <p>
-So after <a href="http://www.raymondcamden.com/index.cfm/2014/3/30/Check-out-Dash">raving</a> about Dash yesterday, I thought I'd whip up a quick Brackets integration extension for it. Brackets recently made Node integration a bit easier, and Dash has a simple CLI interface for searching, so it didn't take long to write an extension that lets you make a selection, hit a key combo, and then open the doc in Dash automatically.
+So after <a href="https://www.raymondcamden.com/2014/03/30/Check-out-Dash">raving</a> about Dash yesterday, I thought I'd whip up a quick Brackets integration extension for it. Brackets recently made Node integration a bit easier, and Dash has a simple CLI interface for searching, so it didn't take long to write an extension that lets you make a selection, hit a key combo, and then open the doc in Dash automatically.
 </p>
 <!--more-->
 <p>

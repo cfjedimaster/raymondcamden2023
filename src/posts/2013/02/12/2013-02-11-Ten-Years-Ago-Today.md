@@ -9,7 +9,7 @@ permalink: /2013/02/12/Ten-Years-Ago-Today
 guid: 4853
 ---
 
-Ten years ago today this little blog of mine launched with a simple <a href="http://www.raymondcamden.com/index.cfm?mode=entry&entry=395FA384-CC01-17D6-AE9B36479350D784">Welcome</a> post.  I started this blog with the intent of sharing knowledge and random things I thought were "cool." In the past ten years there have been... 
+Ten years ago today this little blog of mine launched with a simple <a href="https://www.raymondcamden.com/2003/02/12/395FA384-CC01-17D6-AE9B36479350D784">Welcome</a> post.  I started this blog with the intent of sharing knowledge and random things I thought were "cool." In the past ten years there have been... 
 
 <ul>
 <li>4831 blog entries</li>
@@ -21,7 +21,7 @@ Ten years ago today this little blog of mine launched with a simple <a href="htt
 
 I've posted 2,969 times on ColdFusion, 302 on jQuery, and only 129 times on HTML5. 
 
-The post with the most comments (972!) was an entry on <a href="http://www.raymondcamden.com/index.cfm/2008/7/11/So-far-iPhone-20-is-DOA">iPhone iOS 2</a> written back in 2008. My most popular entry based on views was one on <a href="http://www.raymondcamden.com/index.cfm/2008/9/5/Subclipse-and-Unable-to-load-default-SVN-client">Subclipse and Subversion</a> (both things I don't use anymore).
+The post with the most comments (972!) was an entry on <a href="https://www.raymondcamden.com/2008/07/11/So-far-iPhone-20-is-DOA">iPhone iOS 2</a> written back in 2008. My most popular entry based on views was one on <a href="https://www.raymondcamden.com/2008/09/05/Subclipse-and-Unable-to-load-default-SVN-client">Subclipse and Subversion</a> (both things I don't use anymore).
 
 When I started this blog, I worked for Mindseye, a web shop out of Boston now defunct. After that I spent some time at <a href="http://www.roundpeg.com">roundpeg</a> as a VP of Technology (guess what - I suck at management), ran my own little shop for a while (guess what - I suck at business development), joined a startup (Broadchoice, where I worked with the smartest developers on the planet), returned to my own company (by way of the startup crashing), landed at FirstComp as a senior dev, and then finally found my way to Adobe. 
 

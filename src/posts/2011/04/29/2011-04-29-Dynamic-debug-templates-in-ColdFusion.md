@@ -18,7 +18,7 @@ Robby asked:
 I had read your post about
 </p>
 <p>
-<a href="http://www.raymondcamden.com/index.cfm/2006/7/3/Debug-template-information-in-the-order-of-process">http://www.coldfusionjedi.com/index.cfm/2006/7/3/Debug-template-information-in-the-order-of-process</a>
+<a href="https://www.raymondcamden.com/2006/07/03/Debug-template-information-in-the-order-of-process">https://www.raymondcamden.com/2006/07/03/Debug-template-information-in-the-order-of-process</a>
 </p>
 <p>
 and was already trying to customize another debugging template when a question came to mind.

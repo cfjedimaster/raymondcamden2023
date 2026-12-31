@@ -15,7 +15,7 @@ Kurt described CF almost like a box of legos - holding all of your components.
 
 Life before CS - lots of createObjects, manual services, difficult testing.  His old code (which looks a lot like most of mine), contains numerous createObject type calls. After CS - his code now uses get/set so that needed CFCs are passed in.
 
-Main point of CS: make configuration and dependencies of CFCs easier to manage. CS enables dependency injection (Inversion of Control). Unlike the factory (see my <a href="http://ray.camdenfamily.com/index.cfm/2007/2/2/Frameworks-Conference-Intro-to-Object-Factories--Rob-Gonda">earlier post</a>), my CFC has the things it needs passed to it.
+Main point of CS: make configuration and dependencies of CFCs easier to manage. CS enables dependency injection (Inversion of Control). Unlike the factory (see my <a href="https://www.raymondcamden.com/2007/02/02/Frameworks-Conference-Intro-to-Object-Factories-Rob-Gonda">earlier post</a>), my CFC has the things it needs passed to it.
 
 Interesting - so CS uses an XML file to describe all the CFCs and what they need. But - CS is smart enough to actually look at your CFC and if it sees the right methods, it knows what to do anyway. Kurt made the point though that it is nicer to keep the XML there anyway so you can see what is going on. 
 

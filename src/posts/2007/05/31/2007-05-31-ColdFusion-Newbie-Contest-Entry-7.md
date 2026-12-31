@@ -9,7 +9,7 @@ permalink: /2007/05/31/ColdFusion-Newbie-Contest-Entry-7
 guid: 2080
 ---
 
-Welcome to the 7th entry in the <a href="http://ray.camdenfamily.com/index.cfm/2007/4/16/ColdFusion-Newbie-Contest-Announced--Monster-Maker">ColdFusion Newbie Contest</a>. The entries just keep getting more and more interesting. I've got about 3 more after this so I'm hoping to wrap this series by next week. Today's entry is from Jonathon Stierman and his coworker Nicholas. I'm not quite sure if it was just Nicholas though.
+Welcome to the 7th entry in the <a href="https://www.raymondcamden.com/2007/04/16/ColdFusion-Newbie-Contest-Announced-Monster-Maker">ColdFusion Newbie Contest</a>. The entries just keep getting more and more interesting. I've got about 3 more after this so I'm hoping to wrap this series by next week. Today's entry is from Jonathon Stierman and his coworker Nicholas. I'm not quite sure if it was just Nicholas though.
 <!--more-->
 Take a look at the design. I know I keep saying it - but I'm really shocked at the design level of some of these entries. I know I wasn't doing design this week back in the day. Oh - and I'm not doing it this well now either. 
 

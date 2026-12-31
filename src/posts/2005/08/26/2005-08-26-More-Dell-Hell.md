@@ -9,7 +9,7 @@ permalink: /2005/08/26/More-Dell-Hell
 guid: 730
 ---
 
-Come on... did you <i>really</i> think my Dell Hell was <a href="http://ray.camdenfamily.com/index.cfm/2005/8/24/Dell-Hell-The-Finale">over</a>? As I mentioned before, the new battery is working a lot better, especially now that I've stopped using Remote Desktop Connection as much. However, I've noticed that every now and then, the machine will shut off when the battery is around 30%. No warning, nothing, just completely turn off. This has happaned a few times, and when it happaned again last night, I had had enough.
+Come on... did you <i>really</i> think my Dell Hell was <a href="https://www.raymondcamden.com/2005/08/24/Dell-Hell-The-Finale">over</a>? As I mentioned before, the new battery is working a lot better, especially now that I've stopped using Remote Desktop Connection as much. However, I've noticed that every now and then, the machine will shut off when the battery is around 30%. No warning, nothing, just completely turn off. This has happaned a few times, and when it happaned again last night, I had had enough.
 
 So I call Dell again. This time I got through in about 20 minutes. Funny story. I told the tech, jokingly, about how the sales guy had promised me 8 hours of battery life. The tech told me, believe it or not, that 8 hours is the "Official" party line, both from Dell and from the manufacturer. He them said something that was quite funny, and I'll paraphrase here:
 

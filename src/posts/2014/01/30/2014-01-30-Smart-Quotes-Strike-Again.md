@@ -10,7 +10,7 @@ guid: 5140
 ---
 
 <p>
-Earlier today I helped a buddy of mine who was trying to get CORS working with ColdFusion. He followed my simple tip (<a href="http://www.raymondcamden.com/index.cfm/2012/10/17/Enable-CORS-for-ColdFusion-Services">Enable CORS for ColdFusion Services</a>) but it didn't work. I did some digging and this is what I found.
+Earlier today I helped a buddy of mine who was trying to get CORS working with ColdFusion. He followed my simple tip (<a href="https://www.raymondcamden.com/2012/10/17/Enable-CORS-for-ColdFusion-Services">Enable CORS for ColdFusion Services</a>) but it didn't work. I did some digging and this is what I found.
 </p>
 <!--more-->
 <p>

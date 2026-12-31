@@ -9,7 +9,7 @@ permalink: /2010/01/05/jQuery-Quickie-Highlighting-a-table-row-after-selecting-a
 guid: 3673
 ---
 
-This is a follow to an <a href="http://www.raymondcamden.com/index.cfm/2009/11/18/jQuery-Quickie-Highlighting-a-table-row-after-selecting-a-checkbox">earlier post</a> that discussed how to use jQuery and checkboxes to highlight a row. A user wrote in with two requests that were fairly sensible so I thought I'd share them here.
+This is a follow to an <a href="https://www.raymondcamden.com/2009/11/18/jQuery-Quickie-Highlighting-a-table-row-after-selecting-a-checkbox">earlier post</a> that discussed how to use jQuery and checkboxes to highlight a row. A user wrote in with two requests that were fairly sensible so I thought I'd share them here.
 
 The first thing the user asked about was how to handle pre-selected rows. Another reader had asked that as well and I said I didn't support that because I was following a "GMail" style model where, normally, nothing is checked when the page loads. It's a fairly simple enough modification though. Consider the following.
 <!--more-->

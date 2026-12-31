@@ -10,7 +10,7 @@ guid: 5037
 ---
 
 <p>
-Sunday seems to be my day for blog updates (see <a href="http://www.raymondcamden.com/index.cfm/2013/9/7/A-quick-test-of-Prismjs">last week</a>). Today I pushed another minor update for comments. If you wrap text with an asterisk, it will be bolded. If you use an underscore, it will be italicized. Nothing too exciting but I like it so to me it is an awesome addition. ;) 
+Sunday seems to be my day for blog updates (see <a href="https://www.raymondcamden.com/2013/09/07/A-quick-test-of-Prismjs">last week</a>). Today I pushed another minor update for comments. If you wrap text with an asterisk, it will be bolded. If you use an underscore, it will be italicized. Nothing too exciting but I like it so to me it is an awesome addition. ;) 
 </p>
 
 <p>

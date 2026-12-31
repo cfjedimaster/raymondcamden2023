@@ -11,7 +11,7 @@ guid: 1063
 
 (Yes, I know, I do plan on blogging about ColdFusion, at some point, really, but I'm just a tiny bit addicted to LOST. Just a reminder to my readers - if the OT stuff bugs you, you can filter by category when you view the blog. :)
 
-So I got this <a href="http://www.lostlinks.net/whispers.htm">link</a> via one of the comments in my last <a href="http://ray.camdenfamily.com/index.cfm/2006/1/26/LOST-Review-for-125-Spoilers">LOST entry</a>. It is a set of transcriptions for the whispers heard every now in then in the jungle. There are some interesting things there....
+So I got this <a href="http://www.lostlinks.net/whispers.htm">link</a> via one of the comments in my last <a href="https://www.raymondcamden.com/2006/01/26/LOST-Review-for-125-Spoilers">LOST entry</a>. It is a set of transcriptions for the whispers heard every now in then in the jungle. There are some interesting things there....
 
 First off - the whispers seem almost casual. I.e., they aren't statements of some kind of god-like entity "We shall destroy them!", but the kind of thing you would expect people to say. In fact, there even seems to be some in-fighting between the voices in the whispers:
 

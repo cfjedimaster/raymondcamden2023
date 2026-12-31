@@ -28,6 +28,6 @@ ColdFusion.Window.getWindowObject<br>
 
 Each of these functions will get you access to the underlying Ext objects used to drive the grids, borders, tabs, and windows. On a related note - ColdFusion.Tree.getTreeObject works the same way, but gets a  YUI object instead (from the Yahoo library). 
 
-So if you do know Ext, you can use these functions to get the objects and call various methods on them. For an example, see my post on <a href="http://www.raymondcamden.com/index.cfm/2007/8/20/Custom-grid-renderers-with-CFGRID">custom grid renderers</a>. 
+So if you do know Ext, you can use these functions to get the objects and call various methods on them. For an example, see my post on <a href="https://www.raymondcamden.com/2007/08/20/Custom-grid-renderers-with-CFGRID">custom grid renderers</a>. 
 
 Technically you could call this "using Ext", but I don't think it is exactly fair to say you have Ext in CF 8. If I were building an Ajax site from scratch and wanted to use other features of Ext, I would <i>not</i> rely on the libraries that ColdFusion ships and would instead download them direct from Ext instead. It is possible that in future version of ColdFusion, Adobe may switch to a completely new underlying Ajax library. (I doubt it - but...)

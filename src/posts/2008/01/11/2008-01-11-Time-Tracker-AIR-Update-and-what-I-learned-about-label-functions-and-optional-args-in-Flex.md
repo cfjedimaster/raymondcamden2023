@@ -25,7 +25,7 @@ In this code block, the second column has an optional value. It is optional beca
 
 Anyway, most of my changes are pretty small. I switched to using States to handle "loading" versus 'real' application. I also made the Hour panel notice if you have no active projects. (Need to double check that I have the active flag in there.)
 
-I'm still struggling with the dates though, and I've had some folks help me out on my other <a href="http://www.coldfusionjedi.com/index.cfm/2008/1/10/Two-SQLite-tool-recommendations">post</a>, so hopefully that will get corrected soon.
+I'm still struggling with the dates though, and I've had some folks help me out on my other <a href="https://www.raymondcamden.com/2008/01/10/Two-SQLite-tool-recommendations">post</a>, so hopefully that will get corrected soon.
 
 So now I'm going to turn my attention to a reports page. I've only played with Flex charts a bit, but I'm looking forward to it. I'd especially love to be able to find out which client/project paid me the most money, something that isn't possible with the current system I use.
 

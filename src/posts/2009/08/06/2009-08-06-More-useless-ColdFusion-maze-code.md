@@ -11,7 +11,7 @@ guid: 3476
 
 Warning - this blog post has nothing worthwhile in it. No line of code in this post will be relevant, productive, mission critical, or "Web 2.0". It <i>was</i> as heck to play with though so if you are still interested, keep reading.
 <!--more-->
-A few weeks back I <a href="http://www.raymondcamden.com/index.cfm/2009/7/23/Generating-mazes-in-ColdFusion">blogged</a> about how you could use ColdFusion to generate mazes. It worked ok, but I was wondering if I could do something a bit fun with it. For the first time in years I opened up my laptop while on my flight and - miracle of miracles - actually had enough room to type. The first thing I did was take my previous maze code and create a UDF out of it. This UDF took a size in width and height and returned a structure. The structure contained the array of maze data, as well as a new height and width (since the tile based maze is bigger than your original size). Here is the UDF:
+A few weeks back I <a href="https://www.raymondcamden.com/2009/07/23/Generating-mazes-in-ColdFusion">blogged</a> about how you could use ColdFusion to generate mazes. It worked ok, but I was wondering if I could do something a bit fun with it. For the first time in years I opened up my laptop while on my flight and - miracle of miracles - actually had enough room to type. The first thing I did was take my previous maze code and create a UDF out of it. This UDF took a size in width and height and returned a structure. The structure contained the array of maze data, as well as a new height and width (since the tile based maze is bigger than your original size). Here is the UDF:
 
 <code>
 function genMaze(mazewidth, mazeheight) {

@@ -10,7 +10,7 @@ guid: 5165
 ---
 
 <p>
-A few weeks ago I <a href="http://www.raymondcamden.com/index.cfm/2014/2/2/Examples-of-the-Marvel-API">blogged</a> about the Marvel API and how incredibly cool it was that Marvel would let developers play with their data. I built a demo (<a href="http://marvel.raymondcamden.com">marvel.raymondcamden.com</a>) with it but I was really curious to see what smarter folks would do. My friend Simon Mac Donald built something <i>really</i> cool.
+A few weeks ago I <a href="https://www.raymondcamden.com/2014/02/02/Examples-of-the-Marvel-API">blogged</a> about the Marvel API and how incredibly cool it was that Marvel would let developers play with their data. I built a demo (<a href="http://marvel.raymondcamden.com">marvel.raymondcamden.com</a>) with it but I was really curious to see what smarter folks would do. My friend Simon Mac Donald built something <i>really</i> cool.
 </p>
 <!--more-->
 <p>

@@ -162,6 +162,6 @@ So before we start - I'll say that the note argument is a simple JavaScript obje
 
 And that's pretty much it. There's a lot more logic around to handle my form editing and the like, but you can see that yourself in the attached zip. The zip contains an unsigned APK as well as a copy of the code. Note - when saving a note I've got a weird page display issue going on. Anyone who fixes that gets mega bonus points from the pool.
 
-<b>Edit:</b> For folks downloading the code, please see Anne's comment <a href="http://www.raymondcamden.com/2011/10/20/Example-of-PhoneGaps-Database-Support#cA435E0AE-B9F8-5539-415C9E70E6806AEA">here</a>.
+<b>Edit:</b> For folks downloading the code, please see Anne's comment <a href="https://www.raymondcamden.com/2011/10/20/example-of-phonegaps-database-support#cA435E0AE-B9F8-5539-415C9E70E6806AEA">here</a>.
 
 <p><a href='/enclosures/SimpleNote.zip'>Download attached file.</a></p>

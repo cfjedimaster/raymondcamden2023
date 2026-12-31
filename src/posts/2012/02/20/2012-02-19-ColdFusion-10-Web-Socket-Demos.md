@@ -189,4 +189,4 @@ You can play with this one here: <a href="http://www.raymondcamden.com/demos/201
 
 <p>
 
-For the full source of these demos, grab the download from my <a href="http://www.raymondcamden.com/index.cfm/2012/2/18/ColdFusion-10-Demo-Dump">demo dump</a> of a few days ago.
+For the full source of these demos, grab the download from my <a href="https://www.raymondcamden.com/2012/02/18/ColdFusion-10-Demo-Dump">demo dump</a> of a few days ago.

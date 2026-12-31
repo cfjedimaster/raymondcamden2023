@@ -13,7 +13,7 @@ guid: 4970
 
  "Third-Party JavaScript", by <a href="http://benv.ca/">Ben Vinegar</a> and <a href="http://anton.kovalyov.net/">Anton Kovalyov</a> is a fascinating deep dive into the practice of building JavaScript-based services to be used by others. If you have ever made use of Google Adsense, Disqus, or even a simple Twitter widget, then you've been a consumer of a third-party JavaScript application. 
 
-On the surface, you may think that such a book would have limited appeal. Many of us write JavaScript and many of us may even use such third-party tools, but the percentage of those who need to <i>author</i> such things is probably pretty limited. In my years in web development, I've never had a client ask me for one and I've only built one once. (See <a href="http://www.raymondcamden.com/index.cfm/2013/4/5/Quick-Code-Sample--Add-your-Behance-portfolio-to-your-web-site">this blog entry</a> on a Behance widget I built.)
+On the surface, you may think that such a book would have limited appeal. Many of us write JavaScript and many of us may even use such third-party tools, but the percentage of those who need to <i>author</i> such things is probably pretty limited. In my years in web development, I've never had a client ask me for one and I've only built one once. (See <a href="https://www.raymondcamden.com/2013/04/05/Quick-Code-Sample-Add-your-Behance-portfolio-to-your-web-site">this blog entry</a> on a Behance widget I built.)
 
 I cannot stress how wrong I was. While certainly the book does focus in on embedding code in other web sites, the level of detail and coverage of various browser quirks makes this book invaluable to <i>anyone</i>. 
 

@@ -9,7 +9,7 @@ permalink: /2007/03/29/Building-an-HTML-based-Apollo-Application
 guid: 1930
 ---
 
-So after seeing just how darn good an <a href="http://ray.camdenfamily.com/index.cfm/2007/3/23/Apollo-isnt-just-FlashFlex">HTML based Apollo application</a> could be done, I wanted to see how I could build one as well.
+So after seeing just how darn good an <a href="https://www.raymondcamden.com/2007/03/23/Apollo-isnt-just-FlashFlex">HTML based Apollo application</a> could be done, I wanted to see how I could build one as well.
 <!--more-->
 Now I may be dumb - but I was surprised to find I couldn't use Flex Builder (by itself) to build an HTML based Apollo application. Flex Builder will only let you work with a Flex based Apollo application. You can't point the project to an HTML file.
 

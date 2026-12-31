@@ -18,7 +18,7 @@ One of the features you may be asked to add to a web site is a mailing list. A m
 <li>Users will be able to remove themselves from the list.
 </ol>
 
-There it is, short and sweet. Of course, I remember saying my <a href="http://ray.camdenfamily.com/index.cfm/2006/4/9/Building-your-first-ModelGlue-application--The-Final-Battle">Model-Glue series</a> would be simple as well, and we all know how that turned out.
+There it is, short and sweet. Of course, I remember saying my <a href="https://www.raymondcamden.com/2006/04/09/Building-your-first-ModelGlue-application-The-Final-Battle">Model-Glue series</a> would be simple as well, and we all know how that turned out.
 <!--more-->
 In this entry, I'll cover step one, allowing users to subscribe to the list. A client may ask for many different things from their users, but at minimum, all I need to ask for is an email address. So let's start off with the simplest of forms and validation:
 

@@ -10,7 +10,7 @@ guid: 5191
 ---
 
 <p>
-A reader posed an interesting question on one of my ColdFusion posts recently. The post (<a href="http://www.raymondcamden.com/index.cfm/2011/6/1/ColdFusion-Sample--Create-an-Excel-File">Creating an Excel File</a>) demonstrated how to take form data on the front end and create an Excel file via ColdFusion when the form is submitted. The user wanted to know if this could be done entirely client-side.
+A reader posed an interesting question on one of my ColdFusion posts recently. The post (<a href="https://www.raymondcamden.com/2011/06/01/ColdFusion-Sample-Create-an-Excel-File">Creating an Excel File</a>) demonstrated how to take form data on the front end and create an Excel file via ColdFusion when the form is submitted. The user wanted to know if this could be done entirely client-side.
 </p>
 <!--more-->
 <p>
@@ -18,7 +18,7 @@ The latest versions of Office use an XML based file format contained within a zi
 </p>
 
 <p>
-About two years ago I wrote a piece on <a href="http://www.raymondcamden.com/index.cfm/2012/8/23/Proof-of-Concept--Build-a-download-feature-for-IndexedDB">exporting data</a> from IndexedDB. It used string data and a data url to create a link to a virtual representation of the data. Combining this with the <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a">download</a> attribute of the anchor tag, it is possible to push a download of a fake file to the user.
+About two years ago I wrote a piece on <a href="https://www.raymondcamden.com/2012/08/23/Proof-of-Concept-Build-a-download-feature-for-IndexedDB">exporting data</a> from IndexedDB. It used string data and a data url to create a link to a virtual representation of the data. Combining this with the <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a">download</a> attribute of the anchor tag, it is possible to push a download of a fake file to the user.
 </p>
 
 <p>

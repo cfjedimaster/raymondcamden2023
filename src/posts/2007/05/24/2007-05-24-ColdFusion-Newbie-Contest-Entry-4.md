@@ -11,7 +11,7 @@ guid: 2062
 
 <img src="http://ray.camdenfamily.com/images/tamagochi.png" align="left">
 
-Welcome to the fourth entry in the <a href="http://ray.camdenfamily.com/index.cfm/2007/4/16/ColdFusion-Newbie-Contest-Announced--Monster-Maker">ColdFusion Newbie Contest</a>. Today's entry is Tamagochi by Alexie Protasov. Once again I cannot host an online demo (I'll explain why a bit later), but you can download the code below.
+Welcome to the fourth entry in the <a href="https://www.raymondcamden.com/2007/04/16/ColdFusion-Newbie-Contest-Announced-Monster-Maker">ColdFusion Newbie Contest</a>. Today's entry is Tamagochi by Alexie Protasov. Once again I cannot host an online demo (I'll explain why a bit later), but you can download the code below.
 
 This entry was pretty impressive and rather simple (which is cool - simple can be nice). Tamagochi makes use of AJAX calls to interact with the pet. I also liked how quickly the pet seemed to move from stage to stage. It made the game seem fast paced. One main issue though is that it only works well in IE. I had to fire up Parallels to test. Another issue is that there wasn't much feedback to your clicks. Sometimes it was hard to tell if your clicking actually did anything.
 

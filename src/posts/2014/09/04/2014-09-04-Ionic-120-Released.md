@@ -20,7 +20,7 @@ First and foremost is the new LiveReload feature. Previously Ionic supported aut
 <iframe width="750" height="422" src="//www.youtube.com/embed/LUjM5vdRpLQ?rel=0" frameborder="0" allowfullscreen></iframe>
 
 <p>
-The other cool feature is support for console logs in terminal. Now - I typically use <a href="https://www.genuitec.com/products/gapdebug/">GapDebug</a> for everything lately, but sometimes if I just need a quick view of logs, I like having the option to see it show up in the terminal as well. I <a href="http://www.raymondcamden.com/2014/7/15/Yet-another-CordovaPhoneGap-Debugging-Tip">blogged</a> about using <code>tail -f</code> on the console log the Cordova CLI creates, and that's also an option, but again, this is even simpler. Just pass a flag to the Ionic CLI and it will show up directly in the Terminal:
+The other cool feature is support for console logs in terminal. Now - I typically use <a href="https://www.genuitec.com/products/gapdebug/">GapDebug</a> for everything lately, but sometimes if I just need a quick view of logs, I like having the option to see it show up in the terminal as well. I <a href="https://www.raymondcamden.com/2014/07/15/Yet-another-CordovaPhoneGap-Debugging-Tip">blogged</a> about using <code>tail -f</code> on the console log the Cordova CLI creates, and that's also an option, but again, this is even simpler. Just pass a flag to the Ionic CLI and it will show up directly in the Terminal:
 </p>
 
 <p>

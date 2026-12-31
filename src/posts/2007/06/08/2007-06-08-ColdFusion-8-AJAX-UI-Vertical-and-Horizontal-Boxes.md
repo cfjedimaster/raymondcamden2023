@@ -61,6 +61,6 @@ Turns out that the only items you can position with this tag pair are cflayoutar
 
 You can see the result of this <a href="http://www.coldfusionjedi.com/demos/layout/layout12.cfm">here</a>.
 
-So I have to be honest and say... I don't quite get it. If you remember, the <a href="http://www.coldfusionjedi.com/index.cfm/2007/6/6/ColdFusion-8-AJAX-UI-Layouts">border style</a> layout lets us position items in all four compass points and in the middle. I guess if I wanted a bit more control, like perhaps two things on top, I could use a VBox to set it up. Outside of that - I'm a bit unsure of how useful this would be. (Which is ok - I don't expect <i>every</i> ColdFusion tag to be useful to me.) 
+So I have to be honest and say... I don't quite get it. If you remember, the <a href="https://www.raymondcamden.com/2007/06/06/ColdFusion-8-AJAX-UI-Layouts">border style</a> layout lets us position items in all four compass points and in the middle. I guess if I wanted a bit more control, like perhaps two things on top, I could use a VBox to set it up. Outside of that - I'm a bit unsure of how useful this would be. (Which is ok - I don't expect <i>every</i> ColdFusion tag to be useful to me.) 
 
 The docs provide a more fuller example, viewable <a href="http://www.coldfusionjedi.com/demos/layout/layout10.cfm">here</a>. Have folks done anything with this feature yet they care to share?

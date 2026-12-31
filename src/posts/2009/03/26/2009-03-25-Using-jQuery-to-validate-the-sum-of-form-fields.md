@@ -24,7 +24,7 @@ I have two text input fields that I need to make sure are integers AND that they
 <!--more-->
 So - ensuring two fields are numeric and add up to 100. The first part of that equation is simple enough. You can use a number validator for that. You can also get a bit fancy and use a min/max validator as well. The numbers should not be less than 0 nor higher than 100. However, I was really confused about how to check the sum of two fields. 
 
-My first attempt to solve this was by using a custom rule. I talked about this during my <a href="http://www.raymondcamden.com/index.cfm/2009/2/10/An-Introduction-to-jQuery-and-Form-Validation-2">form validation series</a>. The validation plugin allows you to define any custom rule and apply it to a field. But the problem is that the rule applies to <b>one</b> field. The plugin will only pass in the field's value. You do have the option to pass any number of params to the rule. That's what I tried at first. So imagine this form:
+My first attempt to solve this was by using a custom rule. I talked about this during my <a href="https://www.raymondcamden.com/2009/02/10/An-Introduction-to-jQuery-and-Form-Validation-2">form validation series</a>. The validation plugin allows you to define any custom rule and apply it to a field. But the problem is that the rule applies to <b>one</b> field. The plugin will only pass in the field's value. You do have the option to pass any number of params to the rule. That's what I tried at first. So imagine this form:
 
 <code>
 &lt;form id="commentForm" method="get" action=""&gt;

@@ -10,7 +10,7 @@ guid: 5330
 ---
 
 <p>
-Wow, not a good morning for one of my favorite new features of ColdFusion 11. This morning I <a href="http://www.raymondcamden.com/2014/10/9/Bug-with-queryExecute--use-with-caution">reported</a> on a bug found with queryExecute by a user on StackOverflow. I did some more digging and found that if you use queryExecute inside a thread, it returns an undefined value. Here is a simple test case:
+Wow, not a good morning for one of my favorite new features of ColdFusion 11. This morning I <a href="https://www.raymondcamden.com/2014/10/09/Bug-with-queryExecute-use-with-caution">reported</a> on a bug found with queryExecute by a user on StackOverflow. I did some more digging and found that if you use queryExecute inside a thread, it returns an undefined value. Here is a simple test case:
 </p>
 <!--more-->
 <pre><code class="language-markup">&lt;cfscript&gt;

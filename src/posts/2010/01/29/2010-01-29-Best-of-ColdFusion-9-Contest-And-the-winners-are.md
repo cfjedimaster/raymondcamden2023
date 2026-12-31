@@ -45,14 +45,14 @@ So I'm sure you're tired of all this blather and just want me to get to the winn
 
 Every judge gave me a numeric ranking (from 1-10) on how well they thought the entry they reviewed best met the goals of showcasing ColdFusion 9. I looked over these reviews, and the ones I reviewed, and made a judgement call. <b>This was, by necessity, somewhat arbitrary.</b> I expect people to disagree with this decision. To me though the prizes are the least important part. Looking at all the entries and the <b>stellar</b> examples of ColdFusion 9, I think the job is done. But there has to be a winner... and that winner is...
 
-<b>Ben Riordan and <a href="http://www.raymondcamden.com/index.cfm/2010/1/21/Best-of-CF9-MuralBuilder">MuralBuilder</a></b> This entry blew me away for something I normally care little about - practicality. Folks know I like to write a lot of CFML, and not much of it is actually useful, so to see an entry that was both cool <i>and</i> useful - well - it just felt like the right choice to make.
+<b>Ben Riordan and <a href="https://www.raymondcamden.com/2010/01/21/Best-of-CF9-MuralBuilder">MuralBuilder</a></b> This entry blew me away for something I normally care little about - practicality. Folks know I like to write a lot of CFML, and not much of it is actually useful, so to see an entry that was both cool <i>and</i> useful - well - it just felt like the right choice to make.
 
 As for the three runner ups, they are:
 
 <b>
-Marko Simic and <a href="http://www.coldfusionjedi.com/index.cfm/2010/1/12/Best-of-CF9-Collyba">Collyba</a><br/>
-Sam Farmer and <a href="http://www.coldfusionjedi.com/index.cfm/2009/12/7/Best-of-CF9-spreadEdit">spreadEdit</a><br/>
-Budd Wright and - my personal favorite - <a href="http://www.coldfusionjedi.com/index.cfm/2009/12/10/Best-of-CF9-CFDungeon">CFDungeon</a>
+Marko Simic and <a href="https://www.raymondcamden.com/2010/01/12/Best-of-CF9-Collyba">Collyba</a><br/>
+Sam Farmer and <a href="https://www.raymondcamden.com/2009/12/07/Best-of-CF9-spreadEdit">spreadEdit</a><br/>
+Budd Wright and - my personal favorite - <a href="https://www.raymondcamden.com/2009/12/10/Best-of-CF9-CFDungeon">CFDungeon</a>
 </b>
 
 All in all - I was pretty happy with all the entries (and thanks to Adobe, everyone is getting a little something something), so everyone please give yourself a big pat on the back.

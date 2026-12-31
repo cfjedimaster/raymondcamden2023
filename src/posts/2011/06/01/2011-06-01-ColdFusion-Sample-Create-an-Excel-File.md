@@ -13,7 +13,7 @@ In this ColdFusion sample, I'll demonstrate a simple way to take form input and 
 <!--more-->
 <p>
 
-Let's begin by creating a simple form. This form is going to ask for 10 rows of data that mimics the Excel sheet I uploaded in my <a href="http://www.raymondcamden.com/index.cfm/2011/5/31/ColdFusion-Sample--Upload-and-Parse-an-Excel-File">previous blog entry</a>. It will ask for a name and the number of beers, vegetables, fruits, and meats consumed. 
+Let's begin by creating a simple form. This form is going to ask for 10 rows of data that mimics the Excel sheet I uploaded in my <a href="https://www.raymondcamden.com/2011/05/31/ColdFusion-Sample-Upload-and-Parse-an-Excel-File">previous blog entry</a>. It will ask for a name and the number of beers, vegetables, fruits, and meats consumed. 
 
 <p>
 

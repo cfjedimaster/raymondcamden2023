@@ -31,7 +31,7 @@ Basically, in the non AIR mode, I used a proxy CFM, and in AIR, I didn't have to
 
 I didn't use Aptana's AIR support as I had some issues with it recently. Instead I simply used the command line. I blogged in the past about this, so I won't repeat it, but the process was pretty much the same under AIR Beta 3. The main difference was having to create a self-signed certificate first. It would be nice if AIR supplied a "one step" compile for that, but it wasn't too hard. Obviously if you use something like Dreamweaver it would probably be simpler.
 
-The biggest issue I had was with Spry and AIR. I <a href="http://www.raymondcamden.com/index.cfm/2007/12/17/Important-SpryAIR-Resource">blogged</a> on that last night. That was the critical thing I was missing. This app represents probably 4 hours of work, of which 3 was me banging my head against the wall on the AIR/Spry stuff. Now that I know though - it definitely makes sense. 
+The biggest issue I had was with Spry and AIR. I <a href="https://www.raymondcamden.com/2007/12/17/Important-SpryAIR-Resource">blogged</a> on that last night. That was the critical thing I was missing. This app represents probably 4 hours of work, of which 3 was me banging my head against the wall on the AIR/Spry stuff. Now that I know though - it definitely makes sense. 
 
 So let me know what you think. I know the design sucks, but I kind of like it. I'm considering adding it to my taskbar (yes, I'm considering avoiding my own web site - is that sad?) to force myself to use it and add features to it.
 

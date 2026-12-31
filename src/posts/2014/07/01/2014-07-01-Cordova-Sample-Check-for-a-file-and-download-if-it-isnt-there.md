@@ -10,7 +10,7 @@ guid: 5256
 ---
 
 <p>
-I've begun work on trying to answer the <a href="http://www.raymondcamden.com/index.cfm/2014/6/23/PhoneGapCordova-File-System-questions">questions I gathered</a> concerning Cordova's FileSystem support. As I work through the questions I'm trying to build "real" samples to go along with the text. My first sample is a simple one, but I think it is pretty relevant for the types of things folks may do with Cordova and the file system - checking to see if a file exists locally and if not - fetching it.
+I've begun work on trying to answer the <a href="https://www.raymondcamden.com/2014/06/23/PhoneGapCordova-File-System-questions">questions I gathered</a> concerning Cordova's FileSystem support. As I work through the questions I'm trying to build "real" samples to go along with the text. My first sample is a simple one, but I think it is pretty relevant for the types of things folks may do with Cordova and the file system - checking to see if a file exists locally and if not - fetching it.
 </p>
 <!--more-->
 <p>

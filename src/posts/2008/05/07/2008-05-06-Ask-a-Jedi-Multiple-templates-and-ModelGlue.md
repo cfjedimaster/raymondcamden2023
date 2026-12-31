@@ -85,4 +85,4 @@ The modified XML could then look like so:
 
 This simply reads as - if no result was fired, use the view.template template, but if the print result was used, fire off view.printtemplate.
 
-Pretty simple, but I wonder if this could be done <a href="http://www.raymondcamden.com/index.cfm/2008/5/2/ModelGlue-3--The-New-Frakin-Awesomeness">easier?</a> (And yes, I'm being sly. Look later today for another example using Model-Glue 3, or as I call it, the Super-Fantastic Uber Framework.)
+Pretty simple, but I wonder if this could be done <a href="https://www.raymondcamden.com/2008/05/02/ModelGlue-3-The-New-Frakin-Awesomeness">easier?</a> (And yes, I'm being sly. Look later today for another example using Model-Glue 3, or as I call it, the Super-Fantastic Uber Framework.)

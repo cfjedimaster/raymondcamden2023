@@ -9,7 +9,7 @@ permalink: /2005/08/12/Dell-Update-Inifinity
 guid: 694
 ---
 
-As a followup to my last <a href="http://ray.camdenfamily.com/index.cfm/2005/8/6/Dell-Update-Number-2432940">post</a>, I thought I'd share something either very funny, or very sad.
+As a followup to my last <a href="https://www.raymondcamden.com/2005/08/06/Dell-Update-Number-2432940">post</a>, I thought I'd share something either very funny, or very sad.
 
 Yesterday I got this email (except):
 <blockquote>

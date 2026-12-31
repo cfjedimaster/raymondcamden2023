@@ -17,7 +17,7 @@ I have a question regarding Spry, I have a simple dataset, one of the columns is
 
 Absolutely! First off - Spry can do calls back to the server for any number of purposes. Sending data back as a FORM post is relatively simple. First start off by reading:
 
-<a href="http://ray.camdenfamily.com/index.cfm/2007/1/29/Doing--form-Post-in-Spry-2">Doing form posts in Spry</a>
+<a href="https://www.raymondcamden.com/2007/01/30/Doing-form-Post-in-Spry-2">Doing form posts in Spry</a>
 
 This will cover how you can send you data updates back to the server. How do you then refresh the current dataset? The Spry Dataset object has a loadData() method that - well - loads the data. One typical use case is to tweak the URL and reload the data:
 

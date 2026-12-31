@@ -9,7 +9,7 @@ permalink: /2008/11/10/Managing-Relationships-with-Transfer-2
 guid: 3094
 ---
 
-In my <a href="http://www.raymondcamden.com/index.cfm/2008/11/7/Managing-relationships-with-Transfer-or-the-ORM-meets-Dr-Phil">last post</a> on relationships in Transfer, I talked about the ManyToOne relationship. I defined the Department object and associated employees with a department. 
+In my <a href="https://www.raymondcamden.com/2008/11/07/Managing-relationships-with-Transfer-or-the-ORM-meets-Dr-Phil">last post</a> on relationships in Transfer, I talked about the ManyToOne relationship. I defined the Department object and associated employees with a department. 
 
 For today's post, I'll be talking about the ManyToMany relationship. This relationship exists when you have multiple connections between two objects. The example the Transfer docs give, and the I think that makes the best sample (especially considering where you are reading this), is the idea of blog entries and categories. A blog entry can have more than one category. On the database side, this is done via a join table with one column pointing to a blog entry and another column pointing to a category.
 <!--more-->

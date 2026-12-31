@@ -49,4 +49,4 @@ I've provided my own Application ID and JavaScript Keys above. (And in case you'
 
 If you run this - nothing will happen. But we've got the basics done and can now start coding. I've also set up the GitHub repository here: <a href="https://github.com/cfjedimaster/CowTipLine">https://github.com/cfjedimaster/CowTipLine</a>
 
-In the next entry I'll begin setting up the UI based on the mockups from the previous <a href="http://www.raymondcamden.com/index.cfm/2012/9/21/Building-a-Parsecom-Enabled-PhoneGap-App--Part-1">entry</a>. I'll also add the first set of logic to let you start creating Tips from the application.
+In the next entry I'll begin setting up the UI based on the mockups from the previous <a href="https://www.raymondcamden.com/2012/09/21/Building-a-Parsecom-Enabled-PhoneGap-App-Part-1">entry</a>. I'll also add the first set of logic to let you start creating Tips from the application.

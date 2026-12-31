@@ -19,7 +19,7 @@ remote boolean doX(numerid x) {
 }
 </code>
 
-That isn't the <i>exact</i> code I had, but if you look closely you can probably see the bug already. I was using the CFC method in a simple Ajax application (<a href="http://www.raymondcamden.com/index.cfm/2010/2/18/A-Simple-Class-SchedulingConflict-Handler-built-with-ColdFusion-and-jQuery">this one...</a>) and everything worked fine on my local server. Once I pushed the code to production, though, I got an error about my argument not being of type numerid. 
+That isn't the <i>exact</i> code I had, but if you look closely you can probably see the bug already. I was using the CFC method in a simple Ajax application (<a href="https://www.raymondcamden.com/2010/02/18/A-Simple-Class-SchedulingConflict-Handler-built-with-ColdFusion-and-jQuery">this one...</a>) and everything worked fine on my local server. Once I pushed the code to production, though, I got an error about my argument not being of type numerid. 
 
 Numerid? WTF?
 

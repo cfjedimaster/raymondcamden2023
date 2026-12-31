@@ -9,7 +9,7 @@ permalink: /2007/01/30/Doing-form-Post-in-Spry-2
 guid: 1803
 ---
 
-Last week or so I <a href="http://ray.camdenfamily.com/index.cfm/2007/1/14/Doing-a-form-POST-in-Spry">blogged</a>  about doing form postings with Spry. I was asked to provide a bit more documentation so I thought I'd show a slightly more detailed example.
+Last week or so I <a href="https://www.raymondcamden.com/2007/01/14/Doing-a-form-POST-in-Spry">blogged</a>  about doing form postings with Spry. I was asked to provide a bit more documentation so I thought I'd show a slightly more detailed example.
 <!--more-->
 First lets start with a very simple form:
 
@@ -62,7 +62,7 @@ Next I encode any values in the string, like spaces or other special characters:
 	formData = encodeURI(formData);
 </code>
 
-So the last thing we do is run the Spry code that will handle the form post. I talked about this more in the <a href="http://ray.camdenfamily.com/index.cfm/2007/1/14/Doing-a-form-POST-in-Spry">last post</a> so I won't spend a lot of time on it.
+So the last thing we do is run the Spry code that will handle the form post. I talked about this more in the <a href="https://www.raymondcamden.com/2007/01/14/Doing-a-form-POST-in-Spry">last post</a> so I won't spend a lot of time on it.
 
 <code>
 	Spry.Utils.loadURL('POST', url, true, resFunc, {% raw %}{postData: formData, headers: {"Content-Type": "application/x-www-form-urlencoded; charset=UTF-8"}}{% endraw %});

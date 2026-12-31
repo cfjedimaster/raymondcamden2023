@@ -9,7 +9,7 @@ permalink: /2006/02/24/ColdFusion-Open-Source-Success-Stories
 guid: 1121
 ---
 
-So while the following concerns <i>my</i> apps, I think it is more relevant as a sign that ColdFusion open source projects can be very successful out there in the wild. When I asked BlogCFC users to <a href="http://ray.camdenfamily.com/index.cfm/2005/10/26/Call-to-BlogCFC-Users">list themselves</a>, I got over 100 responses and I felt pretty good about it. Until I got this email:
+So while the following concerns <i>my</i> apps, I think it is more relevant as a sign that ColdFusion open source projects can be very successful out there in the wild. When I asked BlogCFC users to <a href="https://www.raymondcamden.com/2005/10/26/Call-to-BlogCFC-Users">list themselves</a>, I got over 100 responses and I felt pretty good about it. Until I got this email:
 <!--more-->
 <blockquote>
 Our new site uses Galleon and BlogCFC extensively. We currently have more that 100,000 instances of BlogCFC, and 20,000+ instances of Galleon running. Obviously, your code has been adapted to fit our purposes, but at the end of the day they’re still pretty much the same animal. The site was built using the Mach-II framework, and currently runs on CFMX 7. It is largely a work in progress, but you can take a look at the application of your code at <a href="http://www.irecess.com">http://www.irecess.com</a>.

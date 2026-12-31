@@ -9,15 +9,15 @@ permalink: /2012/06/22/ColdFusion-and-Pagination-Six-Years-Later
 guid: 4655
 ---
 
-A little over six years ago I wrote a little blog post on how to do simple pagination in ColdFusion: <a href="http://www.raymondcamden.com/index.cfm/2006/4/24/ColdFusion-and-Pagination">ColdFusion and Pagination</a> The post walked you through the simple step of iterating over a 'page' (or limited set) of data and providing links to navigate the data. For whatever reason, the post has gotten a few comments lately so I thought I'd post a quick update.
+A little over six years ago I wrote a little blog post on how to do simple pagination in ColdFusion: <a href="https://www.raymondcamden.com/2006/04/24/ColdFusion-and-Pagination">ColdFusion and Pagination</a> The post walked you through the simple step of iterating over a 'page' (or limited set) of data and providing links to navigate the data. For whatever reason, the post has gotten a few comments lately so I thought I'd post a quick update.
 
-First off - <a href="http://www.raymondcamden.com/index.cfm/2006/4/24/ColdFusion-and-Pagination#cF43FD781-0F4C-C996-794C984784D9EE59">Scott</a> correctly pointed out that you should try your best to paginate in the database itself. I agreed - but to be fair - this example was meant for short sets of data that a user would actually peruse. I don't expect users to click "Next Page" over a few million records. That being said - you should try to offload as much as possible to the database and reduce the work your application server has to do.
+First off - <a href="https://www.raymondcamden.com/2006/04/24/ColdFusion-and-Pagination#cF43FD781-0F4C-C996-794C984784D9EE59">Scott</a> correctly pointed out that you should try your best to paginate in the database itself. I agreed - but to be fair - this example was meant for short sets of data that a user would actually peruse. I don't expect users to click "Next Page" over a few million records. That being said - you should try to offload as much as possible to the database and reduce the work your application server has to do.
 
-Secondly - another reader, <a href="http://www.raymondcamden.com/index.cfm/2006/4/24/ColdFusion-and-Pagination#cD155BBEA-05C6-9BDF-8E35DD12E4DA2227">Ulises</a>, asked if I could update my code to show the current page and the total number of pages. Both were rather easy. Let's look at the complete template and I'll explain how I added these features.
+Secondly - another reader, <a href="https://www.raymondcamden.com/2006/04/24/ColdFusion-and-Pagination#cD155BBEA-05C6-9BDF-8E35DD12E4DA2227">Ulises</a>, asked if I could update my code to show the current page and the total number of pages. Both were rather easy. Let's look at the complete template and I'll explain how I added these features.
 
 <script src="https://gist.github.com/2975167.js?file=gistfile1.cfm"></script>
 
-For the most part - this template is based on the code from the <a href="http://www.raymondcamden.com/index.cfm/2006/4/24/ColdFusion-and-Pagination">previous entry</a> so I will not be covering every line. I did simplify the query a bit and used ColdFusion 10's simpler queryAddRow support. 
+For the most part - this template is based on the code from the <a href="https://www.raymondcamden.com/2006/04/24/ColdFusion-and-Pagination">previous entry</a> so I will not be covering every line. I did simplify the query a bit and used ColdFusion 10's simpler queryAddRow support. 
 
 The critical changes are these lines:
 

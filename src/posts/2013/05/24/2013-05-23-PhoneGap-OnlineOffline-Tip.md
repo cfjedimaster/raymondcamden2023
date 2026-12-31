@@ -9,7 +9,7 @@ permalink: /2013/05/24/PhoneGap-OnlineOffline-Tip
 guid: 4943
 ---
 
-A few months ago I wrote a blog post that talked about <a href="http://www.raymondcamden.com/index.cfm/2013/3/18/Building-Robust-PhoneGap-Applications">"robust"</a> PhoneGap applications. Basically it was a look at the types of things you should consider to make your PhoneGap application more of an app and less of a wrapped web page.
+A few months ago I wrote a blog post that talked about <a href="https://www.raymondcamden.com/2013/03/18/building-robust-phonegap-applications">"robust"</a> PhoneGap applications. Basically it was a look at the types of things you should consider to make your PhoneGap application more of an app and less of a wrapped web page.
 <!--more-->
 One of the main topics of that blog post was about handling connection status. PhoneGap gives you access to the type of connection the device has as well as events that let you respond to online and offline states. These are important features that (most likely) every single PhoneGap app should be using. 
 

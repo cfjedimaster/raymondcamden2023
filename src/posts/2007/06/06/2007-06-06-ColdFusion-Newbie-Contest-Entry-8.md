@@ -9,7 +9,7 @@ permalink: /2007/06/06/ColdFusion-Newbie-Contest-Entry-8
 guid: 2098
 ---
 
-Welcome to the 8th entry in the <a href="http://www.raymondcamden.com/index.cfm/2007/4/16/ColdFusion-Newbie-Contest-Announced--Monster-Maker">ColdFusion Newbie</a> contest. This is one of three remaining entries. At the end I'll be recapping the entries, talking about what I saw (both good and bad) and announcing the winners. (Did I say winners? Yes I did. I may have more than one prize to share.) As I'm getting close to wrapping up, I'd like to encourage folks to speak up and let me know what they think of these entries. Also feel free to <a href="http://www.coldfusionjedi.com/contact.cfm">contact</a> me and tell me what you think of the contest.
+Welcome to the 8th entry in the <a href="https://www.raymondcamden.com/2007/04/16/ColdFusion-Newbie-Contest-Announced-Monster-Maker">ColdFusion Newbie</a> contest. This is one of three remaining entries. At the end I'll be recapping the entries, talking about what I saw (both good and bad) and announcing the winners. (Did I say winners? Yes I did. I may have more than one prize to share.) As I'm getting close to wrapping up, I'd like to encourage folks to speak up and let me know what they think of these entries. Also feel free to <a href="http://www.coldfusionjedi.com/contact.cfm">contact</a> me and tell me what you think of the contest.
 <!--more-->
 So without further ado - lets talk about entry 8, created by Rob Makowski. This one has no name either so I'll be calling it Creature again. It uses an Access database for storage so I'll be pointing folks to a download again and not hosting an online demo. 
 

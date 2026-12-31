@@ -9,7 +9,7 @@ permalink: /2006/06/16/ColdFusion-Security-Checklist
 guid: 1337
 ---
 
-A few days ago I <a href="http://ray.camdenfamily.com/index.cfm/2006/6/14/Top-10-PHP-Vulnerbalities">blogged</a> about a list of PHP vulnerabilities and how they applied to ColdFusion users as well. With that in mind I've created a one page resource for ColdFusion users:
+A few days ago I <a href="https://www.raymondcamden.com/2006/06/14/Top-10-PHP-Vulnerbalities">blogged</a> about a list of PHP vulnerabilities and how they applied to ColdFusion users as well. With that in mind I've created a one page resource for ColdFusion users:
 
 <blockquote>
 <a href="http://ray.camdenfamily.com/coldfusionsecuritychecklist.cfm">ColdFusion Security Checklist</a>

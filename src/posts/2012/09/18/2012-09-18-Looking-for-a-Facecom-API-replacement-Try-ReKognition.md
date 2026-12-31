@@ -9,7 +9,7 @@ permalink: /2012/09/18/Looking-for-a-Facecom-API-replacement-Try-ReKognition
 guid: 4733
 ---
 
-Many moons ago I <a href="http://www.raymondcamden.com/index.cfm/2011/11/7/Facecom-API-released">blogged</a> about a cool API that provided facial recognition. Unfortunately, Facebook bought them and their API is shutting down. A few services have sprung up in its place, one of them being the <a href="http://rekognition.com/">ReKognition API</a>.
+Many moons ago I <a href="https://www.raymondcamden.com/2011/11/07/Facecom-API-released">blogged</a> about a cool API that provided facial recognition. Unfortunately, Facebook bought them and their API is shutting down. A few services have sprung up in its place, one of them being the <a href="http://rekognition.com/">ReKognition API</a>.
 <!--more-->
 They offer a metered REST-based API that supports face recognition and training. You can sign up for free and use their service in a metered fashion. Even better, you can use their API via JavaScript in CORS-enabled browsers. What I find most interesting though is their scene recognition API. It is still a bit rough, but it attempts to scan an image for features you would find in scenes - like an ocean, mountains, or even a sunset. They've got a <a href="http://rekognition.com/demo/">demo</a> you can try yourself. Here's how their sample image reports:
 

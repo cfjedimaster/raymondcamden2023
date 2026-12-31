@@ -10,7 +10,7 @@ guid: 5118
 ---
 
 <p>
-I discovered this yesterday which means it has probably been around forever and I'm the last one to get a clue. As you should (hopefully) know by now, PhoneGap 3.0 majorly changed how you use core features. (I discussed these changes in detail here: <a href="http://www.raymondcamden.com/index.cfm/2013/7/19/PhoneGap-30-Released--Things-You-Should-Know">PhoneGap 3 Released - Things You Should Know</a>.) The biggest change that will trip developers over (and yes, it still trips me up) is the requirement to add plugins for core features like geolocation, camera support, etc.
+I discovered this yesterday which means it has probably been around forever and I'm the last one to get a clue. As you should (hopefully) know by now, PhoneGap 3.0 majorly changed how you use core features. (I discussed these changes in detail here: <a href="https://www.raymondcamden.com/2013/07/19/PhoneGap-30-Released-Things-You-Should-Know">PhoneGap 3 Released - Things You Should Know</a>.) The biggest change that will trip developers over (and yes, it still trips me up) is the requirement to add plugins for core features like geolocation, camera support, etc.
 </p>
 <!--more-->
 <p>

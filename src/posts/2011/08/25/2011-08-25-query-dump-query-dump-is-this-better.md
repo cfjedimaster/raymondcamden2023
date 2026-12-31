@@ -27,4 +27,4 @@ What do you think? Would that be useful? I know a <i>large</i> majority of my du
 
 <p/>
 
-P.S. If top and label are new to you, check out my <a href="http://www.raymondcamden.com/index.cfm/2011/3/24/Exploring-CFDUMP-AKA-an-Ode-to-Dump">ode to a dump</a> blog post.
+P.S. If top and label are new to you, check out my <a href="https://www.raymondcamden.com/2011/03/24/Exploring-CFDUMP-AKA-an-Ode-to-Dump">ode to a dump</a> blog post.

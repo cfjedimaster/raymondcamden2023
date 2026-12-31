@@ -16,7 +16,7 @@ About a week or so ago I saw a tweet from <a href="http://christianheilmann.com/
 
 From that sprouted the idea behind <a href="http://www.andkittens.us">AndKittens</a>. I imagined a site where you could simply enter a URL, like <a href="http://pugs.andkittens.us">pugs.andkittens.us</a> and see a collection of pictures of pugs with kittens. 
 
-Building this required a few different parts. The first was support for a wildcard domain and introspection of that domain from within Node. That was actually pretty trivial and I covered it in a quick blog post last week: <a href="http://www.raymondcamden.com/index.cfm/2013/8/21/Nodejs-Quickie--checking-the-current-domain-name">Node.js Quickie: Checking the Current Domain Name</a>.
+Building this required a few different parts. The first was support for a wildcard domain and introspection of that domain from within Node. That was actually pretty trivial and I covered it in a quick blog post last week: <a href="https://www.raymondcamden.com/2013/08/21/Nodejs-Quickie-checking-the-current-domain-name">Node.js Quickie: Checking the Current Domain Name</a>.
 
 Using that code as a stepping point, I simply introspect the subdomain and load one of two views:
 

@@ -9,7 +9,7 @@ permalink: /2006/08/11/Advanced-ColdFusion-Contest-Entry-1-CodeCop
 guid: 1465
 ---
 
-Welcome to the first entry review for my <a href="http://ray.camdenfamily.com/index.cfm/2006/6/11/Advanced-ColdFusion-Contest-Announced">Advanced ColdFusion</a> contest.  Our first entry is from Steve Bryant. I have to say that if every other entry is like this, I will be incredibly happy. You may download it using the Download link below. 
+Welcome to the first entry review for my <a href="https://www.raymondcamden.com/2006/06/11/Advanced-ColdFusion-Contest-Announced">Advanced ColdFusion</a> contest.  Our first entry is from Steve Bryant. I have to say that if every other entry is like this, I will be incredibly happy. You may download it using the Download link below. 
 
 As a reminder, I will be picking apart these applications and pointing out things I think are done well, and done badly. This is not meant to attack the author, but merely to give my opinion on how he did things. I am not perfect myself, but one of the points of this exercise is for us to learn from each other. So, enough touchy-feely crap, let's get to it.
 <!--more-->

@@ -19,4 +19,4 @@ Turns out I was working on event editing (event as in calendar events). I had a 
 &lt;cfset arguments.event.setValue("event", createObject("component", "exchange.model.eventbean"))&gt;
 </code>
 
-Yeah, um, not such a good idea. In case folks are curious, read <a href="http://ray.camdenfamily.com/index.cfm/2006/6/2/ModelGlue-What-is-reserved-in-the-view-state">this blog entry</a> for a list of reserved words in Model-Glue.
+Yeah, um, not such a good idea. In case folks are curious, read <a href="https://www.raymondcamden.com/2006/06/02/ModelGlue-What-is-reserved-in-the-view-state">this blog entry</a> for a list of reserved words in Model-Glue.

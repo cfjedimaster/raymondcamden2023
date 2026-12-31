@@ -43,7 +43,7 @@ component {
 
 <p>
 
-Two things I want to point out here. First, notice I'm not using onSessionStart. You may be thinking, "Don't we want to default some data for the form?" We may. But - in a complete web site, you can't assume all users are going to actually perform a check out. Therefore we will only setup the data when we need to. Secondly - what about the empty onSessionEnd? This is purely a reminder about the fact that you <b>can run</b> things on a session expiring. I've <a href="http://www.raymondcamden.com/index.cfm/2006/10/20/How-ColdFusion-can-save-you-business">blogged/preached</a> about this feature before and I truly don't think it is used often enough. Now let's move on to the first step.
+Two things I want to point out here. First, notice I'm not using onSessionStart. You may be thinking, "Don't we want to default some data for the form?" We may. But - in a complete web site, you can't assume all users are going to actually perform a check out. Therefore we will only setup the data when we need to. Secondly - what about the empty onSessionEnd? This is purely a reminder about the fact that you <b>can run</b> things on a session expiring. I've <a href="https://www.raymondcamden.com/2006/10/20/How-ColdFusion-can-save-you-business">blogged/preached</a> about this feature before and I truly don't think it is used often enough. Now let's move on to the first step.
 
 <p>
 

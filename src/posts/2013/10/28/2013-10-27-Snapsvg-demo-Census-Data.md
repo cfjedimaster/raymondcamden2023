@@ -10,7 +10,7 @@ guid: 5070
 ---
 
 <p>
-Last week I <a href="http://www.raymondcamden.com/index.cfm/2013/10/23/Introducing-Snapsvg">blogged</a> about the release of <a href="http://www.snapsvg.io">Snap.svg</a>, a new library for modern browsers to simplify the creation, usage, and animation of SVG assets. Over the past few days I've worked on a new demo of Snap.svg that I'd like to share with you.
+Last week I <a href="https://www.raymondcamden.com/2013/10/23/Introducing-Snapsvg">blogged</a> about the release of <a href="http://www.snapsvg.io">Snap.svg</a>, a new library for modern browsers to simplify the creation, usage, and animation of SVG assets. Over the past few days I've worked on a new demo of Snap.svg that I'd like to share with you.
 </p>
 <!--more-->
 <p>

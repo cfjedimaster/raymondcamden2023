@@ -15,7 +15,7 @@ Well what happens when you update a Model-Glue (or Fusebox, etc) site? If you ar
 
 This past Sunday I helped launch the second version of <a href="http://www.universitynotes.net">University Notes</a>. This is a site I built with some friends of mine in college. It has been pretty successful and version 2 was a major update. In that update I changed almost each and every single event name, typically from XXX to page.XXX. 
 
-So what happened the day after we launched? I got a whole heck of a lot of error messages about missing events. I covered how to handle these events in the past. (See this <a href="http://ray.camdenfamily.com/index.cfm/2006/11/5/Handling-unknown-events-in-ModelGlue">blog entry</a>.) 
+So what happened the day after we launched? I got a whole heck of a lot of error messages about missing events. I covered how to handle these events in the past. (See this <a href="https://www.raymondcamden.com/2006/11/05/Handling-unknown-events-in-ModelGlue">blog entry</a>.) 
 
 I bring it up since I thought I'd show how I fixed it. Instead of catching the unknown event error, I created a mapping in my Application.cfm file. Here is a snippet:
 

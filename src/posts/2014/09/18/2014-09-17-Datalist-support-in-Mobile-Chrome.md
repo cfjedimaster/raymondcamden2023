@@ -46,5 +46,5 @@ That list is scrollable of course. Typing a few letters provides a shorter versi
 </p>
 
 <p>
-So... cool. However - in my testing I did see one instance where the UI of the list was rendered at the top of the viewport - not attached to the control at all. Clicking away and then back on the control corrected it. I'm not sure how bad of an issue that is but keep it in mind. I tried another demo from my blog post on <a href="http://www.raymondcamden.com/2012/6/14/Example-of-a-dynamic-HTML5-datalist-control">dynamic datalist controls</a> and one difference there was that I never got the initial dropdown triangle. However - my control in the demo is initially blank until you begin typing so that makes some sense. 
+So... cool. However - in my testing I did see one instance where the UI of the list was rendered at the top of the viewport - not attached to the control at all. Clicking away and then back on the control corrected it. I'm not sure how bad of an issue that is but keep it in mind. I tried another demo from my blog post on <a href="https://www.raymondcamden.com/2012/06/14/example-of-a-dynamic-html5-datalist-control">dynamic datalist controls</a> and one difference there was that I never got the initial dropdown triangle. However - my control in the demo is initially blank until you begin typing so that makes some sense. 
 </p>

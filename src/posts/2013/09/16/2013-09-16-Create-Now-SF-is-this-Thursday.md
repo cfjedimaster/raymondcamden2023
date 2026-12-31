@@ -18,7 +18,7 @@ OK, so I don't know how many of my readers live in the Bay Area (or within drivi
 </p>
 
 <p>
-I understand that a majority of my readership is probably more on the developer side than the design side, but this event will be covering many things that I think will be of interest. If you saw my <a href="http://www.raymondcamden.com/index.cfm/2013/9/9/Photoshop-launches-new-Generator-feature">recent post</a> on Node.js integration with Photoshop, I think you have a good idea about how cool it is when designers and developers work together. Edge tools will also be getting some love at these events as well. 
+I understand that a majority of my readership is probably more on the developer side than the design side, but this event will be covering many things that I think will be of interest. If you saw my <a href="https://www.raymondcamden.com/2013/09/09/Photoshop-launches-new-Generator-feature">recent post</a> on Node.js integration with Photoshop, I think you have a good idea about how cool it is when designers and developers work together. Edge tools will also be getting some love at these events as well. 
 </p>
 
 <p>

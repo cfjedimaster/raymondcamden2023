@@ -9,7 +9,7 @@ permalink: /2012/05/11/Example-of-invokeAndPublish-with-WebSockets-and-ColdFusio
 guid: 4615
 ---
 
-While preparing for my <a href="http://www.raymondcamden.com/index.cfm/2012/5/9/Recording-slides-and-code-from-my-WebSockets-presentation">presentation</a> earlier this week on WebSockets and ColdFusion 10, I ran into an issue trying to wrap my head around one of the features: invokeAndPublish. The docs describe it like so:
+While preparing for my <a href="https://www.raymondcamden.com/2012/05/09/Recording-slides-and-code-from-my-WebSockets-presentation">presentation</a> earlier this week on WebSockets and ColdFusion 10, I ran into an issue trying to wrap my head around one of the features: invokeAndPublish. The docs describe it like so:
 <!--more-->
 <blockquote>
 Invokes a specified method in a CFC file to generate the message that has to be published. Used in scenarios where you have raw data (that needs to be processed) to create a message.

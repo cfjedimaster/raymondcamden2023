@@ -11,7 +11,7 @@ guid: 4910
 
 In one of the more recent <a href="http://brackets.io">Brackets</a> sprints, Node.js was added to the core of Brackets. If you read my blog you know I've been playing a bit with Node.js lately. I've yet to deploy any "real" web site/app using Node, but I've built a few applications and demos as a way to help learn the platform. In a recent Twitter conversation the idea of using Node.js within an extension came up and I had a good idea I thought I'd try out.
 <!--more-->
-A few months back I <a href="http://www.raymondcamden.com/index.cfm/2012/12/13/Another-proof-of-concept--MockData">blogged</a> about a Node.js project I created called MockData. The idea was to provide a fake datasource of JSON data for client-side testing. So if you needed to prototype an app that would generate a list of people, you would fire up the server and access the resource by passing in query parameters that 'shape' the result data. So for example: 
+A few months back I <a href="https://www.raymondcamden.com/2012/12/13/Another-proof-of-concept-MockData">blogged</a> about a Node.js project I created called MockData. The idea was to provide a fake datasource of JSON data for client-side testing. So if you needed to prototype an app that would generate a list of people, you would fire up the server and access the resource by passing in query parameters that 'shape' the result data. So for example: 
 
 http://localhost:3000/?num=rnd:10&author=name&age=age&gender=oneof:male:female&salary=num:150000
 

@@ -15,7 +15,7 @@ Before you can hook up a cfgrid to the result of a CFC, you have to format the d
 
 The query is <b>not</b> your complete recordset. Instead, it is the current "page" of data. All cfgrid AJAX requests will pass to your CFC the current page. So you might think that you need to do a bit of math to figure out the current "slice" of data to return. You certainly could too - but this is where queryConvertForGrid comes into play.
 
-So lets take a concrete example. You may remember my <a href="http://ray.camdenfamily.com/index.cfm/2007/5/31/ColdFusion-8-Demo-of-CFGRID-Ajax-binding-and-CFWINDOW">Traffic</a> demo from yesterday. This demo used a grid that spoke to a CFC that in turn spoke to my Yahoo engine (which in turn spoke to Yahoo's services). The grid "spoke" to my CFC and passed along:
+So lets take a concrete example. You may remember my <a href="https://www.raymondcamden.com/2007/05/31/ColdFusion-8-Demo-of-CFGRID-Ajax-binding-and-CFWINDOW">Traffic</a> demo from yesterday. This demo used a grid that spoke to a CFC that in turn spoke to my Yahoo engine (which in turn spoke to Yahoo's services). The grid "spoke" to my CFC and passed along:
 
 <ul>
 <li>The page to fetch
@@ -52,6 +52,6 @@ I have three calls to the queryConvertForGrid function. Each one passes in my qu
 
 So as you can see, this function takes out some of the grunt work we have to do in order to hook up our CFCs to the new AJAX goodness on the front end.
 
-Now I do have one point I'd like folks to consider. This function makes it super easy to get the page. But I'm still getting all 200 rows up front. You may want to consider doing your paging in SQL, especially MySQL since it makes it so easy. In fact, you can even write a query in MySQL that will get both a "page" and the total row count. (I discussed this <a href="http://ray.camdenfamily.com/index.cfm/2007/1/24/MySQL-Tip--Finding-total-rows-for-a-query-that-uses-Limit">here</a>.) So if you can easily do the paging yourself, it may make sense to do so and improve the performance of your application.
+Now I do have one point I'd like folks to consider. This function makes it super easy to get the page. But I'm still getting all 200 rows up front. You may want to consider doing your paging in SQL, especially MySQL since it makes it so easy. In fact, you can even write a query in MySQL that will get both a "page" and the total row count. (I discussed this <a href="https://www.raymondcamden.com/2007/01/24/MySQL-Tip-Finding-total-rows-for-a-query-that-uses-Limit">here</a>.) So if you can easily do the paging yourself, it may make sense to do so and improve the performance of your application.
 
 In my next entry I'll give a nice complete demo of cfgrid and a bound CFC. And lastly - I have to admit that the cfscript block above just makes me plain giddy. (Yes, I'm a Scorpio Geek.)

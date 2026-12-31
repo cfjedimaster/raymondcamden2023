@@ -14,7 +14,7 @@ guid: 5051
 </p>
 
 <p>
-A few weeks back I wrote a <a href="http://www.raymondcamden.com/index.cfm/2013/9/10/Adding-a-file-display-list-to-a-multifile-upload-HTML-control">blog post</a> about adding image previews for multi-file upload controls. I didn't mention it at the time but I had an ulterior motive. A reader wrote to me a few weeks before with an interesting question.
+A few weeks back I wrote a <a href="https://www.raymondcamden.com/2013/09/10/Adding-a-file-display-list-to-a-multifile-upload-HTML-control">blog post</a> about adding image previews for multi-file upload controls. I didn't mention it at the time but I had an ulterior motive. A reader wrote to me a few weeks before with an interesting question.
 </p>
 <!--more-->
 <blockquote>

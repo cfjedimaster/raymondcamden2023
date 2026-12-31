@@ -9,7 +9,7 @@ permalink: /2010/03/19/Using-jQuery-to-convert-text-into-form-fields-2
 guid: 3756
 ---
 
-Many months ago I <a href="http://www.raymondcamden.com/index.cfm/2009/9/18/Using-jQuery-to-convert-text-into-form-fields#c10564176-B748-CDC1-1EA6C99B367722E5">posted</a> a blog entry describing how to use jQuery to turn a text item into a drop down. Read the older entry for more information on what I mean, but the basic gist is - you click an edit link and a piece of text turns into a drop down. This worked fine but a user asked about converting the drop down back into plain text. I worked on it a bit and it turns out it isn't that difficult.
+Many months ago I <a href="https://www.raymondcamden.com/2009/09/18/Using-jQuery-to-convert-text-into-form-fields#c10564176-B748-CDC1-1EA6C99B367722E5">posted</a> a blog entry describing how to use jQuery to turn a text item into a drop down. Read the older entry for more information on what I mean, but the basic gist is - you click an edit link and a piece of text turns into a drop down. This worked fine but a user asked about converting the drop down back into plain text. I worked on it a bit and it turns out it isn't that difficult.
 <!--more-->
 <p/>
 To begin with, I added a new event listener to handle the change event in my drop down. Because the drop downs were created after the document was loaded, I had to use the live() feature. <b>Note</b> - before jQuery 1.4 it was not possible to use live with the change event. If you plan on using my code, be sure you are using the latest jQuery build. Here is the event handler I used:

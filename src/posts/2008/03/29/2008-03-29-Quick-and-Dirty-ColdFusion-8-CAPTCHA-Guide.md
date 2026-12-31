@@ -9,9 +9,9 @@ permalink: /2008/03/29/Quick-and-Dirty-ColdFusion-8-CAPTCHA-Guide
 guid: 2738
 ---
 
-Many moons ago I wrote a blog entry on doing CAPTCHA's in ColdFusion (<a href="http://www.raymondcamden.com/index.cfm/2006/11/14/Quick-and-dirty-CAPTCHA-Guide#cFD0E4FC7-19B9-E658-9D538572D8F9CABF">Quick and dirty CAPTCHA Guide</a>). This guide discussed how to add CAPTCHA images to your forms using third party tools in ColdFusion 7. One of the new features in ColdFusion 8 is built-in CAPTCHA support, so I thought it would be nice to upgrade the guide.
+Many moons ago I wrote a blog entry on doing CAPTCHA's in ColdFusion (<a href="https://www.raymondcamden.com/2006/11/14/Quick-and-dirty-CAPTCHA-Guide#cFD0E4FC7-19B9-E658-9D538572D8F9CABF">Quick and dirty CAPTCHA Guide</a>). This guide discussed how to add CAPTCHA images to your forms using third party tools in ColdFusion 7. One of the new features in ColdFusion 8 is built-in CAPTCHA support, so I thought it would be nice to upgrade the guide.
 <!--more-->
-As in the <a href="http://www.coldfusionjedi.com/index.cfm/2006/11/14/Quick-and-dirty-CAPTCHA-Guide#cFD0E4FC7-19B9-E658-9D538572D8F9CABF">previous</a> version, we will begin with a simple form. This is a contact form with fields for name, email, and comments. Validation is built in for all three fields. The complete, initial form is below:
+As in the <a href="https://www.raymondcamden.com/2006/11/14/Quick-and-dirty-CAPTCHA-Guide#cFD0E4FC7-19B9-E658-9D538572D8F9CABF">previous</a> version, we will begin with a simple form. This is a contact form with fields for name, email, and comments. Validation is built in for all three fields. The complete, initial form is below:
 
 <code>
 

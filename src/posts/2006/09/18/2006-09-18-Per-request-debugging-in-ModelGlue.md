@@ -9,7 +9,7 @@ permalink: /2006/09/18/Per-request-debugging-in-ModelGlue
 guid: 1537
 ---
 
-A few weeks ago I spoke about how I use <a href="http://ray.camdenfamily.com/index.cfm/2006/8/22/Using-AJAX-with-ModelGlue">AJAX with Model-Glue</a>. A reader, Jan Jannek, asked how she could use debugging without it breaking the XML results being returned by Model-Glue. Before I even had a chance to find the answer, she was able to dig it up:
+A few weeks ago I spoke about how I use <a href="https://www.raymondcamden.com/2006/08/22/Using-AJAX-with-ModelGlue">AJAX with Model-Glue</a>. A reader, Jan Jannek, asked how she could use debugging without it breaking the XML results being returned by Model-Glue. Before I even had a chance to find the answer, she was able to dig it up:
 
 <blockquote>
 I just found out by having a look at the MG-Examples of ajaxCFC, that there is the option to get rid of the debugging for a single event by adding:

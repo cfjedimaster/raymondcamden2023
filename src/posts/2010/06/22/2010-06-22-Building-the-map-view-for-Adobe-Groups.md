@@ -13,7 +13,7 @@ guid: 3859
 
 <p/>
 
-To begin, let me talk a bit about how I handled the data portion. I knew that I would need longitude and latitude information for user group addresses. While ColdFusion's cfmap supports creating markers on addresses, if you ask Google to geocode too many of them you will get an error. (See <a href="http://www.raymondcamden.com/index.cfm/2009/12/15/Having-trouble-with-too-many-map-markers-and-CFMAP">this blog post</a> for more information.) For my solution I added three properties to my Group entity:
+To begin, let me talk a bit about how I handled the data portion. I knew that I would need longitude and latitude information for user group addresses. While ColdFusion's cfmap supports creating markers on addresses, if you ask Google to geocode too many of them you will get an error. (See <a href="https://www.raymondcamden.com/2009/12/15/Having-trouble-with-too-many-map-markers-and-CFMAP">this blog post</a> for more information.) For my solution I added three properties to my Group entity:
 <br clear="left">
 <!--more-->
 <p/>

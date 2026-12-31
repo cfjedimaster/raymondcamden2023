@@ -9,7 +9,7 @@ permalink: /2009/02/02/Creating-a-Dialog-with-jQuery-UI-2
 guid: 3217
 ---
 
-Yesterday I <a href="http://www.raymondcamden.com/index.cfm/2009/2/1/Creating-a-Dialog-with-jQuery-UI">blogged</a> about my experience working with jQuery UI and the Dialog widget. In general it went well (after a slightly rough start), but I was able to get things working nicely and even played around with the themes a bit. I thought things were working fine. I could click my link, and the dialog would show up. (See the exciting, thrilling demo <a href="http://www.coldfusionjedi.com/demos/jqueryuitest2/test3.html">here</a>.) However, there was a bug with how I used the code. If you click on the link it will load the dialog, but if you close it, you can't reopen it. Here is how I fixed the problem.
+Yesterday I <a href="https://www.raymondcamden.com/2009/02/01/Creating-a-Dialog-with-jQuery-UI">blogged</a> about my experience working with jQuery UI and the Dialog widget. In general it went well (after a slightly rough start), but I was able to get things working nicely and even played around with the themes a bit. I thought things were working fine. I could click my link, and the dialog would show up. (See the exciting, thrilling demo <a href="http://www.coldfusionjedi.com/demos/jqueryuitest2/test3.html">here</a>.) However, there was a bug with how I used the code. If you click on the link it will load the dialog, but if you close it, you can't reopen it. Here is how I fixed the problem.
 <!--more-->
 First, let's take a quick look at how the dialog was set up:
 
@@ -44,4 +44,4 @@ You can see a demo of this, and the amazing 'Swanky Purse' theme, here: <a href=
 
 <img src="https://static.raymondcamden.com/images/cfjedi//Picture 137.png">
 
-I will also point out two other fixes by posters on the last blog entry. One by <a href="http://www.coldfusionjedi.com/index.cfm/2009/2/1/Creating-a-Dialog-with-jQuery-UI#c3756144B-19B9-E658-9D520379F25FC045">Akira</a> and one by <a href="http://www.coldfusionjedi.com/index.cfm/2009/2/1/Creating-a-Dialog-with-jQuery-UI#c377472A5-19B9-E658-9D8A4FD907CB6E07">Joel Cox</a>.
+I will also point out two other fixes by posters on the last blog entry. One by <a href="https://www.raymondcamden.com/2009/02/01/Creating-a-Dialog-with-jQuery-UI#c3756144B-19B9-E658-9D520379F25FC045">Akira</a> and one by <a href="https://www.raymondcamden.com/2009/02/01/Creating-a-Dialog-with-jQuery-UI#c377472A5-19B9-E658-9D8A4FD907CB6E07">Joel Cox</a>.

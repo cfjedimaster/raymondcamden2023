@@ -9,7 +9,7 @@ permalink: /2006/01/03/The-ColdFusion-Cookbook-is-on-its-way
 guid: 1006
 ---
 
-A few days ago I <a href="http://ray.camdenfamily.com/index.cfm/2006/1/1/Coldfusion-MX7-Cookbook">posted</a> about the idea of having a ColdFusion cookbook. The response was overwhelmingly positive, so I have begun the project. I've purchased www.coldfusioncookbook.com (which doesn't point to anything yet) and have begun the initial development. My goal is to have something up by the end of the week. 
+A few days ago I <a href="https://www.raymondcamden.com/2006/01/01/Coldfusion-MX7-Cookbook">posted</a> about the idea of having a ColdFusion cookbook. The response was overwhelmingly positive, so I have begun the project. I've purchased www.coldfusioncookbook.com (which doesn't point to anything yet) and have begun the initial development. My goal is to have something up by the end of the week. 
 
 So what if you want to submit content? I've got some very rough initial "rules" for how content entries should be submitted. Please note that this is, as I said, "rough" and may change later on.
 

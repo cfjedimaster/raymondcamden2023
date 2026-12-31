@@ -66,7 +66,7 @@ Guess what - we're done. If you run this in your browser you will see the messag
 
 This will cause your CFC to pause for five seconds. Rerun your CFM and you will notice <b>no</b> delay. The only delay you have is in actual logging of the message. 
 
-In my next blog entry I'll show a more real world example based on the code I wrote as a <a href="http://ray.camdenfamily.com/index.cfm/2006/7/21/CFTHREADCFJOIN-Proof-of-Concept">proof of concept for cfthread</a>. I'll also discuss those "other" keys I alluded to earlier. 
+In my next blog entry I'll show a more real world example based on the code I wrote as a <a href="https://www.raymondcamden.com/2006/07/21/CFTHREADCFJOIN-Proof-of-Concept">proof of concept for cfthread</a>. I'll also discuss those "other" keys I alluded to earlier. 
 
 Something very important to remember: It is possible that your code may contain an error (shocking, I know). What happens when your CFC screws up? You don't get an error on your CFM page. In fact, the status message will still be true. If your CFC doesn't seem to be working correctly, check the eventgateway.log. I added a simple syntax error to my CFC and it was nicely logged:
 

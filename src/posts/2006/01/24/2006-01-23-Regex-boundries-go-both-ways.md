@@ -9,7 +9,7 @@ permalink: /2006/01/24/Regex-boundries-go-both-ways
 guid: 1052
 ---
 
-So I was working on the <a href="http://ray.camdenfamily.com/index.cfm/2006/1/24/Cookbook-Update">update</a> to the <a href="http://www.coldfusioncookbook.com">cookbook</a> site to allow for auto-hyperlinking of tags and functions. I began my work by simply trying to get createUUID() to hyperlink.
+So I was working on the <a href="https://www.raymondcamden.com/2006/01/24/Cookbook-Update">update</a> to the <a href="http://www.coldfusioncookbook.com">cookbook</a> site to allow for auto-hyperlinking of tags and functions. I began my work by simply trying to get createUUID() to hyperlink.
 
 So my initial regex simply looked for "createUUID()". One of the first things I realized is that the parens were special in regex. Therefore, I changed the regex to: "createUUID\(\)". This worked beautifully so I began to put in the rest of the data. When I tested the display however, I noticed a problem. parseDateTime() was matching inside of lsParseDateTime(). 
 

@@ -9,7 +9,7 @@ permalink: /2006/11/27/CFLOGIN-How-do-I-love-thee
 guid: 1678
 ---
 
-So this weekend, <a href="http://www.brucephillips.name/blog">Bruce Phillips</a> pointed out on my last <a href="http://ray.camdenfamily.com/index.cfm/2006/11/25/Last-build-of-my-Flex-2ColdFusion-Security-Homework">Flex Homework</a> post that he only needed to run the CFLOGIN tag once in his Flex application. My code was running it for every hit in the onRequestStart method.
+So this weekend, <a href="http://www.brucephillips.name/blog">Bruce Phillips</a> pointed out on my last <a href="https://www.raymondcamden.com/2006/11/25/Last-build-of-my-Flex-2ColdFusion-Security-Homework">Flex Homework</a> post that he only needed to run the CFLOGIN tag once in his Flex application. My code was running it for every hit in the onRequestStart method.
 <!--more-->
 So this really bugged me because it was my understanding that ColdFusion had to run the CFLOGIN tag during a request to "enable" Roles Based Security. I knew that ColdFusion would skip the stuff inside - but from what I had remembered, CF had to actually <i>encounter</i> the tag to use Roles Based Security for the test.
 

@@ -9,7 +9,7 @@ permalink: /2005/12/22/More-on-Lafayette-Fiber-Battle
 guid: 988
 ---
 
-If you enjoyed the <a href="http://ray.camdenfamily.com/index.cfm/2005/12/20/BellSouth--Thanks-for-the-Suit">earlier post</a> with the anti-BellSouth X-Mas jingle, you can found even more at their new web site:
+If you enjoyed the <a href="https://www.raymondcamden.com/2005/12/20/BellSouth-Thanks-for-the-Suit">earlier post</a> with the anti-BellSouth X-Mas jingle, you can found even more at their new web site:
 
 <a href="http://www.latitude90north.com/">http://www.latitude90north.com/</a>
 

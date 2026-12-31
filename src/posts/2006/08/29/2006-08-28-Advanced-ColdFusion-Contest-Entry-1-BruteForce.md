@@ -9,13 +9,13 @@ permalink: /2006/08/29/Advanced-ColdFusion-Contest-Entry-1-BruteForce
 guid: 1502
 ---
 
-Welcome to the second entry review for my <a href="http://ray.camdenfamily.com/index.cfm/2006/6/11/Advanced-ColdFusion-Contest-Announced">Advanced ColdFusion</a> contest. This entry is from Bastian Konetzny.
+Welcome to the second entry review for my <a href="https://www.raymondcamden.com/2006/06/11/Advanced-ColdFusion-Contest-Announced">Advanced ColdFusion</a> contest. This entry is from Bastian Konetzny.
 
 <h2>Presenting BruteForce Code Analyzer</h2>
 
 <a href="http://ray.camdenfamily.com/images/contestshots/bruteforce/bruteforce1.jpg"><img src="http://ray.camdenfamily.com/images/contestshots/bruteforce/bruteforce1_small.jpg" border="0" align="left" hspace="5"></a>
 
-"BruteForce". I like that. First we have <a href="http://ray.camdenfamily.com/index.cfm/2006/8/11/Advanced-ColdFusion-Contest-Entry-1-CodeCop">CodeCop</a>, and now BruteForce. I'm waiting for the entry named "HunterKiller." 
+"BruteForce". I like that. First we have <a href="https://www.raymondcamden.com/2006/08/11/Advanced-ColdFusion-Contest-Entry-1-CodeCop">CodeCop</a>, and now BruteForce. I'm waiting for the entry named "HunterKiller." 
 
 First off, I had some issues installing this application. It didn't like my version of the MySQL (the primary DB it was tested on) database driver. Bastian sent me: 3.0.17-ga and that made things work a bit nicer. I'd recommend using that version, or trying to get it to run under SQL Server. (Bastian thinks it will work fine with other database types.)  Once you get it installed under your administrator, don't forget to edit the extensionscustom.cfm file in the root of your ColdFusion Administrator. This was missed in his documentation. 
 

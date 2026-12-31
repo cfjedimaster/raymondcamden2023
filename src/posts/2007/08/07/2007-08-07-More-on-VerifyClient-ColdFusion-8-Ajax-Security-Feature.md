@@ -11,7 +11,7 @@ guid: 2257
 
 A couple of days ago I wrote a blog entry on ColdFusion 8's Ajax security features:
 
-<a href="http://www.raymondcamden.com/index.cfm/2007/7/31/ColdFusion-8-Ajax-Security-Features">ColdFusion 8 Ajax Security Features</a>
+<a href="https://www.raymondcamden.com/2007/07/31/ColdFusion-8-Ajax-Security-Features">ColdFusion 8 Ajax Security Features</a>
 
 I did some more playing around with verifyClient and wanted to share a few interesting tidbits.
 

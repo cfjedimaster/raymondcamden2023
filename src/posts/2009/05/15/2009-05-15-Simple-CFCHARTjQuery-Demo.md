@@ -32,7 +32,7 @@ function loadData(l) {
 &lt;div id="detail" style="width:500"&gt;&lt;/div&gt;
 </code>
 
-The cfchart makes use of the url attribute to specify what should happen when you click. In this case, I'm simply calling a function, loadData(). This then uses jQuery to make a remote call to detail.cfm. Note that I pass the name. Normally you would pass a primary key, but we don't have (easy) access to that (see <a href="http://www.coldfusionjedi.com/index.cfm/2009/4/24/Handling-additional-non-charted-values-in-CFCHART">this entry</a> for more info) value so we have to work with the name instead. That's it. All detail.cfm does is look up the detail information:
+The cfchart makes use of the url attribute to specify what should happen when you click. In this case, I'm simply calling a function, loadData(). This then uses jQuery to make a remote call to detail.cfm. Note that I pass the name. Normally you would pass a primary key, but we don't have (easy) access to that (see <a href="https://www.raymondcamden.com/2009/04/24/Handling-additional-non-charted-values-in-CFCHART">this entry</a> for more info) value so we have to work with the name instead. That's it. All detail.cfm does is look up the detail information:
 
 <code>
 &lt;cfinclude template="data.cfm"&gt;

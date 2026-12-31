@@ -9,7 +9,7 @@ permalink: /2009/04/03/CFCHARTs-with-Custom-Markers
 guid: 3304
 ---
 
-Last night I <a href="http://www.raymondcamden.com/index.cfm/2009/4/2/Two-quickies--Cache-Clearer-Admin-Extension-and-CFCHART-Doc-Typo">blogged</a> about a typo in the CF Reference in regards to charts and markers. The docs make reference to a marker style called 'letter', whereas the real setting is 'letterx'. The user I was communicating with about this issue asked if there was someway to use <i>other</i> letters. So for example, letterA or letterB. While you can't do that, I did discover that the Chart Editor has an option to specify a graphic for the marker.
+Last night I <a href="https://www.raymondcamden.com/2009/04/02/Two-quickies-Cache-Clearer-Admin-Extension-and-CFCHART-Doc-Typo">blogged</a> about a typo in the CF Reference in regards to charts and markers. The docs make reference to a marker style called 'letter', whereas the real setting is 'letterx'. The user I was communicating with about this issue asked if there was someway to use <i>other</i> letters. So for example, letterA or letterB. While you can't do that, I did discover that the Chart Editor has an option to specify a graphic for the marker.
 <!--more-->
 If you expand the Elements attribute in the editor, then Series, you can edit the Marker attribute. This is a per series setting so you want to add an index value in the blank field and click Add before modifying the settings. The index value must be a number. I used 0 as I assumed that it would match the 1st series in my chart:
  <p/>

@@ -24,7 +24,7 @@ I'll go first, and these are in no particular order, and I won't even pretend to
 <li>Building UDFs for functions that already exist in ColdFusion. Ok, so I'm probably the only one affected by this - but I tend to see submissions to <a href="http://www.cflib.org">CFLib</a> that mimic things already built into CF. I see it from time to time on cf-talk as well. If you don't have time to read the entire docs - at least skim the reference manual and ensure you know what each tag and function <i>basically</i> does. 
 <li>Misuse or unsafe use of CFTHREAD - I have a post on this coming up later this week - but CFTHREAD is a powerful and dangerous tool. Be sure, for example, that you don't blindly ignore errors in the thread.
 <li>Bad error handling - Again a bit related to the Python article - but do not use try/catch to hide errors that should actually be exposed. I've actually seen entire pages written in try/catch. Scary.
-<li>Caching as a bandaid. There are some cool ways to cache in ColdFusion. (See this <a href="http://www.raymondcamden.com/index.cfm/2006/7/19/Caching-options-in-ColdFusion">article</a>.) But caching should not be used to cover up bad code.
+<li>Caching as a bandaid. There are some cool ways to cache in ColdFusion. (See this <a href="https://www.raymondcamden.com/2006/07/19/Caching-options-in-ColdFusion">article</a>.) But caching should not be used to cover up bad code.
 </ul>
 
 Thoughts?

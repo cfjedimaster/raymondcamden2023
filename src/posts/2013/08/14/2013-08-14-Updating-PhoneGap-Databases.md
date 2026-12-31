@@ -11,7 +11,7 @@ guid: 5006
 
 Before we get started, I should point out that today's blog entry isn't really PhoneGap specific. Any browser that supports <a href="http://www.w3.org/TR/webdatabase/">WebSQL</a> can make use of this entry. As WebSQL is a dead standard, I pretty much only use it in PhoneGap.
 <!--more-->
-A commenter <a href="http://www.raymondcamden.com/index.cfm/2011/10/20/Example-of-PhoneGaps-Database-Support#cE586958D-0F58-7266-2EDE1029D72BAE90">asked</a> if I could talk about how you would update an existing database. I thought it was going to be a pretty easy answer, but it turned into a royal cluster-you-know-what. This is something that IndexedDB actually makes <strong>far</strong> easier. That aside, let's talk about the issue.
+A commenter <a href="https://www.raymondcamden.com/2011/10/20/example-of-phonegaps-database-support#cE586958D-0F58-7266-2EDE1029D72BAE90">asked</a> if I could talk about how you would update an existing database. I thought it was going to be a pretty easy answer, but it turned into a royal cluster-you-know-what. This is something that IndexedDB actually makes <strong>far</strong> easier. That aside, let's talk about the issue.
 
 When you open a database in PhoneGap, you typically use something like this:
 

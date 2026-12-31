@@ -13,12 +13,12 @@ So last night, during my CF/AJAX presentation, I mentioned that I didn't think m
 
 <blockquote>
 <p>
-I loved your <a href="http://www.raymondcamden.com/index.cfm/2007/7/31/Using-CFTREE-for-Navigation">example</a> of binding a cfdiv to a
+I loved your <a href="https://www.raymondcamden.com/2007/07/31/Using-CFTREE-for-Navigation">example</a> of binding a cfdiv to a
 cftree node. I would like to use this example but only have the cfdiv bind when a child node is clicked on. I have a simple parent-child tree structure with only one level. Do you have any ideas?
 </p>
 </blockquote>
 <!--more-->
-I always have ideas, but I assume you want a <i>good</i> idea, and those are a bit more rare. The original <a href="http://www.coldfusionjedi.com/index.cfm/2007/7/31/Using-CFTREE-for-Navigation">blog entry</a> had a cfdiv that was bound to the tree. As soon as you clicked any leaf, the div was updated. In order to stop navigating on certain types of nodes, we need to change things up a bit. First, let's add a cfajaxproxy tag. This will give us more control over the binding:
+I always have ideas, but I assume you want a <i>good</i> idea, and those are a bit more rare. The original <a href="https://www.raymondcamden.com/2007/07/31/Using-CFTREE-for-Navigation">blog entry</a> had a cfdiv that was bound to the tree. As soon as you clicked any leaf, the div was updated. In order to stop navigating on certain types of nodes, we need to change things up a bit. First, let's add a cfajaxproxy tag. This will give us more control over the binding:
 
 <code>
 &lt;cfajaxproxy bind="javascript:doNav({% raw %}{mytree.node}{% endraw %})"&gt;

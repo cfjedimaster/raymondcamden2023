@@ -15,7 +15,7 @@ A reader just sent this in:
 I'm getting a bit confused as the difference in variables used in components.  This, Variable, Var, Caller, etc....Can you clear the fog in my head for me?
 </blockquote>
 
-I talked a bit about scopes in CFCs before, specifically an <a href="http://ray.camdenfamily.com/index.cfm/2005/11/25/Ask-a-Jedi-Variables-versus-Var-in-a-CFC">entry</a> on November 25th about Variables versus Var in a CFC. But now is probably a good time to write out a good list:
+I talked a bit about scopes in CFCs before, specifically an <a href="https://www.raymondcamden.com/2005/11/25/Ask-a-Jedi-Variables-versus-Var-in-a-CFC">entry</a> on November 25th about Variables versus Var in a CFC. But now is probably a good time to write out a good list:
 
 <h2>Scopes in a CFC</h2>
 

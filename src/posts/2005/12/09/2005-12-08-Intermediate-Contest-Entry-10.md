@@ -9,7 +9,7 @@ permalink: /2005/12/09/Intermediate-Contest-Entry-10
 guid: 962
 ---
 
-Welcome to the tenth entry in the <a href="http://ray.camdenfamily.com/index.cfm/2005/10/30/Intermediate-ColdFusion-Contest">Intermediate ColdFusion Contest</a>. The earlier entries may be found at the end of this post. Today's entry is from Charlie Griefer. Before reading on, please check his application <a href="http://ray.camdenfamily.com/demos/contest2/cj/blackjack">here</a>. You can download his code from the download link at the bottom. Please respect the copyright of the creator.
+Welcome to the tenth entry in the <a href="https://www.raymondcamden.com/2005/10/30/Intermediate-ColdFusion-Contest">Intermediate ColdFusion Contest</a>. The earlier entries may be found at the end of this post. Today's entry is from Charlie Griefer. Before reading on, please check his application <a href="http://ray.camdenfamily.com/demos/contest2/cj/blackjack">here</a>. You can download his code from the download link at the bottom. Please respect the copyright of the creator.
 <!--more-->
 Wow. What a design. I mean - look at that dealer. He looks like a young Tom Cruise. I think this entry will win just for that. ;) Ok, so it's me. Still though, even if it wasn't me, I'd find it pretty darn funny, and cool. It really gives the entry some personality and makes it feel like you are playing <i>with</i> someone, and not just against the computer. I like both the rules box and the Hands Won box. However, the rules box isn't exactly true. The minimum bet is actually 0.1 (10 cents) and you can bet more than 500 dollars (up to 999). There is also no automatic end gate. I got down to 0 dollars (or lower, see below) and the game didn't automatically end. At least though there was a nice and obvious 'start over' button so I wasn't stuck, as I was in some entries.
 
@@ -42,13 +42,13 @@ One last question. I notice he pays 1.5 times your bet on Blackjack. If I bet 3 
 
 Earlier Entries:
 <ul>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/12/7/Intermediate-Contest-Entry-9">Entry 9</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/12/1/Intermediate-Contest-Entry-8">Entry 8</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/29/Intermediate-Contest-Entry-7">Entry 7</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/28/Intermediate-Contest-Entry-6">Entry 6</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/23/Intermediate-Contest-Entry-4">Entry 5</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/21/Intermediate-Contest-Entry-4">Entry 4</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/18/Intermedia-Contest-Entry-3">Entry 3</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/17/Intermediate-Contest-Entry-2">Entry 2</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/16/Intermediate-Contest-Entry-1">Entry 1</a>
+<li><a href="https://www.raymondcamden.com/2005/12/07/Intermediate-Contest-Entry-9">Entry 9</a>
+<li><a href="https://www.raymondcamden.com/2005/12/01/Intermediate-Contest-Entry-8">Entry 8</a>
+<li><a href="https://www.raymondcamden.com/2005/11/29/Intermediate-Contest-Entry-7">Entry 7</a>
+<li><a href="https://www.raymondcamden.com/2005/11/28/Intermediate-Contest-Entry-6">Entry 6</a>
+<li><a href="https://www.raymondcamden.com/2005/11/23/Intermediate-Contest-Entry-4">Entry 5</a>
+<li><a href="https://www.raymondcamden.com/2005/11/21/Intermediate-Contest-Entry-4">Entry 4</a>
+<li><a href="https://www.raymondcamden.com/2005/11/18/Intermedia-Contest-Entry-3">Entry 3</a>
+<li><a href="https://www.raymondcamden.com/2005/11/17/Intermediate-Contest-Entry-2">Entry 2</a>
+<li><a href="https://www.raymondcamden.com/2005/11/16/Intermediate-Contest-Entry-1">Entry 1</a>
 </ul><p><a href='enclosures/D{% raw %}%3A%{% endraw %}5Cwebsites{% raw %}%5Ccamdenfamily%{% endraw %}5Csource{% raw %}%5Cmorpheus%{% endraw %}5Cblog{% raw %}%5Cenclosures%{% endraw %}2Fcj%2Ezip'>Download attached file.</a></p>

@@ -11,7 +11,7 @@ guid: 1444
 
 Sorry for the obtuse title, but I wanted to demonstrate how <a href="http://labs.adobe.com/technologies/spry/">Spry</a> handles conditionals. What do I mean by that? So far all of my examples have mainly shown how to dump data into a table. While this is useful, sometimes you want to filter the data being shown. I've shown examples with filtering for pagination and keyword filtering, but there are other ways to do conditional type operations with Spry.
 <!--more-->
-Let's first take a look at a quick way to filter out data. In my last <a href="http://ray.camdenfamily.com/index.cfm/2006/7/28/Building-an-AJAX-Based-RSS-Pod">Spry article</a>, I showed you how you could quickly add a RSS based Spry pod to your site. The pod dumped all the entries from the MXNA XML feed. What if you wanted to filter it by certain categories? Here is the code for that:
+Let's first take a look at a quick way to filter out data. In my last <a href="https://www.raymondcamden.com/2006/07/28/Building-an-AJAX-Based-RSS-Pod">Spry article</a>, I showed you how you could quickly add a RSS based Spry pod to your site. The pod dumped all the entries from the MXNA XML feed. What if you wanted to filter it by certain categories? Here is the code for that:
 
 <code>
 &lt;span spry:repeat="mydata"&gt;

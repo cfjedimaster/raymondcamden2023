@@ -17,7 +17,7 @@ Imagine an object called Person. This object contains a number of properties, bu
 
 In the data above, we have three people defined. Note the array of tags assigned to each person. I wanted to know how I would search for a particular tag. So for example, how would I find the people with "beer" as a tag?
 
-I began my test by writing my IndexedDB setup logic. (As a side note - I did <b>not</b> do the "hack" to make this code work in Chrome. The hack isn't terribly bad. I blogged about it <a href="http://www.raymondcamden.com/index.cfm/2012/6/12/Issues-with-IndexedDB-and-Chrome">here</a>. But since I didn't want to muddy up my code too much I focused on writing to the <a href="http://www.w3.org/TR/IndexedDB/">spec</a> and tested with Firefox.) Note that my objectstore has two indexes. One for name and one for tags.
+I began my test by writing my IndexedDB setup logic. (As a side note - I did <b>not</b> do the "hack" to make this code work in Chrome. The hack isn't terribly bad. I blogged about it <a href="https://www.raymondcamden.com/2012/06/12/Issues-with-IndexedDB-and-Chrome">here</a>. But since I didn't want to muddy up my code too much I focused on writing to the <a href="http://www.w3.org/TR/IndexedDB/">spec</a> and tested with Firefox.) Note that my objectstore has two indexes. One for name and one for tags.
 
 <script src="https://gist.github.com/3316246.js?file=gistfile1.js"></script>
 

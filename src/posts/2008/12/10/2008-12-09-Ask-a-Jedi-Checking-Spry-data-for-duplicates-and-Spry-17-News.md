@@ -9,7 +9,7 @@ permalink: /2008/12/10/Ask-a-Jedi-Checking-Spry-data-for-duplicates-and-Spry-17-
 guid: 3142
 ---
 
-Deli asked an interesting question. He wanted to know if there was a way to compare form data to data loaded in via Spry. My initial reaction was to show him this <a href="http://www.raymondcamden.com/index.cfm/2006/8/25/Spry-Example-Check-it-user-exists">old blog entry</a> that performs an AJAX request to see if a username exists. He wanted something that would work with a dataset though. Here is what I came up with.
+Deli asked an interesting question. He wanted to know if there was a way to compare form data to data loaded in via Spry. My initial reaction was to show him this <a href="https://www.raymondcamden.com/2006/08/25/Spry-Example-Check-it-user-exists">old blog entry</a> that performs an AJAX request to see if a username exists. He wanted something that would work with a dataset though. Here is what I came up with.
 <!--more-->
 I began with a simple XML data set:
 
@@ -84,6 +84,6 @@ function checkName() {
 
 There are two main things in play here. I begin with a getDataWasLoaded call. This ensures that data was fully loaded. If it was, I run getData(). This returns a simple array of data based on my dataset. At that point, it's just a quick loop and string comparison.
 
-Note - I would not use this form of checking if you were not displaying the data on the page. If you really just wanted to check for duplicate data, than I'd use the method I described in the <a href="http://www.coldfusionjedi.com/index.cfm/2006/8/25/Spry-Example-Check-it-user-exists">other blog entry</a>. Certainly if you had 10 million kids, you don't want to load that into the client.
+Note - I would not use this form of checking if you were not displaying the data on the page. If you really just wanted to check for duplicate data, than I'd use the method I described in the <a href="https://www.raymondcamden.com/2006/08/25/Spry-Example-Check-it-user-exists">other blog entry</a>. Certainly if you had 10 million kids, you don't want to load that into the client.
 
 Note for Spry 1,7 news - the Spry team released a small <a href="http://labs.adobe.com/technologies/spry/preview/">1.7 preview</a>. This update removes the necessity (in most cases) to load the xpath library.

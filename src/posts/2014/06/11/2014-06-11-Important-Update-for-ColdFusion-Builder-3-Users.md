@@ -10,7 +10,7 @@ guid: 5243
 ---
 
 <p>
-Today Adobe released a patch to fix the broken update mechanism for CFBuilder 3. You can get the patch, and see more details, here: <a href="http://blogs.coldfusion.com/post.cfm/coldfusion-builder-3-mandatory-update-release">ColdFusion Builder 3 Mandatory Update Release</a>. Note that - finally - the installer bits are <strong>also</strong> updated, which means if you haven't grabbed CFBuilder 3 yet and install it today, you get the corrected bits. (Something that has needed to be fixed for CF server for quite some time.) Also fixed in this update is the Services view. You can read more about the Services view on this <a href="http://www.raymondcamden.com/index.cfm/2010/2/26/Exploring-ColdFusion-Builders-Services-Browser">old bog entry</a> of mine.
+Today Adobe released a patch to fix the broken update mechanism for CFBuilder 3. You can get the patch, and see more details, here: <a href="http://blogs.coldfusion.com/post.cfm/coldfusion-builder-3-mandatory-update-release">ColdFusion Builder 3 Mandatory Update Release</a>. Note that - finally - the installer bits are <strong>also</strong> updated, which means if you haven't grabbed CFBuilder 3 yet and install it today, you get the corrected bits. (Something that has needed to be fixed for CF server for quite some time.) Also fixed in this update is the Services view. You can read more about the Services view on this <a href="https://www.raymondcamden.com/2010/02/26/Exploring-ColdFusion-Builders-Services-Browser">old bog entry</a> of mine.
 </p>
 
 <p>

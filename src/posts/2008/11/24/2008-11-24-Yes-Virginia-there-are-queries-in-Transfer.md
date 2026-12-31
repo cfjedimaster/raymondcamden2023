@@ -9,7 +9,7 @@ permalink: /2008/11/24/Yes-Virginia-there-are-queries-in-Transfer
 guid: 3119
 ---
 
-In all my entries on Transfer so far, we have yet to actually write a line of SQL, and believe me, I don't mind that one bit. But as you can probably imagine, there are definitely cases where you do need to break down and write some actual SQL statements. The biggest example is search. My <a href="http://www.raymondcamden.com/index.cfm/2008/11/14/Getting-Some-with-Transfer">last entry</a> talked about how you can get data based on properties, but it only worked for exact matches, i.e., where name was a specific value. Transfer provides a way around this with the feature I'll cover tonight - Transfer Query Language.
+In all my entries on Transfer so far, we have yet to actually write a line of SQL, and believe me, I don't mind that one bit. But as you can probably imagine, there are definitely cases where you do need to break down and write some actual SQL statements. The biggest example is search. My <a href="https://www.raymondcamden.com/2008/11/14/Getting-Some-with-Transfer">last entry</a> talked about how you can get data based on properties, but it only worked for exact matches, i.e., where name was a specific value. Transfer provides a way around this with the feature I'll cover tonight - Transfer Query Language.
 <!--more-->
 Transfer Query Language, or TQL, is a SQL-like language that lets you perform fuzzy searches or other types of queries not supported in the other methods. The docs do a really good job of covering this feature (<a href="http://docs.transfer-orm.com/wiki/Transfer_Query_Language.cfm">Transfer Query Language</a>) so I won't cover everything, but simply show you an example or two to give some idea of what is possible.
 

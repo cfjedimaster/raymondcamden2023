@@ -9,7 +9,7 @@ permalink: /2009/02/16/jQuery-Form-Validation-with-Selects
 guid: 3240
 ---
 
-A reader on my <a href="http://www.raymondcamden.com/index.cfm/2009/2/9/An-introduction-to-jQuery-and-Form-Validation">first post on jQuery Form Validation</a> asked an interesting question - how do you validate select form fields? Specifically, given that a drop down may have a 'Other' option, how do mark a text field required if the drop down is set to Other?
+A reader on my <a href="https://www.raymondcamden.com/2009/02/09/An-introduction-to-jQuery-and-Form-Validation">first post on jQuery Form Validation</a> asked an interesting question - how do you validate select form fields? Specifically, given that a drop down may have a 'Other' option, how do mark a text field required if the drop down is set to Other?
 <!--more-->
 Before I answer that, let me first point out a simpler example. Given a drop down where the first option is 'Pick one of the below', how do you require a user to select one of the other items? Easy! Just make the first option have a blank value. Consider:
 

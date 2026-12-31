@@ -9,13 +9,13 @@ permalink: /2007/09/11/Slow-page-report-Doing-it-with-ColdFusion-8
 guid: 2337
 ---
 
-Many moons ago, I <a href="http://www.raymondcamden.com/index.cfm?mode=entry&entry=E1C4D4BE-AF44-3997-E6F1C507CE21DF5B">reported</a> on how you could write a template to parse your server.log file for slow page reports. In case you didn't know - the ColdFusion Administrator lets you log files that take too long to process. This setting is found in the Logging Settings page as seen in the following screen shot:
+Many moons ago, I <a href="https://www.raymondcamden.com/2006/04/28/Slow-page-report">reported</a> on how you could write a template to parse your server.log file for slow page reports. In case you didn't know - the ColdFusion Administrator lets you log files that take too long to process. This setting is found in the Logging Settings page as seen in the following screen shot:
 
 <img src="https://static.raymondcamden.com/images/cfjedi/slowstuffsucks.png">
 
 Once enabled, ColdFusion will log any page that takes longer than the specified time. Note that it won't abort the process, it will just log it. If you want to abort a process, you need to use the Timeout Requests setting in the main settings page.
 
-So if you read the <a href="http://www.coldfusionjedi.com/index.cfm?mode=entry&entry=E1C4D4BE-AF44-3997-E6F1C507CE21DF5B">old blog entry</a>, you will note that I hard coded the file name, hard coded the timeout value, and used a loop over a hard coded end of line delimiter. This all becomes quite a bit easier in ColdFusion 8. (But to be fair, some of what I've changed could have been done in CF7 as well.)
+So if you read the <a href="https://www.raymondcamden.com/2006/04/28/Slow-page-report">old blog entry</a>, you will note that I hard coded the file name, hard coded the timeout value, and used a loop over a hard coded end of line delimiter. This all becomes quite a bit easier in ColdFusion 8. (But to be fair, some of what I've changed could have been done in CF7 as well.)
 
 First off - there are two ways you can find your server.log file. The best way, if you know your CF Admin password, is via the CF Admin API:
 

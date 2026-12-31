@@ -9,7 +9,7 @@ permalink: /2008/01/10/Two-SQLite-tool-recommendations
 guid: 2585
 ---
 
-In regards to my <a href="http://www.raymondcamden.com/index.cfm/2008/1/9/Working-with-Flex-AIR-and-SQL-2">post</a> yesterday on AIR and SQLite I thought I'd share two tools that can help developers.
+In regards to my <a href="https://www.raymondcamden.com/2008/01/09/Working-with-Flex-AIR-and-SQL-2">post</a> yesterday on AIR and SQLite I thought I'd share two tools that can help developers.
 
 I've been using a cool AIR based SQLite tool from Christophe Coenraets. You can find it <a href="http://coenraets.org/blog/2007/10/new-air-sqlite-administration-app-with-source-code/">here</a>. It works rather nicely and I like that it has a 'history' feature since I always have trouble finding the exact location AIR stores my DB file. (I typically trace the nativepath of my File object when I forget.)
 

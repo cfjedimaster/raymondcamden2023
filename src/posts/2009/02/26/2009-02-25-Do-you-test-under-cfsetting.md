@@ -11,7 +11,7 @@ guid: 3253
 
 This blog post probably only applies to people building reusable components and UDFs, but I ran into an interesting issue today I thought I'd share with my readers. MrBuzzy (he prefers to go by his nickname) reported an issue with <a href="http://pdfutils.riaforge.org">pdfUtils</a> when used on a site with cfsetting enablecfoutputonly=true turned on. 
 
-This tag is one of the ways in which you can help reduce the amount of whitespace ColdFusion generates. I talk about this in depth here: <a href="http://www.raymondcamden.com/index.cfm/2006/7/26/ColdFusion-Whitespace-Options">ColdFusion Whitespace Options</a>. 
+This tag is one of the ways in which you can help reduce the amount of whitespace ColdFusion generates. I talk about this in depth here: <a href="https://www.raymondcamden.com/2006/07/26/ColdFusion-Whitespace-Options">ColdFusion Whitespace Options</a>. 
 
 My pdfUtils CFC has a method, getText, that extracts the text from a PDF document. This method uses DDX (XML) to create the instructions necessary to get the text:
 

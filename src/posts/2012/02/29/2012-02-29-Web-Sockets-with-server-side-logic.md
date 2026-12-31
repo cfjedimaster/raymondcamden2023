@@ -9,7 +9,7 @@ permalink: /2012/02/29/Web-Sockets-with-server-side-logic
 guid: 4545
 ---
 
-<b>Edit on March 2nd: Note that I've found that I had a misunderstanding of web sockets. Instead of beforeSendMessage, this code should be using beforePublish. See <a href="http://www.raymondcamden.com/index.cfm/2012/3/2/Web-Sockets-with-server-side-logic-2">this blog entry</a> for details.</b>
+<b>Edit on March 2nd: Note that I've found that I had a misunderstanding of web sockets. Instead of beforeSendMessage, this code should be using beforePublish. See <a href="https://www.raymondcamden.com/2012/03/02/Web-Sockets-with-server-side-logic-2">this blog entry</a> for details.</b>
 
 <p>
 
@@ -17,7 +17,7 @@ It's been a few days since my last ColdFusion 10 web socket demo, mostly because
 <!--more-->
 <p>
 
-In my <a href="http://www.raymondcamden.com/index.cfm/2012/2/23/ColdFusion-10-Web-Socket-JavaScript-APIs">last blog entry</a>, I modified the chat to return the number of users logged in. This is cool, but it would be even better to provide a <i>list</i> of users. It would also be cool if we could use that list as a way of validating your username. We don't want two people with the same name in the chat room. Luckily there is a pretty simple way of handling both of these.
+In my <a href="https://www.raymondcamden.com/2012/02/23/ColdFusion-10-Web-Socket-JavaScript-APIs">last blog entry</a>, I modified the chat to return the number of users logged in. This is cool, but it would be even better to provide a <i>list</i> of users. It would also be cool if we could use that list as a way of validating your username. We don't want two people with the same name in the chat room. Luckily there is a pretty simple way of handling both of these.
 
 <p>
 

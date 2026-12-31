@@ -9,7 +9,7 @@ permalink: /2012/08/20/new-site-popularfollowerscom
 guid: 4707
 ---
 
-Back almost two years ago I <a href="http://www.raymondcamden.com/index.cfm/2010/9/24/Listing-your-Twitter-followers-by-popularity-using-50-lines-of-ColdFusion">posted</a> some sample ColdFusion code that retrieved the followers for a Twitter user and then listed them by the number of followers they had. In other words, it told you who your most important followers were. (Well, "important" being measured by the number of followers a person has. One could argue that isn't the most important metric!)
+Back almost two years ago I <a href="https://www.raymondcamden.com/2010/09/24/Listing-your-Twitter-followers-by-popularity-using-50-lines-of-ColdFusion">posted</a> some sample ColdFusion code that retrieved the followers for a Twitter user and then listed them by the number of followers they had. In other words, it told you who your most important followers were. (Well, "important" being measured by the number of followers a person has. One could argue that isn't the most important metric!)
 <!--more-->
 I decided I'd rebuild it in HTML and JavaScript. This would let me run the script in a browser and check different accounts. Twitter's API (while it lasts) is pretty simple but doesn't support CORS. That means any time you use it via JavaScript you need to use JSON/P.  That's not difficult either. I whipped up some code, wrote a custom sort on it, and hooked it up to a Handlebars.js template. All in all it was less then 40 lines of code:
 

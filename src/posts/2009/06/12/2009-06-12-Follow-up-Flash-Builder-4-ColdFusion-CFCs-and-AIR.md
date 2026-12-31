@@ -9,7 +9,7 @@ permalink: /2009/06/12/Follow-up-Flash-Builder-4-ColdFusion-CFCs-and-AIR
 guid: 3392
 ---
 
-I've done a few blog entries recently showing simple examples of connecting to a ColdFusion CFC via Flex. My <a href="http://www.raymondcamden.com/index.cfm/2009/6/8/Simple-example-of-accessing-ColdFusion-data-with-Flex-now-with-Flash-Builder-4">last blog entry</a> demonstrated this using Flash Builder 4. A reader there asked me to create an example of this in AIR. It just took a few minutes, so let me walk you through the process (and please forgive me but let me give the normal disclaimer, I'm new to Flex, blah blah blah).
+I've done a few blog entries recently showing simple examples of connecting to a ColdFusion CFC via Flex. My <a href="https://www.raymondcamden.com/2009/06/08/Simple-example-of-accessing-ColdFusion-data-with-Flex-now-with-Flash-Builder-4">last blog entry</a> demonstrated this using Flash Builder 4. A reader there asked me to create an example of this in AIR. It just took a few minutes, so let me walk you through the process (and please forgive me but let me give the normal disclaimer, I'm new to Flex, blah blah blah).
 <!--more-->
 First, when creating the new Flex project, be sure to select AIR (Desktop):
 
@@ -28,7 +28,7 @@ Once I had the file, I pasted in the same MXML I had used previously:
 &lt;mx:TextArea id="resultBox"  /&gt;
 </code>
 
-I had reinstalled Flash Builder 4, so I quickly went to my Data Services panel and added my CFC. <b>An important note:</b> I'm testing locally, so I used the same CFC as before, testa. Once I went through the process of adding the CFC and defining the return types, I then switched to Design mode. I dragged my method onto the Button, and then dragged it onto the TextArea and selected the response. (Again, this is detailed in my <a href="http://www.coldfusionjedi.com/index.cfm/2009/6/8/Simple-example-of-accessing-ColdFusion-data-with-Flex-now-with-Flash-Builder-4">last post</a>.)
+I had reinstalled Flash Builder 4, so I quickly went to my Data Services panel and added my CFC. <b>An important note:</b> I'm testing locally, so I used the same CFC as before, testa. Once I went through the process of adding the CFC and defining the return types, I then switched to Design mode. I dragged my method onto the Button, and then dragged it onto the TextArea and selected the response. (Again, this is detailed in my <a href="https://www.raymondcamden.com/2009/06/08/Simple-example-of-accessing-ColdFusion-data-with-Flex-now-with-Flash-Builder-4">last post</a>.)
 
 At this point I had the following code - remember - I had just typed the layout and initial components, Flash Builder 4 did all the rest:
 

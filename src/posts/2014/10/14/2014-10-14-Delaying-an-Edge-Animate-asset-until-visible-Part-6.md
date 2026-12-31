@@ -14,7 +14,7 @@ Welcome back to the thread that won't die. I've blogged (see related links below
 </p>
 <!--more-->
 <p>
-Reader @jdesi posted a <a href="http://www.raymondcamden.com/2013/4/3/Delaying-an-Edge-Animate-asset-until-visible#c9FBA8DC2-F548-DC59-EDC16C433355BF07">comment</a> this morning about an issue he was having with my code in the latest release of Edge Animate. (You can read details about that update here: <a href="http://blogs.adobe.com/edge/2014/10/06/the-new-edge-animate-is-here/">Edge Animate reduces runtime size by 55%, "Save to Custom Folders" feature, new Preloader options, and more!</a>) I did some digging and discovered a few different issues with my code.
+Reader @jdesi posted a <a href="https://www.raymondcamden.com/2013/04/03/Delaying-an-Edge-Animate-asset-until-visible#c9FBA8DC2-F548-DC59-EDC16C433355BF07">comment</a> this morning about an issue he was having with my code in the latest release of Edge Animate. (You can read details about that update here: <a href="http://blogs.adobe.com/edge/2014/10/06/the-new-edge-animate-is-here/">Edge Animate reduces runtime size by 55%, "Save to Custom Folders" feature, new Preloader options, and more!</a>) I did some digging and discovered a few different issues with my code.
 </p>
 
 <div class="alert alert-success">

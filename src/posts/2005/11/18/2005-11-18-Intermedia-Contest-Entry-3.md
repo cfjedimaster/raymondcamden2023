@@ -9,9 +9,9 @@ permalink: /2005/11/18/Intermedia-Contest-Entry-3
 guid: 923
 ---
 
-Welcome to the third entry in the <a href="http://ray.camdenfamily.com/index.cfm/2005/10/30/Intermediate-ColdFusion-Contest">Intermediate ColdFusion Contest</a>. The earlier entries may be found at the end of this post. Today's entry is from Jeff D. Chastain, which for some reason sounded like a 'rogue gamblers' type name, so it's perfect for the contest. Before reading on, please check his application <a href="http://ray.camdenfamily.com/demos/contest2/jchastain/blackjack">here</a>. You can download his code from the download link at the bottom. That's the word <b>Download</b> for the Weegs out there. (Sorry man, couldn't resist. :) Remember that his code belongs to him!
+Welcome to the third entry in the <a href="https://www.raymondcamden.com/2005/10/30/Intermediate-ColdFusion-Contest">Intermediate ColdFusion Contest</a>. The earlier entries may be found at the end of this post. Today's entry is from Jeff D. Chastain, which for some reason sounded like a 'rogue gamblers' type name, so it's perfect for the contest. Before reading on, please check his application <a href="http://ray.camdenfamily.com/demos/contest2/jchastain/blackjack">here</a>. You can download his code from the download link at the bottom. That's the word <b>Download</b> for the Weegs out there. (Sorry man, couldn't resist. :) Remember that his code belongs to him!
 <!--more-->
-So - some initial non-ordered opinions on the game experience before getting into the code. I like how you have to click on the chips to bet. Not the graphics per se, which are nice, but this isn't a contest for graphics, but rather, I noticed how on this entry, and the <a href="http://ray.camdenfamily.com/index.cfm/2005/11/16/Intermediate-Contest-Entry-1">first one</a>, I didn't have to type something to bet. I think I like that. Makes the game a bit quicker to play. Or maybe I'm just a lazy guy. 
+So - some initial non-ordered opinions on the game experience before getting into the code. I like how you have to click on the chips to bet. Not the graphics per se, which are nice, but this isn't a contest for graphics, but rather, I noticed how on this entry, and the <a href="https://www.raymondcamden.com/2005/11/16/Intermediate-Contest-Entry-1">first one</a>, I didn't have to type something to bet. I think I like that. Makes the game a bit quicker to play. Or maybe I'm just a lazy guy. 
 
 It's funny. I <i>was</i> going to complain about how I didn't like having to hit Deal after I placed my bet. I was going to say - shouldn't the game just throw the cards out as soon as I bet. Then it occurred to me that it would be a bit silly to let modify my bets while staring at the cards. (This is why I don't go to Las Vegas.) 
 
@@ -89,6 +89,6 @@ So, I think I've said enough about this application. Time for my readers to chim
 
 Earlier Entries:
 <ul>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/17/Intermediate-Contest-Entry-2">Entry 2</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/16/Intermediate-Contest-Entry-1">Entry 1</a>
+<li><a href="https://www.raymondcamden.com/2005/11/17/Intermediate-Contest-Entry-2">Entry 2</a>
+<li><a href="https://www.raymondcamden.com/2005/11/16/Intermediate-Contest-Entry-1">Entry 1</a>
 </ul><p><a href='enclosures/D{% raw %}%3A%{% endraw %}5Cwebsites{% raw %}%5Ccamdenfamily%{% endraw %}5Csource{% raw %}%5Cmorpheus%{% endraw %}5Cblog{% raw %}%5Cenclosures%{% endraw %}2Fjchastain%2Ezip'>Download attached file.</a></p>

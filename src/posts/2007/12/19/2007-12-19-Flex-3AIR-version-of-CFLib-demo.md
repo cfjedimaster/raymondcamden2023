@@ -9,7 +9,7 @@ permalink: /2007/12/19/Flex-3AIR-version-of-CFLib-demo
 guid: 2551
 ---
 
-Yesterday I <a href="http://www.raymondcamden.com/index.cfm/2007/12/18/CFLib-gets-a-dose-of-fresh-air">released</a> an AIR application that lets you browser <a href="http://www.cflib.org">CFLib.org</a> from your desktop. This application didn't take terribly long - except for some issues I ran into with the new security model.
+Yesterday I <a href="https://www.raymondcamden.com/2007/12/18/CFLib-gets-a-dose-of-fresh-air">released</a> an AIR application that lets you browser <a href="http://www.cflib.org">CFLib.org</a> from your desktop. This application didn't take terribly long - except for some issues I ran into with the new security model.
 
 Today I thought I'd try it with Flex. I'm a bit rusty with Flex but I figured it couldn't be too hard. Turns out I was right. With some help from <a href="http://www.boyzoid.com/blog/index.cfm">Scott Stroz</a> and <a href="http://blog.simb.net/">Simeon Bateman</a>, I was able to crank out the application in a lunch break. 
 

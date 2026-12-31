@@ -123,7 +123,7 @@ $(document).ready(function(){
 });
 </code>
 
-The details of how this works are described in my <a href="http://www.coldfusionjedi.com/index.cfm/2009/2/10/An-Introduction-to-jQuery-and-Form-Validation-2">last entry</a>, but basically I'm saying that all 3 fields are required and blogurl and rssurl also need url validation. (Hey IE folks, did I do my commas right?)
+The details of how this works are described in my <a href="https://www.raymondcamden.com/2009/02/10/An-Introduction-to-jQuery-and-Form-Validation-2">last entry</a>, but basically I'm saying that all 3 fields are required and blogurl and rssurl also need url validation. (Hey IE folks, did I do my commas right?)
 
 Again, this just plain works. You can demo this <a href="http://www.coldfusionjedi.com/demos/jqueryvalidation/rssadd2.cfm">here</a>. If you disable JavaScript, you still get the server side validation. It took me about 30 seconds to add in the JS validation though so I don't mind writing it twice. 
 

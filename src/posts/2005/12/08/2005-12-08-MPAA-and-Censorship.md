@@ -9,7 +9,7 @@ permalink: /2005/12/08/MPAA-and-Censorship
 guid: 960
 ---
 
-I read an interesting <a href="http://www.aintitcool.com/display.cgi?id=21980">article</a> today over at <a href="http://www.aintitcool.com">Ain't It Cool News</a>, and since today seems to be <a href="http://ray.camdenfamily.com/index.cfm/2005/12/8/MP3-Downloading--Where-is-the-crime">OT</a> day, I figured I'd continue the trend. (Yes, I do blog about things besides ColdFusion and my kids. ;)
+I read an interesting <a href="http://www.aintitcool.com/display.cgi?id=21980">article</a> today over at <a href="http://www.aintitcool.com">Ain't It Cool News</a>, and since today seems to be <a href="https://www.raymondcamden.com/2005/12/08/MP3-Downloading-Where-is-the-crime">OT</a> day, I figured I'd continue the trend. (Yes, I do blog about things besides ColdFusion and my kids. ;)
 
 So - the article talks about a new movie that investigates the MPAA. For those who don't recognize the name - the MPAA is the group that assigns ratings to movies. Many people have some issues with this group as their... um... "logic" seems to be a bit off at times. It seems like in MPAA-land, it is better to show a woman being killed than to show her naked. What that says about our values, or at least the MPAA's assumed values, is pretty scary. 
 

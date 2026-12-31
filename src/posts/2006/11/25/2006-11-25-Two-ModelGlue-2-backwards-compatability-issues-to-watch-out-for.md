@@ -25,6 +25,6 @@ Issue 2: It looks as if Model-Glue debugging will display even if you have debug
 &lt;cfset request.modelGlueSuppressDebugging = true /&gt;
 </code>
 
-(For more information on this setting, see <a href="http://ray.camdenfamily.com/index.cfm/2006/9/18/Per-request-debugging-in-ModelGlue">this entry</a>.)
+(For more information on this setting, see <a href="https://www.raymondcamden.com/2006/09/18/Per-request-debugging-in-ModelGlue">this entry</a>.)
 
 Obviously Model-Glue 2 isn't official yet so you take your own risks deploying it live - but it has been <i>very</i> stable (and fast) for me so far.

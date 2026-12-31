@@ -9,7 +9,7 @@ permalink: /2007/02/19/Baby-steps-in-factory-land-again
 guid: 1847
 ---
 
-About a week ago I posted about my first experiments with <a href="http://ray.camdenfamily.com/index.cfm/2007/2/11/Baby-steps-in-factory-land">object factories</a>. If you haven't read that post, please do so before reading this one. When I wrapped the last entry I mentioned I had two problems with my solution. I want to thank Rob Gonda. His code (variations of it) is used below.
+About a week ago I posted about my first experiments with <a href="https://www.raymondcamden.com/2007/02/11/Baby-steps-in-factory-land">object factories</a>. If you haven't read that post, please do so before reading this one. When I wrapped the last entry I mentioned I had two problems with my solution. I want to thank Rob Gonda. His code (variations of it) is used below.
 <!--more-->
 First - my factory returned a new instance every time you asked for a CFC. This isn't necessary if you only need one instance of the CFC per application. In other words, I may have multiple CFCs all using Foo.cfc, but only one instant needs to exist in memory. (Some people refer to this as a <a href="http://en.wikipedia.org/wiki/Singleton_variable">singleton</a>.)
 

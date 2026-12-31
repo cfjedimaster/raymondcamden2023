@@ -17,7 +17,7 @@ Is there a way to adjust the size of the footer in a PDF created with cfdocument
 </p>
 </blockquote>
 <!--more-->
-I double checked the docs and didn't see anything that directly addressed this, so my first instinct was to look at DDX. I've <a href="http://www.raymondcamden.com/index.cfm/2007/7/24/ColdFusion-8-Working-with-PDFs-Part-7">blogged</a> about how cool DDX is so it's one of the first things I check when working on a cfdocument/cfpdf issue. I did some digging and it looks like you can simply specify a larger size for the font of the footer. As an example:
+I double checked the docs and didn't see anything that directly addressed this, so my first instinct was to look at DDX. I've <a href="https://www.raymondcamden.com/2007/07/24/ColdFusion-8-Working-with-PDFs-Part-7">blogged</a> about how cool DDX is so it's one of the first things I check when working on a cfdocument/cfpdf issue. I did some digging and it looks like you can simply specify a larger size for the font of the footer. As an example:
 
 <code>
 &lt;DDX xmlns="http://ns.adobe.com/DDX/1.0/"

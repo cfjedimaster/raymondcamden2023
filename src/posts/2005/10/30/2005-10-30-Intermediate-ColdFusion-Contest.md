@@ -9,7 +9,7 @@ permalink: /2005/10/30/Intermediate-ColdFusion-Contest
 guid: 883
 ---
 
-After the success of the first <a href="http://ray.camdenfamily.com/index.cfm/2005/9/20/Contest-Shall-We-Play-a-Game">ColdFusion contest</a>, I have decided to go ahead and run a second contest. As before,  it will involve games because, well, I think games are cool, and by their very nature games present many interesting challenges. 
+After the success of the first <a href="https://www.raymondcamden.com/2005/09/20/Contest-Shall-We-Play-a-Game">ColdFusion contest</a>, I have decided to go ahead and run a second contest. As before,  it will involve games because, well, I think games are cool, and by their very nature games present many interesting challenges. 
 
 This contest will be for intermediate developers. As before, I'm going to count on your honesty. If you are a ColdFusion Ninja, than wait till the next contest. (I have what I think is an uber cool idea for that one.) This contest will be to create a Blackjack game. In order to make the design a bit easier, I found this <a href="http://www.jfitz.com/cards/">url</a>, which contains card images that are free for anyone to use. All entries must use one of these card sets. Now for the particulars:
 

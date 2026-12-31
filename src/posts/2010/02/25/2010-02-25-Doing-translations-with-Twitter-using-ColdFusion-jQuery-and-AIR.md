@@ -9,7 +9,7 @@ permalink: /2010/02/25/Doing-translations-with-Twitter-using-ColdFusion-jQuery-a
 guid: 3734
 ---
 
-Earlier today I saw Adobe blogger <a href="http://blogs.adobe.com/jd/">John Dowdell</a> retweet a request from a user looking for a way to do translations of tweets. Now - I know that some of my readers are <b>strongly</b> against machine translation. I get why. But - when I saw this the first thing I thought of was Google's excellent API for doing translations. I've <a href="http://www.raymondcamden.com/index.cfm/2009/10/26/Quick-ColdFusionjQuery-Google-Ajax-Language-Example">blogged</a> about this before. It is fairly simple to take some text, tell Google to translate it, and then work with the result. 
+Earlier today I saw Adobe blogger <a href="http://blogs.adobe.com/jd/">John Dowdell</a> retweet a request from a user looking for a way to do translations of tweets. Now - I know that some of my readers are <b>strongly</b> against machine translation. I get why. But - when I saw this the first thing I thought of was Google's excellent API for doing translations. I've <a href="https://www.raymondcamden.com/2009/10/26/Quick-ColdFusionjQuery-Google-Ajax-Language-Example">blogged</a> about this before. It is fairly simple to take some text, tell Google to translate it, and then work with the result. 
 <p/>
 <!--more-->
 I began my exploration by simply setting up a quick search using the Twitter API. I searched for "vous OR camden", thinking "vous" would find French results and robot would find English results. Here is my initial CFML:

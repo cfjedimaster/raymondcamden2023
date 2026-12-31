@@ -21,4 +21,4 @@ In order to avoid conflicts with folks using Spry and Prototype or other framewo
 var someitem = Spry.$("idofitem");
 </code>
 
-I saw this in the release notes, but Peter <a href="http://ray.camdenfamily.com/index.cfm/2007/4/7/Using-AJAX-and-Server-Side-Search-2#cB8D587BD-D34D-F5F7-3235810428D436B2">noted</a> how it had tripped him up so I thought I'd warn folks.
+I saw this in the release notes, but Peter <a href="https://www.raymondcamden.com/2007/04/07/Using-AJAX-and-Server-Side-Search-2#cB8D587BD-D34D-F5F7-3235810428D436B2">noted</a> how it had tripped him up so I thought I'd warn folks.

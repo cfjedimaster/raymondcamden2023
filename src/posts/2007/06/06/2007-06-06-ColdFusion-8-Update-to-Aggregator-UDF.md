@@ -9,7 +9,7 @@ permalink: /2007/06/06/ColdFusion-8-Update-to-Aggregator-UDF
 guid: 2094
 ---
 
-I'm posting an update to the <a href="http://ray.camdenfamily.com/index.cfm/2007/6/5/ColdFusion-8-RSS-Aggregator-UDF">aggregator code</a> I blogged about yesterday. This update does a few things - and demonstrates a bug (I think) in CFTHREAD inside a UDF.
+I'm posting an update to the <a href="https://www.raymondcamden.com/2007/06/05/ColdFusion-8-RSS-Aggregator-UDF">aggregator code</a> I blogged about yesterday. This update does a few things - and demonstrates a bug (I think) in CFTHREAD inside a UDF.
 
 First off - I took the suggestion of using an array of feeds instead of a list in case your URL contains a comma. I also let you pass in one URL by itself. The code to handle this is relatively simple. I see if arguments.feeds is not an array. If it isn't, I create a new array and set the string as the first item. 
 

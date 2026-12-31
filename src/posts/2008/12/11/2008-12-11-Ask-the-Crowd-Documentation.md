@@ -18,7 +18,7 @@ have glimpsed at docBook, which seems to be popular in some circles. Do you know
 </p>
 </blockquote>
 
-Woot, something to talk about besides <a href="http://www.raymondcamden.com/index.cfm/2008/12/11/Global-warming-is-a-sham">climate change</a>. I labelled this blog entry "Ask the Crowd" as I really don't have a great answer. I'll explain what I do and I hope that my readers take up the challenge and share their thoughts as well.
+Woot, something to talk about besides <a href="https://www.raymondcamden.com/2008/12/11/Global-warming-is-a-sham">climate change</a>. I labelled this blog entry "Ask the Crowd" as I really don't have a great answer. I'll explain what I do and I hope that my readers take up the challenge and share their thoughts as well.
 <!--more-->
 So let me address your smaller questions first. Am I aware of any CF parsers for documentation? Back in the old days I wrote support for UDFDoc. This was a script that would parse comments in CF UDFs and generate HTML docs. All UDFs at <a href="http://www.cflib.org">CFLib</a> still use this comment syntax which is based on JavaDoc. 
 

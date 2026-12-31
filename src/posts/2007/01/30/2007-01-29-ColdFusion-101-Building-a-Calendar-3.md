@@ -9,9 +9,9 @@ permalink: /2007/01/30/ColdFusion-101-Building-a-Calendar-3
 guid: 1804
 ---
 
-I've finally gotten around to writing the follow up to my <a href="http://ray.camdenfamily.com/index.cfm/2007/1/23/ColdFusion-101-Building-a-Calendar-2">last entry</a> on building a simple calendar in ColdFusion. I mentioned that the next entry was going to focus on making the CSS a bit more configurable, but that's boring. I'll do that next. What folks really want is an example of sending data to the custom tag. So let's get to it.
+I've finally gotten around to writing the follow up to my <a href="https://www.raymondcamden.com/2007/01/23/ColdFusion-101-Building-a-Calendar-2">last entry</a> on building a simple calendar in ColdFusion. I mentioned that the next entry was going to focus on making the CSS a bit more configurable, but that's boring. I'll do that next. What folks really want is an example of sending data to the custom tag. So let's get to it.
 <!--more-->
-First off - lets talk about calendar data. Our custom tag is meant to be abstract, but as we all know, applications are not (typically) abstract. In fact, this was the main reason why I took so long to write these calendar write ups. (The <a href="http://ray.camdenfamily.com/index.cfm/2005/8/31/ColdFusion-101-Building-a-Calendar">first entry</a> was actually written back in 2005.)
+First off - lets talk about calendar data. Our custom tag is meant to be abstract, but as we all know, applications are not (typically) abstract. In fact, this was the main reason why I took so long to write these calendar write ups. (The <a href="https://www.raymondcamden.com/2005/08/31/ColdFusion-101-Building-a-Calendar">first entry</a> was actually written back in 2005.)
 
 So I decided to just say screw it. My tag will make some basic assumptions if you want to use it and that's that. The assumptions are pretty simple though. 
 

@@ -11,7 +11,7 @@ guid: 2236
 
 Time for the last entry concerning the &lt;CFPDF&gt; tag. This isn't the end of the series - just the last post I'll be writing about the tag. After this we move on to PDFs and Forms which should be pretty darn exciting as well. 
 
-Today's entry involves the thumbnails feature of &lt;CFPDF&gt;. I talked about this in the past when I created my <a href="http://www.raymondcamden.com/index.cfm/2007/6/13/ColdFusion-8-URL-Thumbnails">getThumbnail</a> UDF. This UDF used the feature that I'll be discussing today.
+Today's entry involves the thumbnails feature of &lt;CFPDF&gt;. I talked about this in the past when I created my <a href="https://www.raymondcamden.com/2007/06/13/ColdFusion-8-URL-Thumbnails">getThumbnail</a> UDF. This UDF used the feature that I'll be discussing today.
 <!--more-->
 Let's start by talking about how the thumbnails work. ColdFusion provides you with the following main options for thumbnails:
 

@@ -33,7 +33,7 @@ Not too bad. But changing the UDF to script produced a less useful chart:
 <p>
 <img src="https://static.raymondcamden.com/images/cfjedi/v22.png" />
 <p>
-I questioned them on it (and let me say - the company, Aivosoto, was pretty darn responsive) and they said they don't currently support cfscript. That's a downer - but on the flip side - those of making heavy use of cfscript in our CFML are probably in the minority still. Here is another example, taken from the CFM I built for <a href="http://www.coldfusionjedi.com/index.cfm/2010/6/4/Automating-watermarking-of-images-with-ColdFusion">automating watermarking</a> in ColdFusion:
+I questioned them on it (and let me say - the company, Aivosoto, was pretty darn responsive) and they said they don't currently support cfscript. That's a downer - but on the flip side - those of making heavy use of cfscript in our CFML are probably in the minority still. Here is another example, taken from the CFM I built for <a href="https://www.raymondcamden.com/2010/06/04/Automating-watermarking-of-images-with-ColdFusion">automating watermarking</a> in ColdFusion:
 <p>
 
 <img src="https://static.raymondcamden.com/images/cfjedi/automarker.png" />

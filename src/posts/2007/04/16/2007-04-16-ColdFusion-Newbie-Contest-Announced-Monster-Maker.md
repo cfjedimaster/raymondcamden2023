@@ -9,7 +9,7 @@ permalink: /2007/04/16/ColdFusion-Newbie-Contest-Announced-Monster-Maker
 guid: 1962
 ---
 
-Today I am happy to announce a new ColdFusion Newbie(Beginner) Contest. The last <a href="http://ray.camdenfamily.com/index.cfm/2005/9/20/Contest-Shall-We-Play-a-Game">beginner's contest</a> was held almost two years ago. I've had a few more since then but nothing like the original one, so hopefully the  participation will perk up a bit. I've got some great prizes, but I'm not going to announce them until I finalize the list. So what's the contest?
+Today I am happy to announce a new ColdFusion Newbie(Beginner) Contest. The last <a href="https://www.raymondcamden.com/2005/09/20/Contest-Shall-We-Play-a-Game">beginner's contest</a> was held almost two years ago. I've had a few more since then but nothing like the original one, so hopefully the  participation will perk up a bit. I've got some great prizes, but I'm not going to announce them until I finalize the list. So what's the contest?
 <!--more-->
 Your job will be to create a pocket monster/Tamagotchi ColdFusion game. In case you don't remember those toys (which may still be around - my kids don't have any) - they were simple little LCD based life simulators. Your creature (monster, dog, cat, Insane Clown Posse member) would exist in real time and demand to be fed, played with, etc. Depending on how much attention you gave it, the creature would either be happy (and grow), or sad (and I think some even could die).
 

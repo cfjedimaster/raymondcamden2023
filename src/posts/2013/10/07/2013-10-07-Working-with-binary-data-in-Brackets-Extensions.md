@@ -18,7 +18,7 @@ From that need JSDownloader was built. But there was big flaw with the extension
 </p>
 
 <p>
-There has been a workaround for a few releases though - using Node. I <a href="http://www.raymondcamden.com/index.cfm/2013/4/16/Proof-of-Concept--Connecting-a-Node-app-with-Brackets">blogged</a> about using Node with Brackets Extensions a few months ago. I never got around to updating JSDownloader because, well, it felt like overkill to me. Also, I held out hope that the core File API would eventually support it. Last week I stopped being lazy and got around to fixing it. I do not believe my solution is the best, but if you have the same need for your extension, you can now copy what I did. My extension pretty much only calls out to Node for the file save operation so in theory, it should be easy to re-use in a totally different extension.
+There has been a workaround for a few releases though - using Node. I <a href="https://www.raymondcamden.com/2013/04/16/Proof-of-Concept-Connecting-a-Node-app-with-Brackets">blogged</a> about using Node with Brackets Extensions a few months ago. I never got around to updating JSDownloader because, well, it felt like overkill to me. Also, I held out hope that the core File API would eventually support it. Last week I stopped being lazy and got around to fixing it. I do not believe my solution is the best, but if you have the same need for your extension, you can now copy what I did. My extension pretty much only calls out to Node for the file save operation so in theory, it should be easy to re-use in a totally different extension.
 </p>
 
 <p>

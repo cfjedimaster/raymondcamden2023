@@ -131,6 +131,6 @@ So... I had called this a 'quick' review, and it was anything but. I obviously o
 
 2) My sample code - the random Paris quote - is a perfect example of one thing I'm still confused about. The Canvas page is always dynamic. Everytime you load it at Facebook, they hit your site. The profile page though is not. I've seen Flash embedded in the profile, and so I suppose you could use Flash to call your server and get a response that way. Outside of that though the only other way to set the text there is with the REST call. So either you initiate it with CFSCHEDULE, or use Flash. 
 
-3) Lastly, don't forget the issue ColdFusion has with Facebook, discussed here: <a href="http://www.coldfusionjedi.com/index.cfm/2007/9/21/Fixing-the-Facebook-Problem-and-why-one-ColdFusion-feature-needs-to-die">Fixing the Facebook Problem, and why one ColdFusion feature needs to die...</a> The template I used took care of that issue for me.
+3) Lastly, don't forget the issue ColdFusion has with Facebook, discussed here: <a href="https://www.raymondcamden.com/2007/09/21/Fixing-the-Facebook-Problem-and-why-one-ColdFusion-feature-needs-to-die">Fixing the Facebook Problem, and why one ColdFusion feature needs to die...</a> The template I used took care of that issue for me.
 
 4) Some random things I kind of forgot. :) You do get some nice stats about your application, like signups, removals, etc. You can even specify a URL on your site to hit when someone adds or removes the application. That can be very handy with tracking as well.

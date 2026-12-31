@@ -9,7 +9,7 @@ permalink: /2005/11/27/Arcade-Game-at-Target
 guid: 938
 ---
 
-So, I <a href="http://ray.camdenfamily.com/index.cfm/2005/10/28/And-now-for-something-really-important">blogged</a> a few weeks ago about how Target was going to start selling a 'real' arcade game for around 500 dollars. I saw the unit yesterday and I have mixed feelings about it. It is a bit too small - however, the unit I saw was on a ledge about 6 inches or so off the ground. If I did buy the unit, I would do the same - simply raise it up a bit.
+So, I <a href="https://www.raymondcamden.com/2005/10/28/And-now-for-something-really-important">blogged</a> a few weeks ago about how Target was going to start selling a 'real' arcade game for around 500 dollars. I saw the unit yesterday and I have mixed feelings about it. It is a bit too small - however, the unit I saw was on a ledge about 6 inches or so off the ground. If I did buy the unit, I would do the same - simply raise it up a bit.
 
 However - what really turns me off is the size of the screen. Compared to the amount of space available in the case for screen to site in, the screen is quite small. 
 

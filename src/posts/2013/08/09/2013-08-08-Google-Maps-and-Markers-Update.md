@@ -9,9 +9,9 @@ permalink: /2013/08/09/Google-Maps-and-Markers-Update
 guid: 5002
 ---
 
-<strong>Edit:</strong> Nice - it looks like I had already posted a follow up. Maybe the readers of the blog entries missed it (I did!). But anyway, you can see yet another post on this subject <a href="http://www.raymondcamden.com/index.cfm/2012/12/3/Simple-Google-Maps-demo-with-Custom-Markers--Followup">here</a>. Note to self - don't blog before coffee.
+<strong>Edit:</strong> Nice - it looks like I had already posted a follow up. Maybe the readers of the blog entries missed it (I did!). But anyway, you can see yet another post on this subject <a href="https://www.raymondcamden.com/2012/12/03/Simple-Google-Maps-demo-with-Custom-Markers-Followup">here</a>. Note to self - don't blog before coffee.
 
-Last December I <a href="http://www.raymondcamden.com/index.cfm/2012/12/1/Simple-Google-Maps-demo-with-Custom-Markers">blogged</a> a simple example of using custom markers in Google Maps. One of the issues folks ran into with my code was that it made use of Google's Geocoding service to translate addresses into lat/long points. This works great - to a point. If you have more than 10 (or 11, never sure about this) then Google will block your geocoding results. The fix is pretty simple - but as folks had issues with this I thought I'd describe it in more detail.
+Last December I <a href="https://www.raymondcamden.com/2012/12/01/Simple-Google-Maps-demo-with-Custom-Markers">blogged</a> a simple example of using custom markers in Google Maps. One of the issues folks ran into with my code was that it made use of Google's Geocoding service to translate addresses into lat/long points. This works great - to a point. If you have more than 10 (or 11, never sure about this) then Google will block your geocoding results. The fix is pretty simple - but as folks had issues with this I thought I'd describe it in more detail.
 <!--more-->
 In the demo I used before, I had an array of data. The data included the addresses I wanted to geocode. What I did was to add a simple console message to my code so I could see the result from Google's geocoding service:
 

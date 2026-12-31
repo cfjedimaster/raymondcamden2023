@@ -10,7 +10,7 @@ guid: 5265
 ---
 
 <p>
-I <a href="http://www.raymondcamden.com/2014/7/8/Proof-of-Concept-Cordova-integration-with-Brackets">blogged</a> about this a few days ago, but I think I'm ready to really release my Cordova Brackets extension. The code is pretty much crap and it's really lacking in providing good feedback while it works, but the initial feature list is complete. Assuming you've got the Cordova CLI installed already, you can, via Brackets:
+I <a href="https://www.raymondcamden.com/2014/07/08/Proof-of-Concept-Cordova-integration-with-Brackets">blogged</a> about this a few days ago, but I think I'm ready to really release my Cordova Brackets extension. The code is pretty much crap and it's really lacking in providing good feedback while it works, but the initial feature list is complete. Assuming you've got the Cordova CLI installed already, you can, via Brackets:
 </p>
 <!--more-->
 <ul>

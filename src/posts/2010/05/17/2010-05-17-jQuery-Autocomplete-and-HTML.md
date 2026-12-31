@@ -12,7 +12,7 @@ guid: 3818
 I've blogged recently (see related entries below) on <a href="http://jqueryui.com/demos/autocomplete/">jQuery UI's Autocomplete</a> control. It's a cool control and has something inherit that I really wish ColdFusion's built in control had - the ability to return complex data back to the form. As an example, this lets us return a label and an ID value. You can store the ID in a hidden field and display a name to the user. Even better, you can also a label value. This means you can have both a unique display in the drop down of suggestions that is different from what actually gets shown in the text field. This label can include HTML, which means you can do all kinds of cool stuff. You could - for example, have an autocomplete that uses colors to convey information (perhaps highlighting results that other customers have selected). I whipped up a quick example that shows a cool example of this.
 <p>
 <!--more-->
-For my new demo I created a search form for my blog comments. The idea would be that you can begin typing a name and see suggestions from the folks who have commented on my blog. The front end code for this is a very slightly modified version of the final example in <a href="http://www.raymondcamden.com/index.cfm/2010/4/12/Playing-with-jQuery-UIs-Autocomplete-Control">this blog post</a>. 
+For my new demo I created a search form for my blog comments. The idea would be that you can begin typing a name and see suggestions from the folks who have commented on my blog. The front end code for this is a very slightly modified version of the final example in <a href="https://www.raymondcamden.com/2010/04/12/Playing-with-jQuery-UIs-Autocomplete-Control">this blog post</a>. 
 
 <p>
 
@@ -45,7 +45,7 @@ name: &lt;input name="name" id="name" /&gt;
 
 <p>
 
-The only thing different here from the earlier blog entry is that I'm pointing to a new service now and I'm using email as the field I'll be storing behind the scenes. Again - if any of this is weird to you, please reread the <a href="http://www.coldfusionjedi.com/index.cfm/2010/4/12/Playing-with-jQuery-UIs-Autocomplete-Control">earlier</a> entry. Now let's look at the service.
+The only thing different here from the earlier blog entry is that I'm pointing to a new service now and I'm using email as the field I'll be storing behind the scenes. Again - if any of this is weird to you, please reread the <a href="https://www.raymondcamden.com/2010/04/12/Playing-with-jQuery-UIs-Autocomplete-Control">earlier</a> entry. Now let's look at the service.
 
 <p>
 

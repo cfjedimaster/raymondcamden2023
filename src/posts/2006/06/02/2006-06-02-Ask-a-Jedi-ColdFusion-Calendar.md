@@ -17,7 +17,7 @@ Joel wants to know about ColdFusion Calendars:
 Do you know of any good coldfusion-based calendars?  We currently have a solution, but the company we purchased it from has since gone under.
 </blockquote>
 
-I am not aware of one. I wrote an <a href="http://www.raymondcamden.com/index.cfm/2005/8/31/ColdFusion-101-Building-a-Calendar">entry</a> on how to build one in ColdFusion. I also released <a href="http://www.coldfusionjedi.com/index.cfm/2006/4/20/GoogleCalendarcfc-Version-1">GoogleCalendar.cfc</a>, which lets you integrate with the new Google Calendar service. But again - I am not aware of a "Calendar" product for ColdFusion. 
+I am not aware of one. I wrote an <a href="https://www.raymondcamden.com/2005/08/31/ColdFusion-101-Building-a-Calendar">entry</a> on how to build one in ColdFusion. I also released <a href="https://www.raymondcamden.com/2006/04/20/GoogleCalendarcfc-Version-1">GoogleCalendar.cfc</a>, which lets you integrate with the new Google Calendar service. But again - I am not aware of a "Calendar" product for ColdFusion. 
 
 The first place I checked was Brian's wonder <a href="http://www.remotesynthesis.com/cfopensourcelist/">ColdFusion Open Source Project List</a>. There I found:
 

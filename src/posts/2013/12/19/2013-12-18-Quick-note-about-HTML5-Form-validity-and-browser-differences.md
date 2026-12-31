@@ -10,7 +10,7 @@ guid: 5106
 ---
 
 <p>
-I was working with a reader on my blog post on <a href="http://www.raymondcamden.com/index.cfm/2012/3/19/HTML5-Form-Validation--The-Constraint-Validation-API">HTML5 form validation</a> when we ran into an interesting problem with different browsers.
+I was working with a reader on my blog post on <a href="https://www.raymondcamden.com/2012/03/19/HTML5-Form-Validation-The-Constraint-Validation-API">HTML5 form validation</a> when we ran into an interesting problem with different browsers.
 </p>
 <!--more-->
 <p>

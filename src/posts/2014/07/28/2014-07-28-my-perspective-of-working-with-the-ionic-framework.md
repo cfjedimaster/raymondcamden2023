@@ -68,7 +68,7 @@ Ionic has a CLI that can be used to create a new project. It also wraps Cordova 
 </p>
 
 <p>
-Now - my first impression of this was that it was nice to have a good way to seed a new Ionic project, but that I probably wouldn't use it much after that. On a whim though I took a look at the <code>ionic serve</code> command. Cordova has a similar command. The idea is that it fires up a HTTP server so you can test your code in a desktop browser. That's handy. But there are a number of problems with this feature. First off - you can't use the "core" www as is. You must do a build first to copy assets into an appropriate platform folder. You can get around this with Grunt of course (see my <a href="http://www.raymondcamden.com/2013/11/7/Using-Grunt-to-automatically-build-your-PhoneGapCordova-projects">example</a>), but it isn't necessarily ideal.
+Now - my first impression of this was that it was nice to have a good way to seed a new Ionic project, but that I probably wouldn't use it much after that. On a whim though I took a look at the <code>ionic serve</code> command. Cordova has a similar command. The idea is that it fires up a HTTP server so you can test your code in a desktop browser. That's handy. But there are a number of problems with this feature. First off - you can't use the "core" www as is. You must do a build first to copy assets into an appropriate platform folder. You can get around this with Grunt of course (see my <a href="https://www.raymondcamden.com/2013/11/07/Using-Grunt-to-automatically-build-your-PhoneGapCordova-projects">example</a>), but it isn't necessarily ideal.
 </p>
 
 <p>
@@ -80,7 +80,7 @@ So, that's a lot of talk about what Ionic is. Now let me switch gears and talk a
 </p>
 
 <p>
-For my project I decided to rebuild my INeedIt application. This is an application I've built a few times now. First in Flex Mobile. Then Backbone, and most recently in Angular <a href="http://www.raymondcamden.com/2014/1/14/AngularJS-Doesnt-Suck">back in January</a> of this year. The application is rather simple. It figures out your location and then uses the Google Places API to let you know what businesses are nearby. My most recent version used <a href="http://goratchet.com/">Ratchet</a> for a UI framework. Since the previous version was built in Angular, I was curious how much would directly port over and how much I'd need to tweak for Ionic.
+For my project I decided to rebuild my INeedIt application. This is an application I've built a few times now. First in Flex Mobile. Then Backbone, and most recently in Angular <a href="https://www.raymondcamden.com/2014/01/14/AngularJS-Doesnt-Suck">back in January</a> of this year. The application is rather simple. It figures out your location and then uses the Google Places API to let you know what businesses are nearby. My most recent version used <a href="http://goratchet.com/">Ratchet</a> for a UI framework. Since the previous version was built in Angular, I was curious how much would directly port over and how much I'd need to tweak for Ionic.
 </p>
 
 <p>

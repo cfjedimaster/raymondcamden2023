@@ -16,7 +16,7 @@ Yep, time again to make a list I'll be guilty over in a year. ;) Actually, let m
 <li>Git rid of the gut: Um, next please. ;)
 <li>Presenting outside my comfort zone: I think I did pretty good at that. I presented at my first jQuery conference, spoke on mobile and HTML5. My next presentation is this Saturday in San Francisco on PhoneGap. (I need to dig up that URL tomorrow.) 
 <li>Learn Python: Nope, didn't happen. I looked at it - played with it a bit - and liked it - but just didn't have time to make it stick. This year though my plan is to learn, and actually use, Ruby. I had a pretty negative opinion of it's syntax, but now that I've taken a deeper look at it, I'm beginning to appreciate it.
-<li>Finish BlogCFC6: <a  href="http://www.raymondcamden.com/index.cfm/2011/12/29/The-future-of-BlogCFC">Read This</a>
+<li>Finish BlogCFC6: <a  href="https://www.raymondcamden.com/2011/12/29/The-future-of-BlogCFC">Read This</a>
 <li>Finish DD - a game for the Playbook. Sorry - I just do not think the Playbook is worth my time anymore. I had high hopes for the platform, but it's just too much of a pain to work on. I will never understand why a company would put barriers up to develop on a device. Temporary tokens? Screw that. I still want to build the game I had in mind... but probably not any time soon. (Ditto for the other game, Game2.)
 <li>Hiking: I did my first hike (well, I hate to call it a hike - I walked in the woods with my kids for half an hour) a few months back. It's a start.
 </ul>

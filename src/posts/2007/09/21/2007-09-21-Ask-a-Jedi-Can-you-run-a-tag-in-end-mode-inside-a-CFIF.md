@@ -19,6 +19,6 @@ Kyle Hayes pinged me with an interesting question today. He wanted to run a cust
 
 This of course won't work - it will throw an error. Luckily there is a way around it, and I discuss it here in this blog entry from 2004:
 
-<a href="http://www.raymondcamden.com/index.cfm?mode=entry&entry=CBC51433-9A3C-C746-EF925673B227943D">Manually Setting Execution Mode</a>
+<a href="https://www.raymondcamden.com/2004/05/28/CBC51433-9A3C-C746-EF925673B227943D">Manually Setting Execution Mode</a>
 
 p.s. This entry is basically a pointer to a <b>way</b> old blog post of mine. I figured since the question came up it was ok to repeat it. Good idea? Bad idea? Waste of space?

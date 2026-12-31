@@ -9,7 +9,7 @@ permalink: /2010/02/23/Tweak-ColdFusion-Builders-Outline-Mode
 guid: 3731
 ---
 
-I absolutely love the outline view in ColdFusion Builder (see my <a href="http://www.raymondcamden.com/index.cfm/2009/7/17/ColdFusion-Builder-and-Outline-Mode">earlier blog post</a> on it), but I just discovered something interesting about it that I wanted to share with others.
+I absolutely love the outline view in ColdFusion Builder (see my <a href="https://www.raymondcamden.com/2009/07/17/ColdFusion-Builder-and-Outline-Mode">earlier blog post</a> on it), but I just discovered something interesting about it that I wanted to share with others.
 <!--more-->
 For me, the Outline view works best for CFCs. I never bother using it for CFM files. When I get a CFC that is poorly organized (if you don't sort your methods in alphabetical order you are indirectly killing kittens - seriously) or large in size (have you met blog.cfc yet?) then the outline is a great way to navigate around the file. 
 

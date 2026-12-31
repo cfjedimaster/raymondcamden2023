@@ -18,7 +18,7 @@ cal.SelectedDate. Upon clicking on new dates, the bind works and displays the co
 </p>
 </blockquote>
 <!--more-->
-Interestingly enough - I was never able to get a bind to work correctly with the cfcalendar tag. I did get onChange to work. You can use onChange with cfcalendar to fire ActionScript code when a user selects a date. Since ActionScript can call JavaScript, that is the route I took. I blogged about this <a href="http://www.raymondcamden.com/index.cfm/2007/10/19/Ask-a-Jedi-Loading-a-Page-with-CFCALENDAR">last year</a>, and for this blog entry I'm going to use some of the code Todd Sharp suggested in the comments.
+Interestingly enough - I was never able to get a bind to work correctly with the cfcalendar tag. I did get onChange to work. You can use onChange with cfcalendar to fire ActionScript code when a user selects a date. Since ActionScript can call JavaScript, that is the route I took. I blogged about this <a href="https://www.raymondcamden.com/2007/10/19/Ask-a-Jedi-Loading-a-Page-with-CFCALENDAR">last year</a>, and for this blog entry I'm going to use some of the code Todd Sharp suggested in the comments.
 
 Here is the calendar code I used:
 

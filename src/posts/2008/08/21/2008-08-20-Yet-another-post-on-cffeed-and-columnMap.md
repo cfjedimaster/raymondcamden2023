@@ -11,14 +11,14 @@ guid: 2981
 
 I love to beat up on the cffeed tag. I mean I'm happy it was added to the language, but out of all the features in CF8, this one seemed to be the most flakey. Just look at the blog entries:
 
-<a href="http://www.raymondcamden.com/index.cfm/2008/5/24/CFFEED-and-Date-Values">CFFEED and Date Values</a><br/>
-<a href="http://www.coldfusionjedi.com/index.cfm/2008/4/23/Ask-a-Jedi-Handling-RSS-feeds-with-custom-data">Ask a Jedi: Handling RSS feeds with custom data</a><br/>
-<a href="http://www.coldfusionjedi.com/index.cfm/2008/4/4/CFFEED-Fixes-in-801">CFFEED Fixes in 8.0.1</a><br/>
-<a href="http://www.coldfusionjedi.com/index.cfm/2008/1/14/Fun-little-feed-parsing-issue-to-watch-out-for--new-lines">Fun little feed parsing issue to watch out for - new lines!</a><br/>
-<a href="http://www.coldfusionjedi.com/index.cfm/2007/9/18/CFFEED-Tip--Structure-versus-Query">CFFEED Tip - Structure versus Query</a><br/>
-<a href="http://www.coldfusionjedi.com/index.cfm/2007/8/22/Metadata-properties-for-CFFEED">Metadata properties for CFFEED</a><br/>
-<a href="http://www.coldfusionjedi.com/index.cfm/2007/8/13/Bug-to-watch-out-for-with-CFFEED">Bug to watch out for with CFFEED</a><br/>
-<a href="http://www.coldfusionjedi.com/index.cfm/2007/7/29/Columnmap-Gotcha-with-CFFEED">Columnmap Gotcha for CFFEED</a><br/>
+<a href="https://www.raymondcamden.com/2008/05/24/CFFEED-and-Date-Values">CFFEED and Date Values</a><br/>
+<a href="https://www.raymondcamden.com/2008/04/23/Ask-a-Jedi-Handling-RSS-feeds-with-custom-data">Ask a Jedi: Handling RSS feeds with custom data</a><br/>
+<a href="https://www.raymondcamden.com/2008/04/04/CFFEED-Fixes-in-801">CFFEED Fixes in 8.0.1</a><br/>
+<a href="https://www.raymondcamden.com/2008/01/14/Fun-little-feed-parsing-issue-to-watch-out-for-new-lines">Fun little feed parsing issue to watch out for - new lines!</a><br/>
+<a href="https://www.raymondcamden.com/2007/09/18/CFFEED-Tip-Structure-versus-Query">CFFEED Tip - Structure versus Query</a><br/>
+<a href="https://www.raymondcamden.com/2007/08/22/Metadata-properties-for-CFFEED">Metadata properties for CFFEED</a><br/>
+<a href="https://www.raymondcamden.com/2007/08/13/Bug-to-watch-out-for-with-CFFEED">Bug to watch out for with CFFEED</a><br/>
+<a href="https://www.raymondcamden.com/2007/07/29/Columnmap-Gotcha-with-CFFEED">Columnmap Gotcha for CFFEED</a><br/>
 
 Ok, so not all of those entries are complaining, but CFFEED is still my favorite tag to kick around. I ran into another problem this week with a user submitted question. He was using columnMap with CFFEED and kept getting:
 <!--more-->

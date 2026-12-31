@@ -10,7 +10,7 @@ guid: 846
 ---
 
 ColdFusion Contest Entry Examined - Part 5
-Welcome to (yet another) entry in the <a href="http://ray.camdenfamily.com/index.cfm/2005/9/20/Contest-Shall-We-Play-a-Game">ColdFusion contest</a>. This is turning into a much bigger series than I imagined, but there is so much to learn from looking at how people solve problems. Are people getting bored yet? Check out the <a href="http://ray.camdenfamily.com/index.cfm/2005/10/10/ColdFusion-Contest-Entry-Examined--Part-4">last entry</a> which also contains links to all the old entries as well.
+Welcome to (yet another) entry in the <a href="https://www.raymondcamden.com/2005/09/20/Contest-Shall-We-Play-a-Game">ColdFusion contest</a>. This is turning into a much bigger series than I imagined, but there is so much to learn from looking at how people solve problems. Are people getting bored yet? Check out the <a href="https://www.raymondcamden.com/2005/10/10/ColdFusion-Contest-Entry-Examined-Part-4">last entry</a> which also contains links to all the old entries as well.
 <!--more-->
 Our new entry can be viewed <a href="http://ray.camdenfamily.com/demos/contest1/entry5/contest1.cfm">here</a>. The code consists of two files. 
 

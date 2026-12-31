@@ -9,7 +9,7 @@ permalink: /2005/08/24/Dell-Hell-The-Finale
 guid: 724
 ---
 
-So it occured to me that I never got around to wrapping up the thread I started with <a href="http://ray.camdenfamily.com/index.cfm/2005/8/5/My-Day-In-HDell">My Day in H(D)ell</a>, <a href="http://ray.camdenfamily.com/index.cfm/2005/8/6/Dell-Update-Number-2432940">Dell Update Number 2,432,9400</a>, and <a href="http://ray.camdenfamily.com/index.cfm/2005/8/12/Dell-Update-Inifinity">Dell Update Infinity</a>.
+So it occured to me that I never got around to wrapping up the thread I started with <a href="https://www.raymondcamden.com/2005/08/05/My-Day-In-HDell">My Day in H(D)ell</a>, <a href="https://www.raymondcamden.com/2005/08/06/Dell-Update-Number-2432940">Dell Update Number 2,432,9400</a>, and <a href="https://www.raymondcamden.com/2005/08/12/Dell-Update-Inifinity">Dell Update Infinity</a>.
 
 It appears as if, for now anway, Dell <a href="http://publications.mediapost.com/index.cfm?fuseaction=Articles.showArticleHomePage&art_aid=33396">cares</a> about bloggers. Since I'm sure Dell is carefully scanning my blog, I thought I'd give a resolution to my battery issue.
 

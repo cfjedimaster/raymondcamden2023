@@ -10,7 +10,7 @@ guid: 5310
 ---
 
 <p>
-Ok, technically, the two topics mentioned in the subject have nothing to do with each other, but both were interesting things I ran into during my <a href="http://www.raymondcamden.com/2014/9/14/Video-My-top-features-of-ColdFusion-11">presentation</a> on Sunday so I thought I'd call them out.
+Ok, technically, the two topics mentioned in the subject have nothing to do with each other, but both were interesting things I ran into during my <a href="https://www.raymondcamden.com/2014/09/14/Video-My-top-features-of-ColdFusion-11">presentation</a> on Sunday so I thought I'd call them out.
 </p>
 <!--more-->
 <p>
@@ -29,7 +29,7 @@ This will loop over the array and while it is fewer than ten items long, actuall
 </p>
 
 <p>
-The next question I got was about the new struct format of query serialization. I blogged about this <a href="http://www.raymondcamden.com/2014/5/8/ColdFusion-11s-new-Struct-format-for-JSON-and-how-to-use-it-in-ColdFusion-10">back in May</a>. The question was - will this apply if the query is a subkey of the data being serialized? The answer is yes. I did <i>not</i> expect this and I'm happy it does work. An example:
+The next question I got was about the new struct format of query serialization. I blogged about this <a href="https://www.raymondcamden.com/2014/05/08/ColdFusion-11s-new-Struct-format-for-JSON-and-how-to-use-it-in-ColdFusion-10">back in May</a>. The question was - will this apply if the query is a subkey of the data being serialized? The answer is yes. I did <i>not</i> expect this and I'm happy it does work. An example:
 </p>
 
 <pre><code class="language-javascript">q = queryNew("name,age","varchar,integer");

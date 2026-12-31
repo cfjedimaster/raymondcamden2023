@@ -9,7 +9,7 @@ permalink: /2007/12/06/ServerMonitor-API-Example
 guid: 2519
 ---
 
-Back in June I wrote a quick <a href="http://www.raymondcamden.com/index.cfm/2007/6/14/ColdFusion-8-Server-Monitor-API">blog entry</a> on using the Server Monitor API. Most folks don't know that the cool Server Monitor in ColdFusion 8 is all driven by an underlying CFC API you can use in your own applications. I wrote up a quick demo of this I thought folks might find interesting.
+Back in June I wrote a quick <a href="https://www.raymondcamden.com/2007/06/15/ColdFusion-8-Server-Monitor-API">blog entry</a> on using the Server Monitor API. Most folks don't know that the cool Server Monitor in ColdFusion 8 is all driven by an underlying CFC API you can use in your own applications. I wrote up a quick demo of this I thought folks might find interesting.
 <!--more-->
 One of the API calls you can make is getRequestDetails. This returns a (possibly) large array of data about each and every single request your site has served up. Requests are organized into array items by template. You get quite a bit of information. The last time the request was made. How many times it erred. When the last error occurred. The last, average, min, and max request times. Etc. With this in mind I wrote up a file that would grab all requests that were last run in the past 3 minutes. My server is busy so this gave a good result set. You may have to tweak that number for your own box. Here is the code:
 
@@ -75,6 +75,6 @@ Here is a screen shot. Click for a large version. I hid my physical paths:
 <a href="http://www.coldfusionjedi.com/images/1206.png">
 <img src="https://static.raymondcamden.com/images/cfjedi/1206small.png"></a>
 
-The reason for the replace is to handle the bug I <a href="http://www.coldfusionjedi.com/index.cfm/2007/12/3/Interesting-display-bug-with-CF8-HTML-Grid">blogged</a> about a few days ago. 
+The reason for the replace is to handle the bug I <a href="https://www.raymondcamden.com/2007/12/03/Interesting-display-bug-with-CF8-HTML-Grid">blogged</a> about a few days ago. 
 
 Tomorrow I'll demonstrate another example of using the API. Enjoy.

@@ -9,7 +9,7 @@ permalink: /2007/10/26/Sprys-Confirmation-Validation
 guid: 2437
 ---
 
-A few days ago I blogged about <a href="http://www.raymondcamden.com/index.cfm/2007/10/21/Sprys-Password-Validation">Spry's password validation</a>. It is an impressive little widget giving you nice control over how strong your password needs to be. Today I'm going to demonstrate the confirmation widget.
+A few days ago I blogged about <a href="https://www.raymondcamden.com/2007/10/21/Sprys-Password-Validation">Spry's password validation</a>. It is an impressive little widget giving you nice control over how strong your password needs to be. Today I'm going to demonstrate the confirmation widget.
 <!--more-->
 As you can guess - this is simply a widget that will enforce validation of a password. This widget can either work with a simple password field, or with <a href="http://labs.adobe.com/technologies/spry/articles/password_overview/index.html">Spry's password wdiget</a>. Since I assume most folks will want to use both, my example will follow that format. As with the other widgets I covered - you include a JavaScript and CSS file:
 

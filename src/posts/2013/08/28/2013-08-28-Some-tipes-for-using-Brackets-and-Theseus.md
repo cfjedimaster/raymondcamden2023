@@ -21,7 +21,7 @@ Turns out it was under the File menu, and already enabled:
 
 So given a simple HTML page (and yes, Theseus will work with JavaScript embedded in an HTML page, which is nice!), you can click the Live Development icon and you should be good to go.
 
-Consider the following code. It is a simple example of the HTML5 Datalist control bound to server side data (<a href="http://www.raymondcamden.com/index.cfm/2012/6/14/Example-of-a-dynamic-HTML5-datalist-control">blog post</a>).
+Consider the following code. It is a simple example of the HTML5 Datalist control bound to server side data (<a href="https://www.raymondcamden.com/2012/06/14/example-of-a-dynamic-html5-datalist-control">blog post</a>).
 
 <script src="https://gist.github.com/cfjedimaster/6368014.js"></script>
 

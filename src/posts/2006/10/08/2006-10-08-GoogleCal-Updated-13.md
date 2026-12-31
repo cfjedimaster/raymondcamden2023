@@ -11,7 +11,7 @@ guid: 1574
 
 I've updated <a href="http://ray.camdenfamily.com/projects/googlecal/">GoogleCal</a> - my ColdFusion API for Google's Calendar service. It now "officially" supports adding events. I also added code to retrieve all the calendars for a user. 
 
-Let me take this opportunity to once again complain about Google's API. I've already <a href="http://ray.camdenfamily.com/index.cfm/2006/9/28/GoogleCal-beta">complained</a> about their Add Entry API (it requires 3 HTTP calls). 
+Let me take this opportunity to once again complain about Google's API. I've already <a href="https://www.raymondcamden.com/2006/09/28/GoogleCal-beta">complained</a> about their Add Entry API (it requires 3 HTTP calls). 
 
 Today I discovered yet another issue. To get a calendar, let's say calendar A, you have a URL X. This URL does not require authentication, which by itself is a cool idea. It means you can share the URL with others. However - that is the <b>only</b> URL you have. There is no option to use a URL that requires authentication.
 

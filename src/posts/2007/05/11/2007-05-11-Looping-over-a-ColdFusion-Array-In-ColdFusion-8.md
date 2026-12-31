@@ -9,7 +9,7 @@ permalink: /2007/05/11/Looping-over-a-ColdFusion-Array-In-ColdFusion-8
 guid: 2026
 ---
 
-Wednesday I <a href="http://ray.camdenfamily.com/index.cfm/2007/5/9/Variable-Type-Gotchas--ColdFusion-Arrays-and-Missing-Indexes">blogged </a> about ColdFusion arrays and today I got permission to mention another new feature in ColdFusion 8 - Array-based CFLOOP. In the past you would loop over an array like so:
+Wednesday I <a href="https://www.raymondcamden.com/2007/05/09/Variable-Type-Gotchas-ColdFusion-Arrays-and-Missing-Indexes">blogged </a> about ColdFusion arrays and today I got permission to mention another new feature in ColdFusion 8 - Array-based CFLOOP. In the past you would loop over an array like so:
 
 <code>
 &lt;cfloop index="x" from="1" to="#arrayLen(arr)#"&gt;

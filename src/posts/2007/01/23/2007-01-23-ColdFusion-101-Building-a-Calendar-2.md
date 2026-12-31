@@ -9,9 +9,9 @@ permalink: /2007/01/23/ColdFusion-101-Building-a-Calendar-2
 guid: 1792
 ---
 
-One of my most popular posts was one I did almost a year and a half ago: <a href="http://ray.camdenfamily.com/index.cfm/2005/8/31/ColdFusion-101-Building-a-Calendar">Buildig a Calendar</a>. It was a simple post describing how to create a calendar in ColdFusion. I've gotten numerous requests to follow up on it. The main request is to show how to include events on the calendar. I've been avoiding showing that as I was worried any example would be too tied to a particular data model. But after a few more requests, I've decided to get over it and just do it.
+One of my most popular posts was one I did almost a year and a half ago: <a href="https://www.raymondcamden.com/2005/08/31/ColdFusion-101-Building-a-Calendar">Buildig a Calendar</a>. It was a simple post describing how to create a calendar in ColdFusion. I've gotten numerous requests to follow up on it. The main request is to show how to include events on the calendar. I've been avoiding showing that as I was worried any example would be too tied to a particular data model. But after a few more requests, I've decided to get over it and just do it.
 <!--more-->
-First though I'm going to talk about how I converted the code in the <a href="http://ray.camdenfamily.com/index.cfm/2005/8/31/ColdFusion-101-Building-a-Calendar">previous blog entry</a> into a custom tag. Then I'm going to add a new feature. Most calendars will show the days before and after the current month. My code simply filled these days with an empty cell. 
+First though I'm going to talk about how I converted the code in the <a href="https://www.raymondcamden.com/2005/08/31/ColdFusion-101-Building-a-Calendar">previous blog entry</a> into a custom tag. Then I'm going to add a new feature. Most calendars will show the days before and after the current month. My code simply filled these days with an empty cell. 
 
 So first let me cover the "custom tag" conversion. Luckily this was nothing more than taking my old code and saving it as a file named calendar.cfm. (Boy do I like it when things are easy.) The next change I made was to make the date an attribute. My previous code worked on the current month. My custom tag allows you to pass in any month. Again this was simple. I added the following to the beginning of my tag:
 

@@ -9,7 +9,7 @@ permalink: /2005/10/19/Followup-to-SysCon-Issue
 guid: 859
 ---
 
-So, last night I <a href="http://ray.camdenfamily.com/index.cfm/2005/10/19/Should-I-Be-Honored-or-Offended">blogged</a> about how one of my articles was being reprinted at Sys-Con without my permission. I got a lot of feedback from that posting (thanks everyone), and this morning I got a personal email from the group publisher for Sys-Con. We had breakfast and he explained that what had happaned was that the article was picked out as a <i>potential</i> article for republication, with my permission, but that the web team had thought permission was already granted. 
+So, last night I <a href="https://www.raymondcamden.com/2005/10/19/Should-I-Be-Honored-or-Offended">blogged</a> about how one of my articles was being reprinted at Sys-Con without my permission. I got a lot of feedback from that posting (thanks everyone), and this morning I got a personal email from the group publisher for Sys-Con. We had breakfast and he explained that what had happaned was that the article was picked out as a <i>potential</i> article for republication, with my permission, but that the web team had thought permission was already granted. 
 
 I did not think that there was anything malicious in what happaned, and it does seem like this is a mistake. A bad mistake - but a mistake. I did ask that the article be removed (how else will I pay for the 200 inch flat screen HDTV if I don't get my google adsense checks??) and was told that it would happen soon.
 

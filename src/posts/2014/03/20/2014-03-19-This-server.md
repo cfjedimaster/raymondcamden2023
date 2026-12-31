@@ -10,7 +10,7 @@ guid: 5179
 ---
 
 <p>
-A few days ago I <a href="http://www.raymondcamden.com/index.cfm/2014/3/14/This-blog">blogged</a> about how I was unhappy with the stability of my blog. I discussed how I was looking to simplify and reduce the "moving parts" here and that as part of that plan, I was going to switch to a static site.
+A few days ago I <a href="https://www.raymondcamden.com/2014/03/14/This-blog">blogged</a> about how I was unhappy with the stability of my blog. I discussed how I was looking to simplify and reduce the "moving parts" here and that as part of that plan, I was going to switch to a static site.
 </p>
 <!--more-->
 <p>

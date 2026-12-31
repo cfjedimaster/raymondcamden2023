@@ -9,9 +9,9 @@ permalink: /2009/02/03/Using-jQuery-and-ColdFusion-to-create-an-autolink-for-def
 guid: 3219
 ---
 
-A few days ago I <a href="http://www.raymondcamden.com/index.cfm/2009/1/31/Using-jQuery-and-ColdFusion-to-create-an-autolink-for-definition-application">blogged</a> an experiment where I used jQuery and ColdFusion to dynamically hot link certain words on a web page to a definition. At the end of the article I talked about how I had trouble using jQuery UI and decided to use cfwindow instead. Later in the week I dug deeper into jQuery UI (see related articles below) and got things working nicely. I thought it would be nice to return to the original application and update it to use the jQuery Dialog widget.
+A few days ago I <a href="https://www.raymondcamden.com/2009/01/31/Using-jQuery-and-ColdFusion-to-create-an-autolink-for-definition-application">blogged</a> an experiment where I used jQuery and ColdFusion to dynamically hot link certain words on a web page to a definition. At the end of the article I talked about how I had trouble using jQuery UI and decided to use cfwindow instead. Later in the week I dug deeper into jQuery UI (see related articles below) and got things working nicely. I thought it would be nice to return to the original application and update it to use the jQuery Dialog widget.
 <!--more-->
-Turns out the modifications were pretty minor. If you remember my <a href="http://www.coldfusionjedi.com/index.cfm/2009/2/2/Creating-a-Dialog-with-jQuery-UI-2">last entry</a> on jQuery Dialog, we can use the constructor function to prepare a div to be used as the widget. I took the existing $(document).ready function add modified it:
+Turns out the modifications were pretty minor. If you remember my <a href="https://www.raymondcamden.com/2009/02/02/Creating-a-Dialog-with-jQuery-UI-2">last entry</a> on jQuery Dialog, we can use the constructor function to prepare a div to be used as the widget. I took the existing $(document).ready function add modified it:
 
 <code>
 $(document).ready(function(){

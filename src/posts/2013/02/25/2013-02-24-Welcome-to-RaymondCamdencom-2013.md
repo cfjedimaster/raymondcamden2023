@@ -9,7 +9,7 @@ permalink: /2013/02/25/Welcome-to-RaymondCamdencom-2013
 guid: 4864
 ---
 
-A few weeks ago I <a href="http://www.raymondcamden.com/index.cfm/2013/2/12/Ten-Years-Ago-Today">warned</a> you that I'd be updating the site with a new design, and this weekend I deployed it. For the most part everything should work the same, but if you encounter any bugs or other problems, let me know.
+A few weeks ago I <a href="https://www.raymondcamden.com/2013/02/12/Ten-Years-Ago-Today">warned</a> you that I'd be updating the site with a new design, and this weekend I deployed it. For the most part everything should work the same, but if you encounter any bugs or other problems, let me know.
 <!--more-->
 One of the big changes was the removal of the 'pop up' window for commenting. I now use an inline form that uses Ajax to do validation. That worked well until I needed to reload the page and focus on your comment. Luckily this StackOverflow question demonstrated how to do that: <a href="http://stackoverflow.com/questions/1589799/how-to-force-a-page-to-reload-if-all-what-was-changed-in-url-is-hash">How to force a page to reload if all what was changed in url is hash?</a>
 

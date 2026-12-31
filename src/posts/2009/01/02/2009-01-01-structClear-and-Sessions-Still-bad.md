@@ -9,7 +9,7 @@ permalink: /2009/01/02/structClear-and-Sessions-Still-bad
 guid: 3174
 ---
 
-In <a href="http://www.raymondcamden.com/index.cfm/2009/1/1/Ask-a-Jedi-cflogout-session-variables-and-the-back-button">yesterday's blog post</a> about cflogout, sessions, and the back button, there was a passing discussion about the structClear function and sessions. Phillip Senn asked if it was safe to use it on the session scope. It seems like it should be as long as you remember that this will not <b>end</b> the session but simply clear the current values.
+In <a href="https://www.raymondcamden.com/2009/01/01/Ask-a-Jedi-cflogout-session-variables-and-the-back-button">yesterday's blog post</a> about cflogout, sessions, and the back button, there was a passing discussion about the structClear function and sessions. Phillip Senn asked if it was safe to use it on the session scope. It seems like it should be as long as you remember that this will not <b>end</b> the session but simply clear the current values.
 <!--more-->
 In the past, the warnings against structClear used to mention that clearing the session would also cause the "special" session variables: CFID, CFTOKEN, and SESSIONID, to be nuked. You can see that described here in this tech note: <a href="http://kb.adobe.com/selfservice/viewContent.do?externalId=tn_17479">ColdFusion 4.5 and the StructClear(Session) Function</a>
 

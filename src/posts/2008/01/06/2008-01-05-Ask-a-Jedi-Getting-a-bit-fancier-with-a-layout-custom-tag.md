@@ -13,7 +13,7 @@ John asks:
 
 <blockquote>
 <p>
-Somewhere about a year ago, I found an <a href="http://www.raymondcamden.com/index.cfm/2007/9/3/ColdFusion-custom-tag-for-layout-example">article</a> on using a layout.cfm page "custom tag" to layout the template
+Somewhere about a year ago, I found an <a href="https://www.raymondcamden.com/2007/09/03/ColdFusion-custom-tag-for-layout-example">article</a> on using a layout.cfm page "custom tag" to layout the template
 for the site. I include a header, menu and footer. I wrap this around all my pages and volia we have a fairly robust template engine. Only now with all the power of the cfc and a huge whole in my plan, I need a new way to do this layout. I need to be able to create different layouts in the content area, but make them reusable through out the site.
 
 With the simple cfcase value="start" and end option I do not have a way to specify the or dynamically call a different layout page without having to write an entire new layout page with that code in there. If that is the best way I can do that but, there has to be a way to make it and I can not wrap my brain around that process.

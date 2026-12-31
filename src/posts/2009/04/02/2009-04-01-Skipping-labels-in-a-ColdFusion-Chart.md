@@ -9,7 +9,7 @@ permalink: /2009/04/02/Skipping-labels-in-a-ColdFusion-Chart
 guid: 3301
 ---
 
-Earlier this week I <a href="http://www.raymondcamden.com/index.cfm/2009/3/30/Ask-a-Jedi-CFCHART-and-Scaling-to-Decimal-Points">blogged</a> about an issue with ColdFusion charting and scaling to decimal points. While working on the solution, I did a small tweak to the x-axis to the turn the labels vertical. Why? Look what happens when there isn't enough room for the x-axis labels:
+Earlier this week I <a href="https://www.raymondcamden.com/2009/03/30/Ask-a-Jedi-CFCHART-and-Scaling-to-Decimal-Points">blogged</a> about an issue with ColdFusion charting and scaling to decimal points. While working on the solution, I did a small tweak to the x-axis to the turn the labels vertical. Why? Look what happens when there isn't enough room for the x-axis labels:
 
 <img src="https://static.raymondcamden.com/images/cfjedi//Picture%20147.png">
 
@@ -19,7 +19,7 @@ I discovered another option - oddly placed (odd to me anyway) in the "Group" sec
 
 <img src="https://static.raymondcamden.com/images/cfjedi//Picture 148.png">
 
-Skip labels does pretty much what is says - skips labels. Setting it to 1 means it will skip every other label. So using the same data we did from the <a href="http://www.coldfusionjedi.com/index.cfm/2009/3/30/Ask-a-Jedi-CFCHART-and-Scaling-to-Decimal-Points">previous</a> blog entry, I modified the style xml like so:
+Skip labels does pretty much what is says - skips labels. Setting it to 1 means it will skip every other label. So using the same data we did from the <a href="https://www.raymondcamden.com/2009/03/30/Ask-a-Jedi-CFCHART-and-Scaling-to-Decimal-Points">previous</a> blog entry, I modified the style xml like so:
 
 <code>
 &lt;xAxis&gt;

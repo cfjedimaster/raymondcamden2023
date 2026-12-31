@@ -15,7 +15,7 @@ This weekend I began work on a <a href="http://www.caniuse.com">CanIUse</a> exte
 
 For the most part, I was done, but I was dreading the rest of the work. Why? I knew I'd have to build out the support table by hand. It would be a slow, laborious process and I wasn't looking forward to it. (And in fact, I considered just plopping it up on GitHub and asking for help.)
 
-This morning though I decided to just power through it and get it done. Before I went too far though I thought it might be cool if I could get a JavaScript templating engine working. I've <a href="http://www.raymondcamden.com/index.cfm/2012/4/19/Demo-of-Handlebars-and-why-you-should-consider-a-templating-engine">blogged</a> about this before and I knew it could be a big help if I could get it working within Brackets. 
+This morning though I decided to just power through it and get it done. Before I went too far though I thought it might be cool if I could get a JavaScript templating engine working. I've <a href="https://www.raymondcamden.com/2012/04/19/Demo-of-Handlebars-and-why-you-should-consider-a-templating-engine">blogged</a> about this before and I knew it could be a big help if I could get it working within Brackets. 
 
 I spent a bit of time attempting to get this working when Adam Lehman tweeted at me that <a href="https://github.com/janl/mustache.js/">Mustache.js</a> was included in Brackets. 
 

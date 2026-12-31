@@ -40,7 +40,7 @@ One at a time, here we go.
 &lt;/cfif&gt;
 </code>
 
-I begin by including a UDF library, which in this case is one UDF, <a href="http://www.cflib.org/udf/CSVtoArray">CSVtoArray</a>. I define my log file with a hard coded pointer to the file I want to parse and my local CF install. (Yes, there is a <a href="http://www.raymondcamden.com/index.cfm/2009/2/11/Determining-the-location-of-ColdFusions-log-files">way</a> to find that path dynamically.) I then do a quick sanity check to ensure the file actually exists. Moving on...
+I begin by including a UDF library, which in this case is one UDF, <a href="http://www.cflib.org/udf/CSVtoArray">CSVtoArray</a>. I define my log file with a hard coded pointer to the file I want to parse and my local CF install. (Yes, there is a <a href="https://www.raymondcamden.com/2009/02/11/Determining-the-location-of-ColdFusions-log-files">way</a> to find that path dynamically.) I then do a quick sanity check to ensure the file actually exists. Moving on...
 
 <code>
 &lt;!--- our data, in line form ---&gt;

@@ -9,7 +9,7 @@ permalink: /2008/07/12/iPhone-20-Apps-my-thoughts-so-far
 guid: 2929
 ---
 
-So after all the <a href="http://www.raymondcamden.com/index.cfm/2008/7/11/So-far-iPhone-20-is-DOA">drama</a> yesterday, I did get to play a bit the App Store. Here are my impressions, and a tip or two, so far.
+So after all the <a href="https://www.raymondcamden.com/2008/07/11/So-far-iPhone-20-is-DOA">drama</a> yesterday, I did get to play a bit the App Store. Here are my impressions, and a tip or two, so far.
 <!--more-->
 The first issue I ran into was syncing. No matter what I did, I could not get apps downloaded in iTunes to sync over to the iPhone. <b>However</b> - when I downloaded via the iPhone and it was an app I had synced before, the iPhone recognized I had already bought the app and asked if I wanted to get it again. So far though I've yet to be able to go from iTunes to iPhone. 
 

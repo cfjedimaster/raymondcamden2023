@@ -99,7 +99,7 @@ So - what happens when I click and the geolocation works? Basically I start sett
 
 <p>
 
-Here comes the cool part - and it's something I discovered when I was working on my <a href="http://www.raymondcamden.com/2011/11/4/Latest-Mobile-app--WTFRU">last mobile application</a>. While Google provides a very detailed driving direction response, if you just want to not worry about the data and just display it, Google can do it for you. The result is great:
+Here comes the cool part - and it's something I discovered when I was working on my <a href="https://www.raymondcamden.com/2011/11/04/Latest-Mobile-app-WTFRU">last mobile application</a>. While Google provides a very detailed driving direction response, if you just want to not worry about the data and just display it, Google can do it for you. The result is great:
 
 <p>
 

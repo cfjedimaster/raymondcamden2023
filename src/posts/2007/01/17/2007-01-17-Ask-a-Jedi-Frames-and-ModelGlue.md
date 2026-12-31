@@ -38,7 +38,7 @@ In case folks are curious - these frames come from the ColdFusion administrator 
 
 So to make this absolutely crystal clear - there is nothing special about using frames or AJAX requests in Model-Glue. Just remember your URL format (index.cfm?event=X) and use it for your links. 
 
-p.s. Don't forget Model-Glue has a set of <a href="http://ray.camdenfamily.com/index.cfm/2006/6/2/ModelGlue-What-is-reserved-in-the-view-state">predefined</a> variables in the viewState, including one for index.cfm?event=. So technically, to make a link to event X, you would normally use this:
+p.s. Don't forget Model-Glue has a set of <a href="https://www.raymondcamden.com/2006/06/02/ModelGlue-What-is-reserved-in-the-view-state">predefined</a> variables in the viewState, including one for index.cfm?event=. So technically, to make a link to event X, you would normally use this:
 
 <code>
 &lt;cfoutput&gt;

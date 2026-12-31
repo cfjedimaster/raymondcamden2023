@@ -9,7 +9,7 @@ permalink: /2005/10/24/ColdFusion-Contest-Final-Entries
 guid: 866
 ---
 
-So, this contest has taken <i>way</i> longer than I thought it would, but that just speaks to how many responses I got, which I think is a good thing. If you haven't looked at the <a href="http://ray.camdenfamily.com/index.cfm/2005/10/12/ColdFusion-Contest-Entry-Examined--Part-5">previous entries</a>, I suggest that you do so. I'm going to quickly link to and point out the final two entries, and tonight I will pick a winner. (Along with releasing Starfish Version 0 hopefully.)
+So, this contest has taken <i>way</i> longer than I thought it would, but that just speaks to how many responses I got, which I think is a good thing. If you haven't looked at the <a href="https://www.raymondcamden.com/2005/10/12/ColdFusion-Contest-Entry-Examined-Part-5">previous entries</a>, I suggest that you do so. I'm going to quickly link to and point out the final two entries, and tonight I will pick a winner. (Along with releasing Starfish Version 0 hopefully.)
 
 The <a href="http://ray.camdenfamily.com/demos/contest1/entry6">first entry</a> works pretty well, and has an interesting feature. If it catches you fibbing about your number, it will call you a lier. Nice. One thing I noticed about this sample is an odd use of "this" in the code. Here is a sample that I've mashed together:
 

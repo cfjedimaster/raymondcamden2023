@@ -36,7 +36,7 @@ By plumbing I mean the low level things ColdFusion 8 does to support Ajax. This 
 
 What does that leave? Well, widgets for one, but we also have a whole other area that CFAjax doesn't really cover - manipulation. jQuery is definitely the winner here. Period. If you want to work with the DOM in any way, then jQuery has you covered.  
 
-UI widgets... well, that's another matter. You most likely read my blog entries on jQuery and UI widgets (<a href="http://www.raymondcamden.com/index.cfm/2009/2/2/Creating-a-Dialog-with-jQuery-UI-2">my last entry on jQuery dialog</a>). If I remember right, there are about 5-6 jQuery widgets now. ColdFusion has a window, a pod, a grid, a slider, a tree, and I am probably forgetting one, but, about the same number of components. When it comes to ease of use, I think CFAjax is the clear winner. Don't get me wrong, jQuery makes it easy, but if you don't know JavaScript, you can't beat this:
+UI widgets... well, that's another matter. You most likely read my blog entries on jQuery and UI widgets (<a href="https://www.raymondcamden.com/2009/02/02/Creating-a-Dialog-with-jQuery-UI-2">my last entry on jQuery dialog</a>). If I remember right, there are about 5-6 jQuery widgets now. ColdFusion has a window, a pod, a grid, a slider, a tree, and I am probably forgetting one, but, about the same number of components. When it comes to ease of use, I think CFAjax is the clear winner. Don't get me wrong, jQuery makes it easy, but if you don't know JavaScript, you can't beat this:
 
 <code>
 &lt;cfwindow source="some.cfm" /&gt;

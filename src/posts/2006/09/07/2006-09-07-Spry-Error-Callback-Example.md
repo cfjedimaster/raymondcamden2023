@@ -11,7 +11,7 @@ guid: 1519
 
 Today's entry is from a guest blogger. Now before folks get all excited, I don't have a "real" concept of guest blogging here. Rather - he had a good problem with Spry and he shared his solution with me. He doesn't have a blog yet (hmm, someone should consider making a service so it is easy for folks to use BlogCFC w/o needing a real host, hmmm indeed) so I said I'd blog it for him. 
 
-Daniel Budde II (wraith) had this to share about error handling in Spry. I <a href="http://ray.camdenfamily.com/index.cfm/2006/7/14/New-features-in-Spry">blogged</a> about states in Spry before - and there is a simple way to create an error state for Spry, but what if you want a more controlled result for Spry?
+Daniel Budde II (wraith) had this to share about error handling in Spry. I <a href="https://www.raymondcamden.com/2006/07/14/New-features-in-Spry">blogged</a> about states in Spry before - and there is a simple way to create an error state for Spry, but what if you want a more controlled result for Spry?
 
 From Daniel:<br/>
 

@@ -10,7 +10,7 @@ guid: 5092
 ---
 
 <p>
-A few weeks ago a reader asked if I had ever designed a quiz for <a href="http://www.jquerymobile.com">jQuery Mobile</a>. While I had not, I spent some time thinking about how a quiz could be designed as well as how a generic library could help automate it. I've built a demo I'd like to share with folks. It is definitely "First Draft" (but hey, it <a href="http://www.raymondcamden.com/index.cfm/2013/12/2/I-wish-I-had-linted-before">lints</a>!) so feel free to tear it apart and suggest improvements.
+A few weeks ago a reader asked if I had ever designed a quiz for <a href="http://www.jquerymobile.com">jQuery Mobile</a>. While I had not, I spent some time thinking about how a quiz could be designed as well as how a generic library could help automate it. I've built a demo I'd like to share with folks. It is definitely "First Draft" (but hey, it <a href="https://www.raymondcamden.com/2013/12/02/I-wish-I-had-linted-before">lints</a>!) so feel free to tear it apart and suggest improvements.
 </p>
 <!--more-->
 <p>

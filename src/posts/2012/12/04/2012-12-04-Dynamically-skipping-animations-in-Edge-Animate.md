@@ -13,7 +13,7 @@ As much as I like animation, sometimes less is more. I know we've all seen cool 
 <!--more-->
 I began by creating an incredibly simple animation. I added a text box that flew in and increased in size. The entire animation stretched out over 3 seconds. Take a gander at the demo here: <a href="http://www.raymondcamden.com/demos/2012/dec/4/welcomeproject2/">http://www.raymondcamden.com/demos/2012/dec/4/welcomeproject2/</a>
 
-Amazing, right? I know, I'm wasting my time as a developer when I should be in the interactive design business. Ok, that aside, the first thing I did was disable autoplay and created a "creationComplete" event handler. I discussed this earlier in another blog post: <a href="http://www.raymondcamden.com/index.cfm/2012/11/7/Datadriven-Edge-Animate-projects">Data-driven Edge Animate Projects</a>.
+Amazing, right? I know, I'm wasting my time as a developer when I should be in the interactive design business. Ok, that aside, the first thing I did was disable autoplay and created a "creationComplete" event handler. I discussed this earlier in another blog post: <a href="https://www.raymondcamden.com/2012/11/07/datadriven-edge-animate-projects">Data-driven Edge Animate Projects</a>.
 
 At this point I've got an animation that won't do anything, so I need to build that logic in. I decided to use window.sessionStorage as a simple way to note that you've already seen the animation. There's many other options I could have used, like cookies, but I figured this was the quickest, simplest way of doing it. Let's take a look at the code.
 

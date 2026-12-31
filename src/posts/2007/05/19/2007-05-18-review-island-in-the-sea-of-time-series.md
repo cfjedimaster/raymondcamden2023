@@ -11,7 +11,7 @@ guid: 2050
 
 <a href="https://www.amazon.com/dp/0451456750?tag=raymondcamden-20" rel="sponsored nofollow">Island in the Sea of Time on Amazon</a>
 
-A few weeks ago I finished the "Island in the Sea of Time" series. This is a trilogy by S. M. Stirling. If you read my <a href="http://ray.camdenfamily.com/index.cfm/2006/2/7/Review-Dies-the-Fire-by-S-M-Stirling">review</a> of "Dies the Fire", then you know that I enjoy his stories but find his writing a bit lacking. What is interesting is that this series, which is older than the other books I read by Stirling, is much better written than his newer books. 
+A few weeks ago I finished the "Island in the Sea of Time" series. This is a trilogy by S. M. Stirling. If you read my <a href="https://www.raymondcamden.com/2006/02/07/review-dies-the-fire-by-s-m-stirling">review</a> of "Dies the Fire", then you know that I enjoy his stories but find his writing a bit lacking. What is interesting is that this series, which is older than the other books I read by Stirling, is much better written than his newer books. 
 
 The premise is rather simple. Some event engulfs the island of Nantucket and sends the island (and all it's inhabitants) back in time three thousand years. The series details how the islanders survive and begin to deal with the world around them. Unlike Stirling's other books where he seems to spend pages upon pages talking about grass (seriously), this series has a great deal more action and excitement to it. 
 

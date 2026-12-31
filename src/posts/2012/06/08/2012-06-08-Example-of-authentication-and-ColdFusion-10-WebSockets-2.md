@@ -9,7 +9,7 @@ permalink: /2012/06/08/Example-of-authentication-and-ColdFusion-10-WebSockets-2
 guid: 4644
 ---
 
-So last week I <a href="http://www.raymondcamden.com/index.cfm/2012/6/1/Examples-of-authentication-and-ColdFusion-10-WebSockets">wrote</a> a blog entry talking about how to add authentication to an application using WebSockets under ColdFusion 10. I discussed how there were two main ways of doing it. The previous entry discussed onWSAuthenticate, where authentication is done via JavaScript after the client has already viewed the page. In this entry I'll discuss the second mode, called "Single Sign On" mode.
+So last week I <a href="https://www.raymondcamden.com/2012/06/01/Examples-of-authentication-and-ColdFusion-10-WebSockets">wrote</a> a blog entry talking about how to add authentication to an application using WebSockets under ColdFusion 10. I discussed how there were two main ways of doing it. The previous entry discussed onWSAuthenticate, where authentication is done via JavaScript after the client has already viewed the page. In this entry I'll discuss the second mode, called "Single Sign On" mode.
 <!--more-->
 Single Sign On mode, or SSO for short, is basically a way to have your websocket code recognize an already existing login. However, this does not work with just any regular session-based login. You must make use of cflogin. I have to admit that it has been a little while since I used this feature in ColdFusion. Luckily though once you make use of it, it "just works", which is always a good thing. 
 
@@ -19,7 +19,7 @@ Let's begin with my Application.cfc file. In order for cflogin-based authenticat
 
 Note that our authentication here is rather trivial. If you pass in a username of admin or bob, you're kosher. If you pass in admin, we also set your roles to admin. I'm not going to bother sharing the code for login.cfm, it will be part of the zip attached to the entry, but all it has is a simple form.
 
-Now - once you login - you can run the main index.cfm. This script has a basic WebCocket 'chat' setup where you select a category of messages you want to receive and then start messaging. Unlike the <a href="http://www.raymondcamden.com/index.cfm/2012/6/1/Examples-of-authentication-and-ColdFusion-10-WebSockets">previous demo</a>, I am <b>not</b> running the authenticate API as I'm already logged in, or should be. 
+Now - once you login - you can run the main index.cfm. This script has a basic WebCocket 'chat' setup where you select a category of messages you want to receive and then start messaging. Unlike the <a href="https://www.raymondcamden.com/2012/06/01/Examples-of-authentication-and-ColdFusion-10-WebSockets">previous demo</a>, I am <b>not</b> running the authenticate API as I'm already logged in, or should be. 
 
 <script src="https://gist.github.com/2896136.js?file=gistfile1.cfm"></script>
 

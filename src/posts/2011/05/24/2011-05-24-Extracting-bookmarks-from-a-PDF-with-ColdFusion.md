@@ -21,7 +21,7 @@ Hey Ray is there any code using jquery/coldfusion/java, a way we can extract the
 <!--more-->
 <p>
 
-Via CFPDF, this is not possible. As you know, CFPDF supports DDX, which talks to an embedded LCDS instance. But the DDX support is a bit limited. That's not terrible considering how much LCSD costs. One thing I'm fairly sure LCDS can do is extract bookmarks, but this is not possible within ColdFusion. On a whim though I decided to look at iText. I <a href="http://www.raymondcamden.com/index.cfm/2011/5/6/Anyone-playing-with-iText-and-ColdFusion">blogged</a> about this a few weeks ago and thought I'd check to see if it was possible. Turns out - it was incredibly easy. Check it out:
+Via CFPDF, this is not possible. As you know, CFPDF supports DDX, which talks to an embedded LCDS instance. But the DDX support is a bit limited. That's not terrible considering how much LCSD costs. One thing I'm fairly sure LCDS can do is extract bookmarks, but this is not possible within ColdFusion. On a whim though I decided to look at iText. I <a href="https://www.raymondcamden.com/2011/05/06/Anyone-playing-with-iText-and-ColdFusion">blogged</a> about this a few weeks ago and thought I'd check to see if it was possible. Turns out - it was incredibly easy. Check it out:
 
 <p>
 

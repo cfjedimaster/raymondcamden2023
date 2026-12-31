@@ -9,7 +9,7 @@ permalink: /2006/12/19/Session-metrics-with-Applicationcfc
 guid: 1724
 ---
 
-A few months ago I blogged (<a href="http://ray.camdenfamily.com/index.cfm/2006/10/20/How-ColdFusion-can-save-you-business">How ColdFusion can save your business</a>) about how you can use the onSessionEnd feature of Application.cfc to track the success of your ecommerce site. Today I thought I'd follow up with another example that can be useful for measuring the success of your web site.
+A few months ago I blogged (<a href="https://www.raymondcamden.com/2006/10/20/How-ColdFusion-can-save-you-business">How ColdFusion can save your business</a>) about how you can use the onSessionEnd feature of Application.cfc to track the success of your ecommerce site. Today I thought I'd follow up with another example that can be useful for measuring the success of your web site.
 <!--more-->
 Most web log programs will provide information about user sessions on your site. Each program has it's own voodoo to determine what a "session", but by applying their rules they can tell you things like what pages were used to enter the site - what pages were hit last, and how long the user spent on the site. 
 

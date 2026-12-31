@@ -10,7 +10,7 @@ guid: 5116
 ---
 
 <p>
-A few weeks ago I <a href="http://www.raymondcamden.com/index.cfm/2013/10/22/Moving-from-dynamic-to-static-with-Harp">blogged</a> about <a href="http://harpjs.com">HarpJS</a>, a static site builder that lets you have the benefits of a dynamic web app during development and the simplicity of a static site for deployment. I've been thinking about Harp, and tools like it, quite a bit since then (see my <a href="http://flippinawesome.org/2013/12/16/moving-to-static-and-keeping-your-toys/">recent article</a> for flippin' awesome) and I decided to try a few things during the break. What follows is a proof of concept, an experiment, please note that there are probably <i>far</i> better ways to do what I did, but on the off chance this may help others, I thought I'd share.
+A few weeks ago I <a href="https://www.raymondcamden.com/2013/10/22/Moving-from-dynamic-to-static-with-Harp">blogged</a> about <a href="http://harpjs.com">HarpJS</a>, a static site builder that lets you have the benefits of a dynamic web app during development and the simplicity of a static site for deployment. I've been thinking about Harp, and tools like it, quite a bit since then (see my <a href="http://flippinawesome.org/2013/12/16/moving-to-static-and-keeping-your-toys/">recent article</a> for flippin' awesome) and I decided to try a few things during the break. What follows is a proof of concept, an experiment, please note that there are probably <i>far</i> better ways to do what I did, but on the off chance this may help others, I thought I'd share.
 </p>
 <!--more-->
 <p>

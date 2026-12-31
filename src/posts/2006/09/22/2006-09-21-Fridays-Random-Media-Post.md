@@ -9,7 +9,7 @@ permalink: /2006/09/22/Fridays-Random-Media-Post
 guid: 1548
 ---
 
-<img src="http://ray.camdenfamily.com/images/jericho.jpg" align="left" hspace="5"> I've posted before about my fondness for the <a href="http://ray.camdenfamily.com/index.cfm/2006/8/21/TEOTWAWKI-A-good-Monday-post">end of the world</a>, so I decided to tune into <a href="http://www.cbs.com/primetime/jericho/">Jericho</a> this week. How could I not? It had nukes!
+<img src="http://ray.camdenfamily.com/images/jericho.jpg" align="left" hspace="5"> I've posted before about my fondness for the <a href="https://www.raymondcamden.com/2006/08/21/TEOTWAWKI-A-good-Monday-post">end of the world</a>, so I decided to tune into <a href="http://www.cbs.com/primetime/jericho/">Jericho</a> this week. How could I not? It had nukes!
 <br clear="left">
 <!--more-->
 It is obvious that network execs are still trying to mimic the "Lost" effect, and it is obvious that they still don't quite get what makes "Lost" tick. Sure, "Lost" is a sci-fi show, but it is far overshadowed by the drama, especially of the character histories. Sure I want to know everything about Dharma, but my most favorite moments of the show have nothing to do with Dharma or the "mystery" - it's the story, stupid. 

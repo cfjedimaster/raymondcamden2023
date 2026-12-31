@@ -11,7 +11,7 @@ guid: 4765
 
 I apologize for the link bait. I feel bad doing it. But - at least you know I'm not a slimy SEO person and there is something useful in this article. ;)
 
-Yesterday I <a href="http://www.raymondcamden.com/index.cfm/2012/10/22/Simple-POC--Dynamically-select-an-element-from-a-list-and-skip-the-last-chosen">blogged</a> a simple little POC (Proof of Concept) that demonstrated adding a class to a random list element. As I said in the post yesterday, this was rather trivial code, but I wanted to share it because of the use of LocalStorage.
+Yesterday I <a href="https://www.raymondcamden.com/2012/10/22/Simple-POC-Dynamically-select-an-element-from-a-list-and-skip-the-last-chosen">blogged</a> a simple little POC (Proof of Concept) that demonstrated adding a class to a random list element. As I said in the post yesterday, this was rather trivial code, but I wanted to share it because of the use of LocalStorage.
 
 About an hour or so after I posted it, something began to bug me. I opened up the template and looked at the Network requests in Chrome dev tools.
 <!--more-->

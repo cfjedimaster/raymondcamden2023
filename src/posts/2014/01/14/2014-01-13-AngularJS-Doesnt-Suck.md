@@ -10,7 +10,7 @@ guid: 5123
 ---
 
 <p>
-Ok, I apologize, that title is <strong>complete</strong> link bait, but I figured I'm allowed to have some fun every now and then, right? At least I didn't call it, "This Developer tried AngularJS and you won't believe what happened next!" About three years ago I <a href="http://www.raymondcamden.com/index.cfm/2011/6/19/Take-a-look-at-Angular">blogged</a> about AngularJS and how I thought it was kind of cool. This was before the 1.0 release. When 1.0 came out... it had changed. I didn't like it. It was hard to describe <i>why</i> I didn't like it. It had definitely gotten more complex and I just had a hard time wrapping my head around it.
+Ok, I apologize, that title is <strong>complete</strong> link bait, but I figured I'm allowed to have some fun every now and then, right? At least I didn't call it, "This Developer tried AngularJS and you won't believe what happened next!" About three years ago I <a href="https://www.raymondcamden.com/2011/06/19/Take-a-look-at-Angular">blogged</a> about AngularJS and how I thought it was kind of cool. This was before the 1.0 release. When 1.0 came out... it had changed. I didn't like it. It was hard to describe <i>why</i> I didn't like it. It had definitely gotten more complex and I just had a hard time wrapping my head around it.
 </p>
 <!--more-->
 <p>

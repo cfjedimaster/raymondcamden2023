@@ -9,7 +9,7 @@ permalink: /2011/12/19/phonegap-rss-reader-part-2
 guid: 4465
 ---
 
-Two months ago I wrote a <a href="http://www.raymondcamden.com/index.cfm/2011/10/11/PhoneGap-RSS-Reader">blog entry</a> on how to build a simple PhoneGapp application. This application just read in an RSS feed and used jQuery Mobile to display the results. I think this was helpful, but a few readers pointed out some issues with the code that caused me to come back to it this weekend and work on some updates. The issues were...
+Two months ago I wrote a <a href="https://www.raymondcamden.com/2011/10/11/PhoneGap-RSS-Reader">blog entry</a> on how to build a simple PhoneGapp application. This application just read in an RSS feed and used jQuery Mobile to display the results. I think this was helpful, but a few readers pointed out some issues with the code that caused me to come back to it this weekend and work on some updates. The issues were...
 <!--more-->
 <p/>
 

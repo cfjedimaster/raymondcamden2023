@@ -49,7 +49,7 @@ Yeah, not rocket science but interesting. I figured this would be trivial in an 
 
 <p>
 
-The application consists of three simple buttons. Whenever you click one, I use a jQuery event handler to pick up the label and use it to update the window title. That's the same code you would use to update the title of your browser (something I explored a while back in <a href="http://www.coldfusionjedi.com/index.cfm/2010/10/19/Using-JavaScript-to-update-the-browser-window-title-when-the-user-is-away">this blog entry</a>) and it works the exact same for AIR as well. Here is a simple screen shot after clicking button two.
+The application consists of three simple buttons. Whenever you click one, I use a jQuery event handler to pick up the label and use it to update the window title. That's the same code you would use to update the title of your browser (something I explored a while back in <a href="https://www.raymondcamden.com/2010/10/19/Using-JavaScript-to-update-the-browser-window-title-when-the-user-is-away">this blog entry</a>) and it works the exact same for AIR as well. Here is a simple screen shot after clicking button two.
 
 <p>
 

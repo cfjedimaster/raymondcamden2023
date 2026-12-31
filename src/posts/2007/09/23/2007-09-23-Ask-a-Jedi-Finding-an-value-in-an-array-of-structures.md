@@ -56,7 +56,7 @@ Match will contain all the possible matches where the value is name.
 
 <img src="https://static.raymondcamden.com/images//Picture 12.png">
 
-There is one problem though. This function will find <b>all</b> (or one) match based on the value. David wanted to search just names. If you look at the result above though you will see that it does contain the key. All in all though - David's original solution is quicker and probably even simpler, if you know the exact path where you want to search. (Although I wouldn't use structFind. See <a href="http://www.coldfusionjedi.com/index.cfm/2007/9/20/A-use-for-structFind">this post</a> for a discussion why.)
+There is one problem though. This function will find <b>all</b> (or one) match based on the value. David wanted to search just names. If you look at the result above though you will see that it does contain the key. All in all though - David's original solution is quicker and probably even simpler, if you know the exact path where you want to search. (Although I wouldn't use structFind. See <a href="https://www.raymondcamden.com/2007/09/20/A-use-for-structFind">this post</a> for a discussion why.)
 
 As an interesting aside - don't forget that the Variables scope is a struct as well. I didn't have to copy myArray to a struct, I could have done this as well:
 

@@ -69,7 +69,7 @@ Ok, so finally, with your token and organizer ID, you can perform some basic sea
 &lt;&#x2F;cfcomponent&gt;</code></pre>
 
 <p>
-And here is the CFC itself. Again, this was written for ColdFusion 8, so pardon all the darn tags. I could have used script I suppose, but I ran into some issues with even script-based UDFs on his server so I went the safe route. Also note I ran into cfhttp issues with the https server Eventbrite used. This is why I used a <a href="http://www.raymondcamden.com/2011/1/12/Diagnosing-a-CFHTTP-issue--peer-not-authenticated">workaround</a> described a few years ago on my blog. On ColdFusion 10 I didn't have the issue at all.
+And here is the CFC itself. Again, this was written for ColdFusion 8, so pardon all the darn tags. I could have used script I suppose, but I ran into some issues with even script-based UDFs on his server so I went the safe route. Also note I ran into cfhttp issues with the https server Eventbrite used. This is why I used a <a href="https://www.raymondcamden.com/2011/01/12/Diagnosing-a-CFHTTP-issue-peer-not-authenticated">workaround</a> described a few years ago on my blog. On ColdFusion 10 I didn't have the issue at all.
 </p>
 
 <pre><code class="language-markup">&lt;cfcomponent output=&quot;false&quot;&gt;
@@ -270,7 +270,7 @@ Again - pretty simple. Get the events and then just iterate over them to create 
 </p>
 
 <p>
-So that's maps. The next demo he requested was a calendar. I decided to use the <a href="http://arshaw.com/fullcalendar/">FullCalendar</a> jQuery plugin as it worked well for me before. (See my <a href="http://www.raymondcamden.com/2011/6/17/FullCalendar-jQuery-Plugin">blog post</a> from a few years back.) In order to work with the client-side code, I wrote a quick CFC to handle calls to my application scoped Eventbrite API. It also handles shaping the data so it makes the FullCalendar happy. I could have added some RAM-based caching here, but I found that the API was fast enough for month based searches where it didn't feel necessary. Then again - I'd probably consider adding it anyway just to ensure you don't hit any rate limits.
+So that's maps. The next demo he requested was a calendar. I decided to use the <a href="http://arshaw.com/fullcalendar/">FullCalendar</a> jQuery plugin as it worked well for me before. (See my <a href="https://www.raymondcamden.com/2011/06/17/FullCalendar-jQuery-Plugin">blog post</a> from a few years back.) In order to work with the client-side code, I wrote a quick CFC to handle calls to my application scoped Eventbrite API. It also handles shaping the data so it makes the FullCalendar happy. I could have added some RAM-based caching here, but I found that the API was fast enough for month based searches where it didn't feel necessary. Then again - I'd probably consider adding it anyway just to ensure you don't hit any rate limits.
 </p>
 
 <pre><code class="language-markup">&lt;!---

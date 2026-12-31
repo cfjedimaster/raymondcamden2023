@@ -13,11 +13,11 @@ Jen asks:
 
 <blockquote>
 <p>
-i read your <a href="http://www.raymondcamden.com/index.cfm/2008/4/30/Ask-a-Jedi-Does-ColdFusion-have-a-htmlfoot-tag">recent post</a> on the cfhtmlhead tag and wondered if you might review why we would use the cfhtmlhead tag instead of a cfinclude? what are the pros and cons for each method?
+i read your <a href="https://www.raymondcamden.com/2008/04/30/Ask-a-Jedi-Does-ColdFusion-have-a-htmlfoot-tag">recent post</a> on the cfhtmlhead tag and wondered if you might review why we would use the cfhtmlhead tag instead of a cfinclude? what are the pros and cons for each method?
 </p>
 </blockquote>
 <!--more-->
-As I said in that <a href="http://www.coldfusionjedi.com/index.cfm/2008/4/30/Ask-a-Jedi-Does-ColdFusion-have-a-htmlfoot-tag">post</a>, I'm not really a fan of cfhtmlhead so I may not be the best person to ask. I'll explain how I think it could be used.
+As I said in that <a href="https://www.raymondcamden.com/2008/04/30/Ask-a-Jedi-Does-ColdFusion-have-a-htmlfoot-tag">post</a>, I'm not really a fan of cfhtmlhead so I may not be the best person to ask. I'll explain how I think it could be used.
 
 Imagine a fairly typical ColdFusion page that looks like so:
 

@@ -9,11 +9,11 @@ permalink: /2012/09/12/Updating-my-CanIUse-Mashup-with-LocalStorage
 guid: 4730
 ---
 
-Last week I <a href="http://www.raymondcamden.com/index.cfm/2012/9/4/Mashups-of-CanIUsecom-data">blogged</a> a mashup I built. It took <a href="http://caniuse.com">CanIUse.com</a> data and allowed you to select multiple features at once to see how well - at an aggregate - browsers supported those features. This mashup was possible because CanIUse.com shares their data as a JSON file. This file is a good 200K big. That's a sizable chunk of data to load on every request. I thought it might be cool to update the code to make use of LocalStorage to keep a copy of the data on the user's browser.
+Last week I <a href="https://www.raymondcamden.com/2012/09/04/Mashups-of-CanIUsecom-data">blogged</a> a mashup I built. It took <a href="http://caniuse.com">CanIUse.com</a> data and allowed you to select multiple features at once to see how well - at an aggregate - browsers supported those features. This mashup was possible because CanIUse.com shares their data as a JSON file. This file is a good 200K big. That's a sizable chunk of data to load on every request. I thought it might be cool to update the code to make use of LocalStorage to keep a copy of the data on the user's browser.
 <!--more-->
 Storing the data in LocalStorage would be trivial. What wouldn't be trivial is figuring out an easy way to know when the local copy should be thrown away and overwritten with newer data on the server. I thought of two basic ways of doing this.
 
-First - I could do a HTTP HEAD request to the file and check the last modified value on the file. This would mean - at most - two HTTP calls to the server. At minimum, there would always be one. I talked about this method in a post earlier this year (<a href="http://www.raymondcamden.com/index.cfm/2012/4/5/Using-jQuery-to-conditionally-load-requests">Using jQuery to Conditionally Load Requests</a>). I knew that would work, but I wanted to try something new, and something simpler.
+First - I could do a HTTP HEAD request to the file and check the last modified value on the file. This would mean - at most - two HTTP calls to the server. At minimum, there would always be one. I talked about this method in a post earlier this year (<a href="https://www.raymondcamden.com/2012/04/05/Using-jQuery-to-conditionally-load-requests">Using jQuery to Conditionally Load Requests</a>). I knew that would work, but I wanted to try something new, and something simpler.
 
 I decided on a simple 'version' variable. I'd associate the data with this version number. Here's the modification:
 

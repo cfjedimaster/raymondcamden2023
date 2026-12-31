@@ -10,7 +10,7 @@ guid: 5268
 ---
 
 <p>
-A few weeks back I began a <a href="http://www.raymondcamden.com/2014/6/23/PhoneGapCordova-File-System-questions">list of questions</a> to help build a PhoneGap/Cordova File System FAQ. (More on that at the very end.) As I work through the questions I'm building little samples (like <a href="http://www.raymondcamden.com/2014/7/1/Cordova-Sample-Check-for-a-file-and-download-if-it-isnt-there">this one</a>) to help demonstrate various FileSystem features. Today's is <i>really</i> simple, but as always, I figure people can find this helpful even if it trivial. (And if I'm wrong, let me know in the comments below.) Today's example simply reads a text-based file from the file system and displays it in the application.
+A few weeks back I began a <a href="https://www.raymondcamden.com/2014/06/23/PhoneGapCordova-File-System-questions">list of questions</a> to help build a PhoneGap/Cordova File System FAQ. (More on that at the very end.) As I work through the questions I'm building little samples (like <a href="https://www.raymondcamden.com/2014/07/01/Cordova-Sample-Check-for-a-file-and-download-if-it-isnt-there">this one</a>) to help demonstrate various FileSystem features. Today's is <i>really</i> simple, but as always, I figure people can find this helpful even if it trivial. (And if I'm wrong, let me know in the comments below.) Today's example simply reads a text-based file from the file system and displays it in the application.
 </p>
 <!--more-->
 <p>

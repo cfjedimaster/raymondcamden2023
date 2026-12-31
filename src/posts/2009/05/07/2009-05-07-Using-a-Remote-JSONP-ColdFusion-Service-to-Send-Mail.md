@@ -9,7 +9,7 @@ permalink: /2009/05/07/Using-a-Remote-JSONP-ColdFusion-Service-to-Send-Mail
 guid: 3347
 ---
 
-A user had an interesting question regarding jQuery and JSONP. He wanted to know if a file on one server (a server without ColdFusion) could use jQuery and JSONP to run CFML code on another server and send email. The problem with using JSONP in this scenario is that JSONP is a GET request. Emails are - typically - a bit long and could fail to execute if the message was too large. He still wanted to see an example anyway so I whipped up the following demo. The code is based on the <a href="http://www.raymondcamden.com/index.cfm/2009/3/11/Writing-a-JSONP-service-in-ColdFusion">blog entry</a> I wrote two months ago on JSONP services in ColdFusion. 
+A user had an interesting question regarding jQuery and JSONP. He wanted to know if a file on one server (a server without ColdFusion) could use jQuery and JSONP to run CFML code on another server and send email. The problem with using JSONP in this scenario is that JSONP is a GET request. Emails are - typically - a bit long and could fail to execute if the message was too large. He still wanted to see an example anyway so I whipped up the following demo. The code is based on the <a href="https://www.raymondcamden.com/2009/03/11/Writing-a-JSONP-service-in-ColdFusion">blog entry</a> I wrote two months ago on JSONP services in ColdFusion. 
 
 The front end is incredibly simple. One text area and a button:
 
@@ -39,7 +39,7 @@ $(document).ready(function() {
 
 I begin by grabbing the textarea value. Then I run the JSONP request. A JSONP request is no different than a normal JSON request, but you have to include the ? parameter at the end of the URL. This tips off jQuery that we are doing a JSONP request instead of a simple HTTP request to an item on the same server. 
 
-The CFC is a bit simpler than the one I wrote for my <a href="http://www.coldfusionjedi.com/index.cfm/2009/3/11/Writing-a-JSONP-service-in-ColdFusion">previous blog entry</a>. Instead of writing two methods to nicely abstract the service, I just wrote a method to send the mail and return the properly formatted result:
+The CFC is a bit simpler than the one I wrote for my <a href="https://www.raymondcamden.com/2009/03/11/Writing-a-JSONP-service-in-ColdFusion">previous blog entry</a>. Instead of writing two methods to nicely abstract the service, I just wrote a method to send the mail and return the properly formatted result:
 
 <code>
 &lt;cffunction name="sendmail" access="remote" returntype="any" output="false" returnformat="plain"&gt;

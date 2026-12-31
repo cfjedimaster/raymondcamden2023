@@ -10,7 +10,7 @@ guid: 5062
 ---
 
 <p>
-Yesterday I <a href="http://www.raymondcamden.com/index.cfm/2013/10/16/First-draft--JavaScript-Library-for-Behance-Integration">blogged</a> an example of using the <a href="http://www.behance.net">Behance API</a> via JavaScript. In the first draft of my demo I built in basic support to get projects for a user. While this worked fine, it put the onus of displaying those projects on the coder, and for folks who may not be good with JavaScript, I wanted to provide a simpler solution.
+Yesterday I <a href="https://www.raymondcamden.com/2013/10/16/First-draft-JavaScript-Library-for-Behance-Integration">blogged</a> an example of using the <a href="http://www.behance.net">Behance API</a> via JavaScript. In the first draft of my demo I built in basic support to get projects for a user. While this worked fine, it put the onus of displaying those projects on the coder, and for folks who may not be good with JavaScript, I wanted to provide a simpler solution.
 </p>
 <!--more-->
 <p>

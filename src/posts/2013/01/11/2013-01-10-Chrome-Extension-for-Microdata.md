@@ -11,7 +11,7 @@ guid: 4827
 
 A while back I read an interesting blog post on <a href="http://en.wikipedia.org/wiki/Microdata_(HTML)">Microdata</a>. While I encourage you to read the article I just linked to, the basic gist of the feature is that it provides a way to create metadata for your HTML content. By embedding certain properties into your HTML you can create search engine/robot friendly data for your content. I'm not sure how much this is actually being used in the wild (see my resources links at the bottom), but it seemed like a pretty cool thing.
 <!--more-->
-Back in November I <a href="http://www.raymondcamden.com/index.cfm/2012/11/26/Reading-Microdata-Elements-in-Chrome">posted</a> a blog entry about how you could parse an HTML page for microdata in Chrome. (There is a much clearer API that is - unfortunately - not supported by Chrome yet.) I thought it might be nice to take that code and package it up into a proper extension. The idea being that you could add microdata to your HTML page and then use Chrome Dev Tools to see how a robot might read it. 
+Back in November I <a href="https://www.raymondcamden.com/2012/11/26/Reading-Microdata-Elements-in-Chrome">posted</a> a blog entry about how you could parse an HTML page for microdata in Chrome. (There is a much clearer API that is - unfortunately - not supported by Chrome yet.) I thought it might be nice to take that code and package it up into a proper extension. The idea being that you could add microdata to your HTML page and then use Chrome Dev Tools to see how a robot might read it. 
 
 Here is a screen shot to give you an idea of what I'm talking about. The site in question is <a href="http://southernafricatravel.com/">Southern African Travel</a>.
 

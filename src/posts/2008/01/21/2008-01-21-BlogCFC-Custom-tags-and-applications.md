@@ -33,6 +33,6 @@ Yep, you should be. When you run index.cfm from within BlogCFC, it never loaded 
 
 What options do you have? Specifically for BlogCFC, you could simply move the application setup stuff into your own file, or cfinclude my Application.cfm from your own file. You would want to modify it a bit to remove the custom application name, <i>and</i> you have to be a bit concerned about my application variables overwriting yours.
 
-Another option is to simply use the applicationToken value of cflogin (discussed <a href="http://www.raymondcamden.com/index.cfm/2008/1/11/Ask-a-Jedi-One-login-multiple-applications">here</a>). That assumes both applications make use of the CFLOGIN feature.
+Another option is to simply use the applicationToken value of cflogin (discussed <a href="https://www.raymondcamden.com/2008/01/11/Ask-a-Jedi-One-login-multiple-applications">here</a>). That assumes both applications make use of the CFLOGIN feature.
 
 To be fair, making BlogCFC "plugable" is not something I worked on very well, but it is something I can look into for v6.

@@ -9,4 +9,4 @@ permalink: /2005/10/03/Contest-Deadline-is-Today
 guid: 825
 ---
 
-Just a reminder, but if you want to enter my <a href="http://ray.camdenfamily.com/index.cfm/2005/9/20/Contest-Shall-We-Play-a-Game">ColdFusion contest</a> for beginners, today is the deadline. I have gotten more than enough responses to have a followup contest, but I'll leave details for that till later.
+Just a reminder, but if you want to enter my <a href="https://www.raymondcamden.com/2005/09/20/Contest-Shall-We-Play-a-Game">ColdFusion contest</a> for beginners, today is the deadline. I have gotten more than enough responses to have a followup contest, but I'll leave details for that till later.

@@ -9,7 +9,7 @@ permalink: /2009/07/21/ColdFusion-9-and-Caching-Enhancements-2
 guid: 3454
 ---
 
-As a follow up to my first <a href="http://www.raymondcamden.com/index.cfm/2009/7/18/ColdFusion-9-and-Caching-Enhancements">first CF9 caching post</a>, today I want to share a simple example that addresses the issue of using the session scope and caching. 
+As a follow up to my first <a href="https://www.raymondcamden.com/2009/07/18/ColdFusion-9-and-Caching-Enhancements">first CF9 caching post</a>, today I want to share a simple example that addresses the issue of using the session scope and caching. 
 
 As I mentioned in the last post, the caching API in ColdFusion 9 is application based. That means the cache with ID "foo" will be the same for every visitor to your application. How can we get around this? Well don't forget that every session has a unique identifier in the URLTOKEN value. This is really meant to be used for supporting cookie-less browsers, but it works well as a simple unique identifier. Here is a pretty trivial example showing this in action.
 <!--more-->
@@ -26,7 +26,7 @@ As I mentioned in the last post, the caching API in ColdFusion 9 is application 
 &lt;cfoutput&gt;Session specific cache value: #myOrders#&lt;/cfoutput&gt;
 </code>
 
-I create a key based on both the urltoken and another value that represents the data I want to cache (totalorders). I then grab this from the cache. Rob had made the <a href="http://www.coldfusionjedi.com/index.cfm/2009/7/18/ColdFusion-9-and-Caching-Enhancements#c905521A5-FA2B-646D-181EAEE84AABD338">comment</a> in my last post that I should simply grab the value and see if it existed. I had avoided that at first because I forgot about the addition of isNull, but as you can see, this makes the code somewhat simpler now. 
+I create a key based on both the urltoken and another value that represents the data I want to cache (totalorders). I then grab this from the cache. Rob had made the <a href="https://www.raymondcamden.com/2009/07/18/ColdFusion-9-and-Caching-Enhancements#c905521A5-FA2B-646D-181EAEE84AABD338">comment</a> in my last post that I should simply grab the value and see if it existed. I had avoided that at first because I forgot about the addition of isNull, but as you can see, this makes the code somewhat simpler now. 
 
 The actual code inside the CFIF is not important - it just fakes a slow process. But note that when I store the value I use the ID based on my session.urltoken and the string, "totalorders".
 

@@ -24,7 +24,7 @@ written over the years.
 </p>
 </blockquote>
 <!--more-->
-So your right. The CFFEED tag ignores any custom elements in an RSS feed. This is rather unfortunate as I know I've run into multiple feeds that use custom fields. Technically you can get it via CFFEED if you use xmlVar to return the XML, but at that point, why bother with CFFEED. I'd just use CFHTTP. (And if you do so, you can get a bit <a href="http://www.raymondcamden.com/index.cfm/2007/10/15/Doing-HTTP-Conditional-Gets-in-ColdFusion">fancy</a>.) 
+So your right. The CFFEED tag ignores any custom elements in an RSS feed. This is rather unfortunate as I know I've run into multiple feeds that use custom fields. Technically you can get it via CFFEED if you use xmlVar to return the XML, but at that point, why bother with CFFEED. I'd just use CFHTTP. (And if you do so, you can get a bit <a href="https://www.raymondcamden.com/2007/10/15/Doing-HTTP-Conditional-Gets-in-ColdFusion">fancy</a>.) 
 
 As for the colon issue - you are the second person in the past 24 hours who hasn't recognized a simple fact about structures. (Remember that when dealing with an XML object, you can treat parts of it as arrays and structs.) When it comes to keys that have colons, or other odd characters, all you need to do is use bracket notation. So consider this simple structure:
 

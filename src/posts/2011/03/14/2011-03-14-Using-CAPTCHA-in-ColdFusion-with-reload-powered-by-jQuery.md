@@ -9,11 +9,11 @@ permalink: /2011/03/14/Using-CAPTCHA-in-ColdFusion-with-reload-powered-by-jQuery
 guid: 4157
 ---
 
-A few years ago I wrote a quick blog entry on working with CAPTCHA and ColdFusion. (<a href="http://www.raymondcamden.com/index.cfm/2008/2/28/Quick-and-dirty-CAPTCHA-Guide--for-ColdFusion-8#c01654B7B-9AFD-A399-39E204E8CE692389">Quick and dirty CAPTCHA Guide - for ColdFusion 8</a>) A reader on that entry asked if it was possible to add a "reload if you can't read feature" to the CAPTCHA. We've all seen CAPTCHAs before that are impossible to read. For many of these forms you have no choice but to submit the form and hope the next one is better. But more and more forms are allowing you to reload <i>just</i> the CAPTCHA. Here is a quick example of how I modified the earlier blog entry to support this.
+A few years ago I wrote a quick blog entry on working with CAPTCHA and ColdFusion. (<a href="https://www.raymondcamden.com/2008/02/28/Quick-and-dirty-CAPTCHA-Guide-for-ColdFusion-8#c01654B7B-9AFD-A399-39E204E8CE692389">Quick and dirty CAPTCHA Guide - for ColdFusion 8</a>) A reader on that entry asked if it was possible to add a "reload if you can't read feature" to the CAPTCHA. We've all seen CAPTCHAs before that are impossible to read. For many of these forms you have no choice but to submit the form and hope the next one is better. But more and more forms are allowing you to reload <i>just</i> the CAPTCHA. Here is a quick example of how I modified the earlier blog entry to support this.
 <!--more-->
 <p>
 
-To start off - I modified my code from the <a href="http://www.coldfusionjedi.com/index.cfm/2008/2/28/Quick-and-dirty-CAPTCHA-Guide--for-ColdFusion-8#c01654B7B-9AFD-A399-39E204E8CE692389">old entry</a> to avoid using a hash of the CAPTCHA for validation. Instead I stored the value in the session scope and verified it there. Here is the modified template. I'm not going to explain it since it's 95% the same as the old blog entry, but as you can see I now don't bother with a hash.
+To start off - I modified my code from the <a href="https://www.raymondcamden.com/2008/02/28/Quick-and-dirty-CAPTCHA-Guide-for-ColdFusion-8#c01654B7B-9AFD-A399-39E204E8CE692389">old entry</a> to avoid using a hash of the CAPTCHA for validation. Instead I stored the value in the session scope and verified it there. Here is the modified template. I'm not going to explain it since it's 95% the same as the old blog entry, but as you can see I now don't bother with a hash.
 
 <p>
 

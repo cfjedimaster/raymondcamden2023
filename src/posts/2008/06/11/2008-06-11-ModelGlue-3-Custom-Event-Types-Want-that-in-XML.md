@@ -9,7 +9,7 @@ permalink: /2008/06/11/ModelGlue-3-Custom-Event-Types-Want-that-in-XML
 guid: 2876
 ---
 
-After my last post on <a href="http://www.raymondcamden.com/index.cfm/2008/5/9/ModelGlue-3--Example-of-Custom-Event-Types">custom event types</a> in Model-Glue 3, the reaction was pretty much universal. Nice - but why can't we define these guys in XML?
+After my last post on <a href="https://www.raymondcamden.com/2008/05/09/ModelGlue-3-Example-of-Custom-Event-Types">custom event types</a> in Model-Glue 3, the reaction was pretty much universal. Nice - but why can't we define these guys in XML?
 
 As of about an hour or so ago, Joe checked into the MG3 Subversion repo an update that now allows you to do custom event types in XML, and frankly, it kicks butt. To define a custom event type, you create a new section of your ModelGlue.xml file named event-types. Here is an example:
 

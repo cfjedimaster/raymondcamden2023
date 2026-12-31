@@ -11,7 +11,7 @@ guid: 3397
 
 Wow. So this is one of those questions that I would have sworn would be easy in Flex. The Flex Datagrid has really nice support for handling custom display of cells. But while Flex makes it easy to say, "Do this to a cell when rendering", doing something for an entire row was definitely <i>not</i> as easy. I want to thank <a href="http://www.infoaccelerator.net/blog/">Andrew Powell</a> for a lot of help with this blog entry. Any mistakes you see are entirely my fault though, not his.
 <!--more-->
-Ok, so before before we even begin to worry about custom row styling, let me demonstrate a very simple Flex DataGrid to ColdFusion example. Based on the <a href="http://www.raymondcamden.com/index.cfm/2009/6/3/Simple-example-of-accessing-ColdFusion-data-with-Flex">earlier example</a> I blogged about, I came up with the following simple page:
+Ok, so before before we even begin to worry about custom row styling, let me demonstrate a very simple Flex DataGrid to ColdFusion example. Based on the <a href="https://www.raymondcamden.com/2009/06/03/Simple-example-of-accessing-ColdFusion-data-with-Flex">earlier example</a> I blogged about, I came up with the following simple page:
 
 <code>
 &lt;?xml version="1.0" encoding="utf-8"?&gt;

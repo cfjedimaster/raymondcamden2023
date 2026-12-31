@@ -13,7 +13,7 @@ Earlier this week I decided to try an experiment. Unfortunately it was not a com
 
 <p>
 
-One of the more interesting features of HTML 5 is offline support. As you can guess, this is the ability to cache and store content for use when offline. On a desktop this isn't terribly useful. Most of us have continuous high speed connections. But on a mobile device it could be incredibly useful. I thought I'd create a simple demo based on the <a href="http://www.raymondcamden.com/index.cfm/2011/3/9/Adding-driving-directions-to-a-jQuery-Mobile-web-site">mobile hotel web site</a> I built a few days ago. That site provided contact information for the hotel as well as a map and driving directions with GPS. If the user is offline, then the site won't work at all. I decided to aim for the following goals:
+One of the more interesting features of HTML 5 is offline support. As you can guess, this is the ability to cache and store content for use when offline. On a desktop this isn't terribly useful. Most of us have continuous high speed connections. But on a mobile device it could be incredibly useful. I thought I'd create a simple demo based on the <a href="https://www.raymondcamden.com/2011/03/09/Adding-driving-directions-to-a-jQuery-Mobile-web-site">mobile hotel web site</a> I built a few days ago. That site provided contact information for the hotel as well as a map and driving directions with GPS. If the user is offline, then the site won't work at all. I decided to aim for the following goals:
 <!--more-->
 <p>
 
@@ -139,7 +139,7 @@ $(document).ready(function() {
 
 <p>
 
-As a reminder, the complete code for the hotel site, the original version, can be found <a href="http://www.coldfusionjedi.com/index.cfm/2011/3/9/Adding-driving-directions-to-a-jQuery-Mobile-web-site">here</a>. 
+As a reminder, the complete code for the hotel site, the original version, can be found <a href="https://www.raymondcamden.com/2011/03/09/Adding-driving-directions-to-a-jQuery-Mobile-web-site">here</a>. 
 
 <p>
 

@@ -9,7 +9,7 @@ permalink: /2007/07/03/Update-to-LighthouseProJSONSpry-Post
 guid: 2168
 ---
 
-Yesterday I <a href="http://www.raymondcamden.com/index.cfm/2007/7/2/Case-Study--Moving-to-Spry-15-and-JSON-for-Lighthouse-Pro">blogged</a> about how I moved <a href="http://lighthousepro.riaforge.org">Lighthouse Pro</a> over to JSON using CFJSON and Spry. In general it worked nice and gave me some size savings on the data, but I had run into one problem.
+Yesterday I <a href="https://www.raymondcamden.com/2007/07/02/Case-Study-Moving-to-Spry-15-and-JSON-for-Lighthouse-Pro">blogged</a> about how I moved <a href="http://lighthousepro.riaforge.org">Lighthouse Pro</a> over to JSON using CFJSON and Spry. In general it worked nice and gave me some size savings on the data, but I had run into one problem.
 
 The format of the data returned from CFJSON wasn't working right with Spry. I had to tell CFJSON to return it's data in "array" format. This gave me data that looked like so (and by the way, this is borrowed from the Spry docs that I'll be linking to in a moment):
 

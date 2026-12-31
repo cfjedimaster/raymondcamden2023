@@ -9,7 +9,7 @@ permalink: /2006/05/28/Creating-a-Mailing-List-in-ColdFusion-Part-4
 guid: 1299
 ---
 
-In my <a href="http://ray.camdenfamily.com/index.cfm/2006/5/25/Creating-a-Mailing-List-in-ColdFusion-Part-3">last entry</a>, I talked about the code behind sending out an entry to the list subscribers. While in general this was rather simple, I built in a variable replacement system that let the emails be personalized for each list member. Today I'm going to add a critical part of the application - the unsubscribe feature. As part of this feature I will discuss how the variable replacement system is used to help with this feature.
+In my <a href="https://www.raymondcamden.com/2006/05/25/Creating-a-Mailing-List-in-ColdFusion-Part-3">last entry</a>, I talked about the code behind sending out an entry to the list subscribers. While in general this was rather simple, I built in a variable replacement system that let the emails be personalized for each list member. Today I'm going to add a critical part of the application - the unsubscribe feature. As part of this feature I will discuss how the variable replacement system is used to help with this feature.
 
 As always, I like to start with code and then describe what I'm doing. Today's code may be a bit confusing at first - but it will make sense:
 
@@ -32,7 +32,7 @@ As always, I like to start with code and then describe what I'm doing. Today's c
 &lt;/cfif&gt;
 </code>
 
-Seems a little brief, right? All I'm doing is checking for the existence of a URL variable named token. If it exists and is a valid UUID (who here also loves the isValid() function?), then I call the same unsubscribe I had mentioned in <a href="http://ray.camdenfamily.com/index.cfm/2006/5/23/Creating-a-Mailing-List-in-ColdFusion-Part-2">part two</a> If for some reason the token didn't exist or wasn't valid, I present an error message asking folks to check their mail client. 
+Seems a little brief, right? All I'm doing is checking for the existence of a URL variable named token. If it exists and is a valid UUID (who here also loves the isValid() function?), then I call the same unsubscribe I had mentioned in <a href="https://www.raymondcamden.com/2006/05/23/Creating-a-Mailing-List-in-ColdFusion-Part-2">part two</a> If for some reason the token didn't exist or wasn't valid, I present an error message asking folks to check their mail client. 
 
 So where did this value come from? As you can guess, it came from their email address. Remember that the unsubscribe method uses the token I associated with each user. Also remember that I allow for variable substitution in each email sent to the subscribers. I can put this all together and allow for a custom unsubscribe link by simply adding this to the email:
 

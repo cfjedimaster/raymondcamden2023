@@ -9,11 +9,11 @@ permalink: /2012/02/03/Update-to-my-highlightfadeout-example-now-with-CSS-hotnes
 guid: 4517
 ---
 
-Yesterday I <a href="http://www.raymondcamden.com/index.cfm/2012/2/2/Creating-a-highlightfadeout-text-effect-on-a-tag-cloud">posted</a> an example of highlight/fadeout effects done with jQuery. It wasn't necessarily that exciting, but it's not something I've done before so it was fun to build. Fellow evangelist (and my boss, so yeah, his comments get special attention) Kevin Hoyt <a href="http://www.raymondcamden.com/index.cfm/2012/2/2/Creating-a-highlightfadeout-text-effect-on-a-tag-cloud#c83DEA5A5-0E00-001F-606D0CD5790170A1">commented</a> that what I had achieved would be possible with CSS and transitions.
+Yesterday I <a href="https://www.raymondcamden.com/2012/02/02/Creating-a-highlightfadeout-text-effect-on-a-tag-cloud">posted</a> an example of highlight/fadeout effects done with jQuery. It wasn't necessarily that exciting, but it's not something I've done before so it was fun to build. Fellow evangelist (and my boss, so yeah, his comments get special attention) Kevin Hoyt <a href="https://www.raymondcamden.com/2012/02/02/Creating-a-highlightfadeout-text-effect-on-a-tag-cloud#c83DEA5A5-0E00-001F-606D0CD5790170A1">commented</a> that what I had achieved would be possible with CSS and transitions.
 <!--more-->
 <p>
 
-Now - I will admit to being a bit codependent on jQuery. It's not like I'm addicted. I can stop using jQuery whenever I want to. In fact, I went out of my way to in <a href="http://www.raymondcamden.com/index.cfm/2012/1/27/A-look-at-JavaScript-Form-Validation">this post</a>. I love jQuery, but I can definitely recognize that I'm almost depending on it like a crutch, so I thought I'd take the opportunity to try it with pure CSS.
+Now - I will admit to being a bit codependent on jQuery. It's not like I'm addicted. I can stop using jQuery whenever I want to. In fact, I went out of my way to in <a href="https://www.raymondcamden.com/2012/01/27/A-look-at-JavaScript-Form-Validation">this post</a>. I love jQuery, but I can definitely recognize that I'm almost depending on it like a crutch, so I thought I'd take the opportunity to try it with pure CSS.
 
 <p>
 

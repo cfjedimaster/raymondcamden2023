@@ -12,7 +12,7 @@ guid: 5274
 <strong>Edit in November 2015: The new URL is <a href="http://popularfollowers.raymondcamden.com">http://popularfollowers.raymondcamden.com</a></strong>
 
 <p>
-Almost two years ago I <a href="http://www.raymondcamden.com/2012/8/20/New-site--PopularFollowerscom">announced</a> the launch of a new site. It was built to display a report of your followers sorted by how many followers they had. Now - I completely recognize that this isn't necessarily an <i>important</i> report. But it was something I was curious about and I thought it would be cool. I'm being followed by two stars of Young and the Restless (my secret obsession), one of my favorite authors, and best of all, <a href="https://twitter.com/GameOfThrones">Game of Thrones</a>.
+Almost two years ago I <a href="https://www.raymondcamden.com/2012/08/20/new-site-popularfollowerscom">announced</a> the launch of a new site. It was built to display a report of your followers sorted by how many followers they had. Now - I completely recognize that this isn't necessarily an <i>important</i> report. But it was something I was curious about and I thought it would be cool. I'm being followed by two stars of Young and the Restless (my secret obsession), one of my favorite authors, and best of all, <a href="https://twitter.com/GameOfThrones">Game of Thrones</a>.
 </p>
 <!--more-->
 <p>

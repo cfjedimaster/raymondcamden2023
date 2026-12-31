@@ -33,7 +33,7 @@ Let's first start with the server side code. I wanted something you guys could d
 
 I begin with a cfsetting to reduce the whitespace. This is important when returning XML. I then have two cfparams. One for the start row and one for the end row. I default these to sensible values. 
 
-Next I have a "total" value. This wouldn't be hard coded but would rather come from the database. (Don't forget my <a href="http://ray.camdenfamily.com/index.cfm/2007/1/24/MySQL-Tip--Finding-total-rows-for-a-query-that-uses-Limit">MySQL</a> tip on how you can get a total and a page all in one query.) 
+Next I have a "total" value. This wouldn't be hard coded but would rather come from the database. (Don't forget my <a href="https://www.raymondcamden.com/2007/01/24/MySQL-Tip-Finding-total-rows-for-a-query-that-uses-Limit">MySQL</a> tip on how you can get a total and a page all in one query.) 
 
 Since I know how many rows of data I have - I can then do sanity checks on start and end. Now I'm ready to generate my XML. Since I'm not using a database I've done a simple cfloop that "fakes" my data. I'm assuming folks have no questions on this so I'll move on.
 

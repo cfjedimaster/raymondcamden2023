@@ -77,7 +77,7 @@ So first off - those CFC names are a bit oddly named in my book. I just bugged J
 
 The second thing that confused me was that I couldn't figure out how to get access to the Event object. After speaking with Joe, I was able to wrap my head around the idea that this CFC code is basically replacing XML. You aren't going to be doing Event checks here - just basically just adding to the XML (via CF) that would have been hard coded in the event normally. 
 
-So - so once I got things working, I needed something to code. I wanted to build upon the <a href="http://www.raymondcamden.com/index.cfm/2008/5/7/Ask-a-Jedi-Multiple-templates-and-ModelGlue">article</a> I wrote a few days ago concerning multiple templates. The idea there was - how do I support different templates. The answer I used there was to simply have multiple results. Here is sample XML I used from that entry:
+So - so once I got things working, I needed something to code. I wanted to build upon the <a href="https://www.raymondcamden.com/2008/05/07/Ask-a-Jedi-Multiple-templates-and-ModelGlue">article</a> I wrote a few days ago concerning multiple templates. The idea there was - how do I support different templates. The answer I used there was to simply have multiple results. Here is sample XML I used from that entry:
 
 <code>
 &lt;event-handler name="page.index"&gt;

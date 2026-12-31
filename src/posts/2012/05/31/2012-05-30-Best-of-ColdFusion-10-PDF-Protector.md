@@ -9,7 +9,7 @@ permalink: /2012/05/31/Best-of-ColdFusion-10-PDF-Protector
 guid: 4636
 ---
 
-Welcome to the second entry in the <a href="http://www.raymondcamden.com/index.cfm/2012/2/29/Best-of-Adobe-ColdFusion-10-Beta-Contest">Best of ColdFusion 10</a> contest: The PDF Protector by <a href="http://lagaffe.be/blog/my-blog/">Guust Nieuwenhuis</a>. PDF Protector is a simple application that provides a quick way to add watermarks and copyright notices to PDF files. Due to the fact that it works with file uploads, I will not be hosting an online version of this application. Please download the bits at the <a href="https://github.com/Lagaffe/PDFProtector">GitHub repo</a> to play with it. 
+Welcome to the second entry in the <a href="https://www.raymondcamden.com/2012/02/29/Best-of-Adobe-ColdFusion-10-Beta-Contest">Best of ColdFusion 10</a> contest: The PDF Protector by <a href="http://lagaffe.be/blog/my-blog/">Guust Nieuwenhuis</a>. PDF Protector is a simple application that provides a quick way to add watermarks and copyright notices to PDF files. Due to the fact that it works with file uploads, I will not be hosting an online version of this application. Please download the bits at the <a href="https://github.com/Lagaffe/PDFProtector">GitHub repo</a> to play with it. 
 
 The first thing I noticed about this application was how well designed it was. Sure, it's just another application using Bootstrap, but Guust did a great job with it and it looks incredibly professional.
 
@@ -30,7 +30,7 @@ Once you hit Protect, a very slick real-time progress updater shows you what's g
 
 What's even cooler is that the copyright notice is localized. Guust made use of a library that detects the language and supports a different copyright notice in three languages: English, French and Dutch. 
 
-So - how did he do that? Like the <a href="http://www.raymondcamden.com/index.cfm/2012/5/24/Best-of-ColdFusion-10-HTML-Email-Utility">previous entry</a>, Guust made use of ColdFusion 10's ability to easily load in Java libraries via the javaSettings support in Application.cfc. He found a library that supported language detection and was able to easily add it into his ColdFusion code. 
+So - how did he do that? Like the <a href="https://www.raymondcamden.com/2012/05/24/Best-of-ColdFusion-10-HTML-Email-Utility">previous entry</a>, Guust made use of ColdFusion 10's ability to easily load in Java libraries via the javaSettings support in Application.cfc. He found a library that supported language detection and was able to easily add it into his ColdFusion code. 
 
 And what about the real time progress updates? For those he made use of WebSockets. Specifically, "Point to Point" WebSockets which are unique to one user. Most people think of WebSockets in terms of multiple clients at once, but you can also use them just to communicate between the server and one unique client. 
 

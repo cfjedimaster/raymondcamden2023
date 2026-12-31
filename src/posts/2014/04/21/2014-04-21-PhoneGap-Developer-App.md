@@ -14,7 +14,7 @@ At the end of last week a <i>really</i> interesting new PhoneGap tool was launch
 </p>
 
 <p>
-First - ensure you have installed the phonegap CLI via npm. Ensure you have the latest version (see my <a href="http://www.raymondcamden.com/index.cfm/2013/9/5/How-do-you-check-and-update-your-PhoneGap-version-in-30">guide</a> if you are new to npm) and then create a new project.
+First - ensure you have installed the phonegap CLI via npm. Ensure you have the latest version (see my <a href="https://www.raymondcamden.com/2013/09/05/How-do-you-check-and-update-your-PhoneGap-version-in-30">guide</a> if you are new to npm) and then create a new project.
 </p>
 
 <p>

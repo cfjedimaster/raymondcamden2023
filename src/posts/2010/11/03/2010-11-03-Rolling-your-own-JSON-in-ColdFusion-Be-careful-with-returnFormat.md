@@ -9,7 +9,7 @@ permalink: /2010/11/03/Rolling-your-own-JSON-in-ColdFusion-Be-careful-with-retur
 guid: 3999
 ---
 
-Earlier today I <a href="http://www.raymondcamden.com/index.cfm/2010/11/3/Best-JSON-option-for-folks-not-running-ColdFusion-9">blogged</a> about rolling your own JSON solutions for ColdFusion. This mainly applied to folks running something less than ColdFusion 901 with the last hot fix. The original reader who requested the help had no problems using the <a href="http://jsonutil.riaforge.org/">jsonutil</a> open source project, but ran into a problem as soon as he tried to combine it with ColdFuion's built in Ajax utilities. For example, this is a simple bound drop down he tried to use:
+Earlier today I <a href="https://www.raymondcamden.com/2010/11/03/Best-JSON-option-for-folks-not-running-ColdFusion-9">blogged</a> about rolling your own JSON solutions for ColdFusion. This mainly applied to folks running something less than ColdFusion 901 with the last hot fix. The original reader who requested the help had no problems using the <a href="http://jsonutil.riaforge.org/">jsonutil</a> open source project, but ran into a problem as soon as he tried to combine it with ColdFuion's built in Ajax utilities. For example, this is a simple bound drop down he tried to use:
 <!--more-->
 <p>
 

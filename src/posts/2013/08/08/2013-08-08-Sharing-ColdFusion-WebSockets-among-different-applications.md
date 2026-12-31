@@ -48,7 +48,7 @@ The result is pretty much what you expect. As an FYI, my chat demo wasn't really
 
 <p/>
 
-So... there's that. But I was curious about doing something a bit more than chat. What if you wanted the iframe to communicate with the parent window? Turns out that's slightly complex due to browser security issues, but that may not impact you depending on your use case. (For <strong>the</strong> book on the topic, see <a href="http://www.raymondcamden.com/index.cfm/2013/6/23/Book-Review-ThirdParty-JavaScript">Third-Party JavaScript</a>.) 
+So... there's that. But I was curious about doing something a bit more than chat. What if you wanted the iframe to communicate with the parent window? Turns out that's slightly complex due to browser security issues, but that may not impact you depending on your use case. (For <strong>the</strong> book on the topic, see <a href="https://www.raymondcamden.com/2013/06/23/book-review-thirdparty-javascript">Third-Party JavaScript</a>.) 
 
 <p/>
 

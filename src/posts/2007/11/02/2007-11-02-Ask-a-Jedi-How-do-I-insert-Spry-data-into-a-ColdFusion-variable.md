@@ -45,4 +45,4 @@ Think of it like this:
 
 As you can see - Spry (and any other JavaScript framework) comes into play after ColdFusion is out of the picture.
 
-Now if you simply wanted to format date data... heh, well, that's kind of fun. Spry does support firing JavaScript events before rendering. This would let you modify a column of data before it is displayed. See this <a href="http://labs.adobe.com/technologies/spry/samples/data_region/CustomColumnsSample.html">sample</a> and this <a href="http://www.raymondcamden.com/index.cfm/2006/12/27/Custom-columns-in-Spry">blog entry</a> for some examples. The real trouble you run into is the formatting.
+Now if you simply wanted to format date data... heh, well, that's kind of fun. Spry does support firing JavaScript events before rendering. This would let you modify a column of data before it is displayed. See this <a href="http://labs.adobe.com/technologies/spry/samples/data_region/CustomColumnsSample.html">sample</a> and this <a href="https://www.raymondcamden.com/2006/12/27/Custom-columns-in-Spry">blog entry</a> for some examples. The real trouble you run into is the formatting.

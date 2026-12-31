@@ -10,13 +10,13 @@ guid: 1168
 ---
 
 <img src="http://ray.camdenfamily.com/images/mg.jpg" align="left" border="1" hspace="5">
-Welcome to entry 7 on building your first Model-Glue application. We are nearing the end (I hope) and my plan is to wrap stuff up by entry 10. Stick with me and hopefully this will be a nice little application. This entry is quite large, so you may want to print it out to make it a bit easier to read. In the <a href="http://ray.camdenfamily.com/index.cfm/2006/3/22/Building-your-first-ModelGlue-application-part-6">last entry</a>, I talked about layout and how it could be applied to a Model-Glue application. In this entry I am going to focus on the galleries, which were the main reason for building this application.
+Welcome to entry 7 on building your first Model-Glue application. We are nearing the end (I hope) and my plan is to wrap stuff up by entry 10. Stick with me and hopefully this will be a nice little application. This entry is quite large, so you may want to print it out to make it a bit easier to read. In the <a href="https://www.raymondcamden.com/2006/03/22/Building-your-first-ModelGlue-application-part-6">last entry</a>, I talked about layout and how it could be applied to a Model-Glue application. In this entry I am going to focus on the galleries, which were the main reason for building this application.
 <!--more-->
 Let's start off by just discussing what a photo gallery is, including it's properties and methods.
 
 <ul>
 <li>A gallery should have a name. This is a simple string like "Pictures on a Star Destroyer."
-<li>A gallery should have access permissions. As I had mentioned when <a href="http://ray.camdenfamily.com/index.cfm/2006/3/13/Building-your-first-ModelGlue-application-part-1">starting</a> this application, my inspiration for this application was <a href="http://www.flickr.com/">Flickr</a>, which lets you optionally share images. What I didn't like was how it required you to have your friends register if they wanted to see your non-public images. So to address this, I'm going to use the following rules:
+<li>A gallery should have access permissions. As I had mentioned when <a href="https://www.raymondcamden.com/2006/03/13/Building-your-first-ModelGlue-application-part-1">starting</a> this application, my inspiration for this application was <a href="http://www.flickr.com/">Flickr</a>, which lets you optionally share images. What I didn't like was how it required you to have your friends register if they wanted to see your non-public images. So to address this, I'm going to use the following rules:
 <ol>
 <li>A gallery will have three settings for access: public (anyone in the world can see it), password (anyone with a password can see it), and private (only you can see it). 
 <li>The password will be unique per gallery, although most folks will probably just use one password for all. 
@@ -142,7 +142,7 @@ This handles setting the title and grabbing the current galleries. Then I get th
 &lt;cfset errors = viewState.getValue("errors")&gt;
 </code>
 
-This is a bit different than how I did the register form. Instead of doing cfparam for form variables, I'm checking the view state for the form variables instead. Remember that Model-Glue will automatically pick up on those variables and add them to the view state. I want to thank Dave Carabetta for <a href="http://ray.camdenfamily.com/index.cfm/2006/3/20/Building-your-first-ModelGlue-application-part-5#c2301FEB5-D50D-DF5B-51D58DD0D14C3C24">pointing this out</a> in an earlier entry. I agree with him - it is better practice. 
+This is a bit different than how I did the register form. Instead of doing cfparam for form variables, I'm checking the view state for the form variables instead. Remember that Model-Glue will automatically pick up on those variables and add them to the view state. I want to thank Dave Carabetta for <a href="https://www.raymondcamden.com/2006/03/20/Building-your-first-ModelGlue-application-part-5#c2301FEB5-D50D-DF5B-51D58DD0D14C3C24">pointing this out</a> in an earlier entry. I agree with him - it is better practice. 
 
 After this is a simple dump of the query and a form for adding the gallery. Since this is generic HTML I'll not bother pasting it all into this already too-long entry. I do want to show the actual form:
 

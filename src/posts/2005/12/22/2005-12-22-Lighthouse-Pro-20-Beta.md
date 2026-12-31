@@ -9,7 +9,7 @@ permalink: /2005/12/22/Lighthouse-Pro-20-Beta
 guid: 989
 ---
 
-So <a href="http://ray.camdenfamily.com/index.cfm/2005/12/21/Question-for-Lighthouse-Pro-Users">yesterday</a> I blogged about the possibility of removing the Flash Forms from <a href="http://ray.camdenfamily.com/projects/lhp">Lighthouse Pro</a>, my ColdFusion bug tracking application. I worked on it last night, and this morning, and I think I've wrapped it up. I haven't replace the official zip yet (nor have I updated the docs or changed the version number in the screen), but if you want to see the 2.0 version, you can download it <a href="http://ray.camdenfamily.com/downloads/lighthouseprobeta.zip">here</a>. What has changed?
+So <a href="https://www.raymondcamden.com/2005/12/21/Question-for-Lighthouse-Pro-Users">yesterday</a> I blogged about the possibility of removing the Flash Forms from <a href="http://ray.camdenfamily.com/projects/lhp">Lighthouse Pro</a>, my ColdFusion bug tracking application. I worked on it last night, and this morning, and I think I've wrapped it up. I haven't replace the official zip yet (nor have I updated the docs or changed the version number in the screen), but if you want to see the 2.0 version, you can download it <a href="http://ray.camdenfamily.com/downloads/lighthouseprobeta.zip">here</a>. What has changed?
 
 <ul>
 <li>Well obviously the Flash Forms are all gone. I found the application to be a lot more... 'springy' in use. So I think it was the right call. It still requires CFMX7 though, due to it's use of Application.cfc and isValid. One could probably change that in about 30 minutes though.

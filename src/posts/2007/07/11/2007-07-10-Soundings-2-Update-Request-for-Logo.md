@@ -9,7 +9,7 @@ permalink: /2007/07/11/Soundings-2-Update-Request-for-Logo
 guid: 2186
 ---
 
-A few days ago I <a href="http://www.raymondcamden.com/index.cfm/2007/7/6/Soundings-2-Preview-Release">released</a> a preview update for Soundings 2. This update focused on new pagination features for surveys. Today I'm releasing an update with the following changes:
+A few days ago I <a href="https://www.raymondcamden.com/2007/07/06/Soundings-2-Preview-Release">released</a> a preview update for Soundings 2. This update focused on new pagination features for surveys. Today I'm releasing an update with the following changes:
 
 <ul>
 <li>Updated handlers for Text Box questions. They now support pagination.

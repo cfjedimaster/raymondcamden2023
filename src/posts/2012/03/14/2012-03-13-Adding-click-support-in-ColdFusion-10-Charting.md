@@ -122,7 +122,7 @@ A few things you should note here. First off - note that you get a nodeindex and
 
 <p>
 
-So this raises a question. Assuming you want to "drill down" into details, how do we go from a simple index to the detail we want? Interestingly enough you have the same issue with "old" cfcharts too. (See this <a href="http://www.raymondcamden.com/index.cfm/2009/5/15/Simple-CFCHARTjQuery-Demo">blog entry</a> as an example.) 
+So this raises a question. Assuming you want to "drill down" into details, how do we go from a simple index to the detail we want? Interestingly enough you have the same issue with "old" cfcharts too. (See this <a href="https://www.raymondcamden.com/2009/05/15/Simple-CFCHARTjQuery-Demo">blog entry</a> as an example.) 
 
 <p>
 

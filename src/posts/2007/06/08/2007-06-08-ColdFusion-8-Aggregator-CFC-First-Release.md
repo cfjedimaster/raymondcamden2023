@@ -9,7 +9,7 @@ permalink: /2007/06/08/ColdFusion-8-Aggregator-CFC-First-Release
 guid: 2105
 ---
 
-A few days ago I <a href="http://www.raymondcamden.com/index.cfm/2007/6/6/ColdFusion-8-Update-to-Aggregator-UDF">blogged </a> about an Aggregator UDF I was working on. This UDF took a set of RSS feeds and returned a "joined" query, like MXNA, FullAsAGoog, or Feed-Squirrel. I've worked on this a bit more and have updated it to be a full CFC. I've made some interesting changes I think folks may like as well.
+A few days ago I <a href="https://www.raymondcamden.com/2007/06/06/ColdFusion-8-Update-to-Aggregator-UDF">blogged </a> about an Aggregator UDF I was working on. This UDF took a set of RSS feeds and returned a "joined" query, like MXNA, FullAsAGoog, or Feed-Squirrel. I've worked on this a bit more and have updated it to be a full CFC. I've made some interesting changes I think folks may like as well.
 <!--more-->
 First off - the CFFEED tag returns a query that contains as much information as possible about the RSS feed. But if you are working with dynamic/multiple feeds at once, it is a bit difficult to write one query to output the results for all of them. So for example, the linkhref column is used for Atom feeds while rsslink is used for RSS. In order to use the right column, you would normally check the metadata returned from the cffeed tag. Consider this example from the ColdFusion 8 docs:
 

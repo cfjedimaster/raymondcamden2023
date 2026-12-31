@@ -173,4 +173,4 @@ To handle the size of the cache you can do a few things. You could do a simple s
 
 Anyway - this was just meant to be an example. Once things get complex you would probably want to move away from this solution into something more powerful. Check this blog entry for more suggestions:
 
-<a href="http://ray.camdenfamily.com/index.cfm/2006/7/19/Caching-options-in-ColdFusion">Caching options in ColdFusion</a>
+<a href="https://www.raymondcamden.com/2006/07/19/Caching-options-in-ColdFusion">Caching options in ColdFusion</a>

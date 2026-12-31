@@ -39,7 +39,7 @@ And that's it. Here is my panel running in the Developer Tools UI:
 
 <img src="https://static.raymondcamden.com/images/screenshot14.png" />
 
-So - what about all those console messages? As I tried to get things working, I used console messages all over the place so I could - hopefully - see what was going on. I had very little luck with this. I've <a href="http://www.raymondcamden.com/index.cfm/2012/6/6/Quick-tip-for-debugging-Chrome-Extensions">blogged</a> before about how to use console with Chrome Extensions, but that tip only works when you have a background script. My test extension did not. What finally worked was this:
+So - what about all those console messages? As I tried to get things working, I used console messages all over the place so I could - hopefully - see what was going on. I had very little luck with this. I've <a href="https://www.raymondcamden.com/2012/06/06/Quick-tip-for-debugging-Chrome-Extensions">blogged</a> before about how to use console with Chrome Extensions, but that tip only works when you have a background script. My test extension did not. What finally worked was this:
 
 <ol>
 <li>Click the button that detaches Chrome Dev Tools</li>

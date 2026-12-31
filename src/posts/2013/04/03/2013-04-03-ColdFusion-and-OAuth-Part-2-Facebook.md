@@ -9,7 +9,7 @@ permalink: /2013/04/03/ColdFusion-and-OAuth-Part-2-Facebook
 guid: 4901
 ---
 
-Earlier this week I discussed how to <a href="http://www.raymondcamden.com/index.cfm/2013/4/1/ColdFusion-and-OAuth-Part-1--Facebook">integrate ColdFusion and Facebook</a> using OAuth2. I mentioned that this was part of a set of examples I had done involving Facebook, LinkedIn, and Google. In today's entry, I'm going to discuss the LinkedIn API.
+Earlier this week I discussed how to <a href="https://www.raymondcamden.com/2013/04/01/ColdFusion-and-OAuth-Part-1-Facebook">integrate ColdFusion and Facebook</a> using OAuth2. I mentioned that this was part of a set of examples I had done involving Facebook, LinkedIn, and Google. In today's entry, I'm going to discuss the LinkedIn API.
 <!--more-->
 Luckily, or I should say, obviously, since this is also an OAuth2 protocol, the code is almost the exact same. I literally took the Facebook demo, copied it over, and used that as a starting point. Like Facebook, LinkedIn has a developer portal (<a href="http://developer.linkedin.com">developer.linkedin.com</a>) that includes documentation as well as a place to register applications. This may be a point of confusion for some. You may be thinking, "I'm not building an app, I just want to hook up with LinkedIn", but in general, both Facebook and LinkedIn treat these "applications" as a way to define your connection from your site to its own data. 
 

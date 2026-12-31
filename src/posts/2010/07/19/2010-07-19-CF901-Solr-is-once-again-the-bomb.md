@@ -9,7 +9,7 @@ permalink: /2010/07/19/CF901-Solr-is-once-again-the-bomb
 guid: 3883
 ---
 
-Back in January of this year I <a href="http://www.raymondcamden.com/index.cfm/2010/1/26/Some-criticisms-on-Solr-in-ColdFusion-9">wrote</a> a blog entry about just how poorly Solr was integrated into ColdFusion 9. I'll take partial blame for that as I didn't test it during the betas, but at the end of the day, the support for binary files were so poor there was no way I could recommend it. Database content - sure. But for any collection of files the integration failed miserably.
+Back in January of this year I <a href="https://www.raymondcamden.com/2010/01/26/Some-criticisms-on-Solr-in-ColdFusion-9">wrote</a> a blog entry about just how poorly Solr was integrated into ColdFusion 9. I'll take partial blame for that as I didn't test it during the betas, but at the end of the day, the support for binary files were so poor there was no way I could recommend it. Database content - sure. But for any collection of files the integration failed miserably.
 <!--more-->
 This is one of the areas that was touched in the 901 updater, and I'm very happy to see that Adobe did indeed do a great job improving their support for binary files. I did a quick test where I dumped in some MP3, PDF, and Word docs into a folder and then indexed it. (I also tried an AVI for the heck of it - it didn't work though.) After the collection was created I did a few quick tests. Here is the result of a search for e*:
 

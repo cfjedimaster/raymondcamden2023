@@ -9,7 +9,7 @@ permalink: /2006/07/07/Contest-Reminder
 guid: 1383
 ---
 
-Don't forget that my fourth <a href="http://ray.camdenfamily.com/index.cfm/2006/6/11/Advanced-ColdFusion-Contest-Announced">ColdFusion Coding Contest</a> is currently in progress. The due date is the end of the month, which, my goodness, is approaching a heck of a lot faster than I thought it would. 
+Don't forget that my fourth <a href="https://www.raymondcamden.com/2006/06/11/Advanced-ColdFusion-Contest-Announced">ColdFusion Coding Contest</a> is currently in progress. The due date is the end of the month, which, my goodness, is approaching a heck of a lot faster than I thought it would. 
 
 Anyone almost done?
 

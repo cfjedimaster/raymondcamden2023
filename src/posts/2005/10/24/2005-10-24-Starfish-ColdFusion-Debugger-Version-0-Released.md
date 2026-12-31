@@ -9,7 +9,7 @@ permalink: /2005/10/24/Starfish-ColdFusion-Debugger-Version-0-Released
 guid: 868
 ---
 
-So a few days ago I <a href="http://www.raymondcamden.com/index.cfm/2005/10/19/Goodbye-MAX-and-One-More-Thing">blogged</a> about my new project, Starfish. Starfish is essentially a ColdFusion debugger that doesn't display information, but rather stores it in the Server scope. You can then display a report on this data in the CF Admin. I'm now happy to report that the initial version is ready for <a href="http://ray.camdenfamily.com/downloads/starfish.zip">download</a>.
+So a few days ago I <a href="https://www.raymondcamden.com/2005/10/19/Goodbye-MAX-and-One-More-Thing">blogged</a> about my new project, Starfish. Starfish is essentially a ColdFusion debugger that doesn't display information, but rather stores it in the Server scope. You can then display a report on this data in the CF Admin. I'm now happy to report that the initial version is ready for <a href="http://ray.camdenfamily.com/downloads/starfish.zip">download</a>.
 
 Some <b>BIG WARNINGS</b> - This code is ugly. I'm not kidding. I know that some people have told me they have learned a lot from downloading my code and looking at it. Don't do that. Avoid the code like the plague. Ok, so it's not that bad, but it was written <i>very</i> quickly. I'd call this version more a Proof of Concept than a real application. 
 

@@ -113,7 +113,7 @@ So what else can you do with DDX? As I mentioned some features were removed from
 &lt;/DDX&gt;
 </code>
 
-Nothing too terribly complex here. Frankly I find this a bit easier than <a href="http://www.raymondcamden.com/index.cfm/2007/7/13/ColdFusion-8-Working-with-PDFs-Part-3">earlier PDF and watermarks</a> blog article. Maybe not easier per se - but I find it to be more direct. And in case it isn't obvious - since the DDX is completely abstracted, you can pass any PDF in that you want and specify any output. One thing I'm not sure on is if the value of the watermark, the text, can be dynamic as well. Obviously I can generated my DDX in ColdFusion, so yes, it can be dynamic, but I'm curious to know if DDX supports variables for values like the text between the P tags. 
+Nothing too terribly complex here. Frankly I find this a bit easier than <a href="https://www.raymondcamden.com/2007/07/13/ColdFusion-8-Working-with-PDFs-Part-3">earlier PDF and watermarks</a> blog article. Maybe not easier per se - but I find it to be more direct. And in case it isn't obvious - since the DDX is completely abstracted, you can pass any PDF in that you want and specify any output. One thing I'm not sure on is if the value of the watermark, the text, can be dynamic as well. Obviously I can generated my DDX in ColdFusion, so yes, it can be dynamic, but I'm curious to know if DDX supports variables for values like the text between the P tags. 
 
 One more example. I always wondering why there wasn't a way to read the text of a PDF. Turns out there is - DDX. Consider this simple DDX example:
 

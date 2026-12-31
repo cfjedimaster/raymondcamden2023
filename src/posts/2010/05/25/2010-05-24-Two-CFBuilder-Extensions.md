@@ -9,7 +9,7 @@ permalink: /2010/05/25/Two-CFBuilder-Extensions
 guid: 3831
 ---
 
-Yesterday at my <a href="http://www.raymondcamden.com/index.cfm/2010/5/24/Scotch-on-the-Rocks-Preso-and-Files">Scotch on the Rocks presentation</a> I talked about two new CFBuilder Extensions I had created. 
+Yesterday at my <a href="https://www.raymondcamden.com/2010/05/24/Scotch-on-the-Rocks-Preso-and-Files">Scotch on the Rocks presentation</a> I talked about two new CFBuilder Extensions I had created. 
 
 The first is not something I think most end users would want, but developers may find useful. The Mirror extension simply echos back the XML data CFBuilder sends to your handler. It works with all parts of the IDE, and allows you to test simple user input as well. If you are like me and have the memory of a goldfish, this is a great way to quickly see what type of data your extension will need to work with. Here is a quick screen shot:
 

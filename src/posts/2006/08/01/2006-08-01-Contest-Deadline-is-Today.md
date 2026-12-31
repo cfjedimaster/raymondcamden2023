@@ -9,4 +9,4 @@ permalink: /2006/08/01/Contest-Deadline-is-Today
 guid: 1443
 ---
 
-Technically the deadline was midnight this morning, but I will still accept entries for my <a href="http://ray.camdenfamily.com/index.cfm/2006/6/11/Advanced-ColdFusion-Contest-Announced">contest</a> today. I know a few people who said they would and didn't send anything in. What's the matter - you chicken???
+Technically the deadline was midnight this morning, but I will still accept entries for my <a href="https://www.raymondcamden.com/2006/06/11/Advanced-ColdFusion-Contest-Announced">contest</a> today. I know a few people who said they would and didn't send anything in. What's the matter - you chicken???

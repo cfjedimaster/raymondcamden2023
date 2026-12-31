@@ -9,7 +9,7 @@ permalink: /2007/10/21/Sprys-Password-Validation
 guid: 2427
 ---
 
-Yesterday I <a href="http://www.raymondcamden.com/index.cfm/2007/10/20/Playing-with-form-validation-in-Spry">blogged</a>  about my initial look into Spry's form validation widgets. I began with the checkbox validation class. Today I looked at password field validation. As before, the widget is employed by loading in a JavaScript and CSS file, surrounding the form field with a span, and then lastly enabling the widget with a line of JavaScript code. Let's look at a very simple example of this:
+Yesterday I <a href="https://www.raymondcamden.com/2007/10/20/Playing-with-form-validation-in-Spry">blogged</a>  about my initial look into Spry's form validation widgets. I began with the checkbox validation class. Today I looked at password field validation. As before, the widget is employed by loading in a JavaScript and CSS file, surrounding the form field with a span, and then lastly enabling the widget with a line of JavaScript code. Let's look at a very simple example of this:
 <!--more-->
 <code>
 &lt;html&gt;

@@ -11,7 +11,7 @@ guid: 1283
 
 Various states, including <a href="http://autopedia.com/html/LemonLaw/LA_lemonlaw2.html">Louisiana</a>, have lemon laws to help protect consumers when purchasing cars. Has anyone actually used one of these laws? Let me explain why I'm asking, and why I'll never buy a Mini again.
 
-Both my wife and I were very happy with our <a href="http://ray.camdenfamily.com/index.cfm?mode=entry&entry=4F33DD95-D846-8C07-5F454606FF0AF6E5">Mini</a>, and it performed well for a good year. The car is like a go cart on crack and a pure joy to drive... when it works.
+Both my wife and I were very happy with our <a href="https://www.raymondcamden.com/2004/01/25/4F33DD95-D846-8C07-5F454606FF0AF6E5">Mini</a>, and it performed well for a good year. The car is like a go cart on crack and a pure joy to drive... when it works.
 
 After a period of not using the car for a weeks, the car wouldn't start for us. We had a tow truck bring it in (the dealer is in Baton Rouge, and is the closest Mini dealer) we discovered that it was our fault for not driving it enough.
 

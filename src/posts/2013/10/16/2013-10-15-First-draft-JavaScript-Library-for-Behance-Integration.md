@@ -10,7 +10,7 @@ guid: 5060
 ---
 
 <p>
-Back in April of this year I <a href="http://www.raymondcamden.com/index.cfm/2013/4/5/Quick-Code-Sample--Add-your-Behance-portfolio-to-your-web-site">blogged</a> about how you could create a "widget" version of your <a href="http://www.behance.net">Behance</a> portfolio on your web site. This was done using a little library I built and a user's RSS feed. By using the RSS feed we could bypass the somewhat strict limits on the Behance API (150 hits per hour). I had a few people ask about using the <i>real</i> API so I decided to take a stab at it today.
+Back in April of this year I <a href="https://www.raymondcamden.com/2013/04/05/Quick-Code-Sample-Add-your-Behance-portfolio-to-your-web-site">blogged</a> about how you could create a "widget" version of your <a href="http://www.behance.net">Behance</a> portfolio on your web site. This was done using a little library I built and a user's RSS feed. By using the RSS feed we could bypass the somewhat strict limits on the Behance API (150 hits per hour). I had a few people ask about using the <i>real</i> API so I decided to take a stab at it today.
 </p>
 <!--more-->
 <p>

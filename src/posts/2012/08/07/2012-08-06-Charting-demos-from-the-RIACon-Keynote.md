@@ -9,7 +9,7 @@ permalink: /2012/08/07/Charting-demos-from-the-RIACon-Keynote
 guid: 4697
 ---
 
-Continuing with my <a href="http://www.raymondcamden.com/index.cfm/2012/8/6/WebSocket-example-with-keyword-highlighting">blog post</a> from yesterday, here are the three chart examples I shared demonstrating the updates in ColdFusion 10. These are <b>not</b> meant to represent everything you can do. I just thought they were kinda cool and demonstrated some of the extensibility of the new charting engine.
+Continuing with my <a href="https://www.raymondcamden.com/2012/08/06/WebSocket-example-with-keyword-highlighting">blog post</a> from yesterday, here are the three chart examples I shared demonstrating the updates in ColdFusion 10. These are <b>not</b> meant to represent everything you can do. I just thought they were kinda cool and demonstrated some of the extensibility of the new charting engine.
 <!--more-->
 For the first example, I showed how rules can be used to highlight data. Consider the following static chart:
 
@@ -37,7 +37,7 @@ The next example I showed demonstrated the preview and zoom features. The previe
 
 This one is best experienced, so hit the demo here: <a href="http://www.raymondcamden.com/demos/2012/aug/7/test5.cfm">http://www.raymondcamden.com/demos/2012/aug/7/test5.cfm</a>
 
-Finally - I wanted to show how you can add simple click support. I've <a href="http://www.raymondcamden.com/index.cfm/2012/3/14/Adding-click-support-in-ColdFusion-10-Charting">blogged</a> this before but I built a new demo that tied that data into an... interesting... third party API: <a href="http://ponyfac.es/">http://ponyfac.es/</a>
+Finally - I wanted to show how you can add simple click support. I've <a href="https://www.raymondcamden.com/2012/03/14/Adding-click-support-in-ColdFusion-10-Charting">blogged</a> this before but I built a new demo that tied that data into an... interesting... third party API: <a href="http://ponyfac.es/">http://ponyfac.es/</a>
 
 Here's the code for the main display:
 

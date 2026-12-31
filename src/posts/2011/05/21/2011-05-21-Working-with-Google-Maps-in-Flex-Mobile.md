@@ -13,7 +13,7 @@ So - I wasn't sure if I should post this blog entry. Why? What I'm describing is
 <!--more-->
 <p/>
 
-I decided to add one more simple feature to the <a href="http://www.raymondcamden.com/index.cfm/2011/5/14/INeedIt--Simple-Flex-Mobile-example">INeedIt</a> mobile application: driving directions. This is a topic I've <a href="http://www.coldfusionjedi.com/index.cfm/2011/3/9/Adding-driving-directions-to-a-jQuery-Mobile-web-site">covered before</a> with JavaScript and jQuery Mobile, so I was curious as to how it would work in the Flex world. I knew that Google had an <a href="http://code.google.com/apis/maps/documentation/flash/">API for Flash</a> and I'd heard good things about it. I figured I'd replace the static map image I had now while also adding in the driving directions. 
+I decided to add one more simple feature to the <a href="https://www.raymondcamden.com/2011/05/14/INeedIt-Simple-Flex-Mobile-example">INeedIt</a> mobile application: driving directions. This is a topic I've <a href="https://www.raymondcamden.com/2011/03/09/Adding-driving-directions-to-a-jQuery-Mobile-web-site">covered before</a> with JavaScript and jQuery Mobile, so I was curious as to how it would work in the Flex world. I knew that Google had an <a href="http://code.google.com/apis/maps/documentation/flash/">API for Flash</a> and I'd heard good things about it. I figured I'd replace the static map image I had now while also adding in the driving directions. 
 
 <p>
 

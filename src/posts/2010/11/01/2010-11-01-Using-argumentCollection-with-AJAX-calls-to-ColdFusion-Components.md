@@ -13,11 +13,11 @@ Wow, this is a cool tip. I've had this in my queue to write about for a few week
 
 <p/>
 <!--more-->
-Back in March I <a href="http://www.raymondcamden.com/index.cfm/2010/3/23/Using-jQuery-to-post-an-array-to-a-ColdFusion-Component">blogged</a> about an interesting problem I ran into with jQuery and CFCs. This wasn't a jQuery specific issue, but as I use jQuery most of the time I ran into it there. I won't repeat the entire previous blog entry, but the basic problem was that there didn't seem to be a good way to post arrays of data to a back end CFC. jQuery <i>does</i> serialize the array, but it does it in a way that makes CFCs sad. My solution was to encode the array into JSON and update my CFC to accept either "real" arrays or JSON-encoded arrays. It worked... but I hated modifying my CFC.
+Back in March I <a href="https://www.raymondcamden.com/2010/03/23/Using-jQuery-to-post-an-array-to-a-ColdFusion-Component">blogged</a> about an interesting problem I ran into with jQuery and CFCs. This wasn't a jQuery specific issue, but as I use jQuery most of the time I ran into it there. I won't repeat the entire previous blog entry, but the basic problem was that there didn't seem to be a good way to post arrays of data to a back end CFC. jQuery <i>does</i> serialize the array, but it does it in a way that makes CFCs sad. My solution was to encode the array into JSON and update my CFC to accept either "real" arrays or JSON-encoded arrays. It worked... but I hated modifying my CFC.
 
 <p/>
 
-Fast forward a few months and a reader, Stephen Duncan JR, pointed out something interesting. If you read <a href="http://www.coldfusionjedi.com/index.cfm/2010/3/23/Using-jQuery-to-post-an-array-to-a-ColdFusion-Component#c50A94F70-B29E-4674-016EAA5DCF698706">his comment</a>, you will see he did something a bit different. Instead of simply passing data=json version of array, he passed a JSON-encoded version of a structure containing name-value pairs. He used the argumentCollection feature of CFCs.
+Fast forward a few months and a reader, Stephen Duncan JR, pointed out something interesting. If you read <a href="https://www.raymondcamden.com/2010/03/23/Using-jQuery-to-post-an-array-to-a-ColdFusion-Component#c50A94F70-B29E-4674-016EAA5DCF698706">his comment</a>, you will see he did something a bit different. Instead of simply passing data=json version of array, he passed a JSON-encoded version of a structure containing name-value pairs. He used the argumentCollection feature of CFCs.
 
 <p/>
 

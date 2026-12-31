@@ -10,7 +10,7 @@ guid: 5345
 ---
 
 <p>
-A few weeks ago (before I thought it would be a good idea to fly to China for a few weeks and dramatically increase the size of my family), I blogged about how a Cordova application could handle downloading binary assets after release. (You can find the discussion here: <a href="http://www.raymondcamden.com/2014/10/7/Cordova-and-Large-Asset-Downloads--An-Abstract">Cordova and Large Asset Downloads - An Abstract</a>.) I finally got around to completing the demo.
+A few weeks ago (before I thought it would be a good idea to fly to China for a few weeks and dramatically increase the size of my family), I blogged about how a Cordova application could handle downloading binary assets after release. (You can find the discussion here: <a href="https://www.raymondcamden.com/2014/10/07/Cordova-and-Large-Asset-Downloads-An-Abstract">Cordova and Large Asset Downloads - An Abstract</a>.) I finally got around to completing the demo.
 </p>
 <!--more-->
 <p>

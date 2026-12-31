@@ -9,7 +9,7 @@ permalink: /2009/02/01/Creating-a-Dialog-with-jQuery-UI
 guid: 3216
 ---
 
-Yesterday I <a href="http://www.raymondcamden.com/index.cfm/2009/1/31/Using-jQuery-and-ColdFusion-to-create-an-autolink-for-definition-application">blogged</a> about using jQuery to create automatic hot links around certain words in your page text. While working on that demo, I tried to use the jQuery <a href="http://docs.jquery.com/UI/Dialog">Dialog</a> widget. I ran into some trouble and gave up, but returned to it this morning to see if I could get it working.
+Yesterday I <a href="https://www.raymondcamden.com/2009/01/31/Using-jQuery-and-ColdFusion-to-create-an-autolink-for-definition-application">blogged</a> about using jQuery to create automatic hot links around certain words in your page text. While working on that demo, I tried to use the jQuery <a href="http://docs.jquery.com/UI/Dialog">Dialog</a> widget. I ran into some trouble and gave up, but returned to it this morning to see if I could get it working.
 
 Unfortunately things didn't work out too well for me. I ran into more than one issue, but I had some great help from the folks on the jQuery team. I'd like to specifically call out Rey Bengo, Richard Worth, and Scott Jehl for helping me out. Things actually got ridiculously easy after their support, but I figured a blog post may help others as well. So let's get started!
 <!--more-->

@@ -10,7 +10,7 @@ guid: 5184
 ---
 
 <p>
-A few days ago I <a href="http://www.raymondcamden.com/index.cfm/2014/3/22/I-survived-Big-Nerd-Ranch-training">returned</a> from a week of Objective-C and iOS training. I wanted to build an app on my own just to see what I could do and how comfortable I felt with the technology away from the Nerd Ranch. While it isn't pretty and the code is probably wrong in <i>multiple</i> ways, I've been able to create a native version of the Death Clock.
+A few days ago I <a href="https://www.raymondcamden.com/2014/03/22/I-survived-Big-Nerd-Ranch-training">returned</a> from a week of Objective-C and iOS training. I wanted to build an app on my own just to see what I could do and how comfortable I felt with the technology away from the Nerd Ranch. While it isn't pretty and the code is probably wrong in <i>multiple</i> ways, I've been able to create a native version of the Death Clock.
 </p>
 <!--more-->
 <p>

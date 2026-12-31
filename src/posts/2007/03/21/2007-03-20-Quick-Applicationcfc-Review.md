@@ -27,7 +27,7 @@ application.sessions = application.sessions + 1&gt;
 &lt;/cffunction&gt;
 </code>
 
-Notice that he is keeping count of the sessions, a <a href="http://ray.camdenfamily.com/index.cfm/2007/3/15/Counting-Sessions-with-Applicationcfc">topic</a> I covered last week. Most importantly though - notice his lock. He is using a scope based lock to ensure his update of the application variable is single threaded. Now lets move on to the onSessionEnd method:
+Notice that he is keeping count of the sessions, a <a href="https://www.raymondcamden.com/2007/03/15/Counting-Sessions-with-Applicationcfc">topic</a> I covered last week. Most importantly though - notice his lock. He is using a scope based lock to ensure his update of the application variable is single threaded. Now lets move on to the onSessionEnd method:
 
 <code>
 &lt;cffunction name="onSessionEnd" output="false"&gt;

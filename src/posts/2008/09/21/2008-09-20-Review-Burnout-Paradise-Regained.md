@@ -9,7 +9,7 @@ permalink: /2008/09/21/Review-Burnout-Paradise-Regained
 guid: 3025
 ---
 
-Way back in February I did a quick review <a href="http://www.raymondcamden.com/index.cfm/2008/2/16/Review-Burnout-Paradise-Lost">Burnout Paradise</a>, the first <i>real</i> Burnout for the next gen systems. I talked about how disappointing the races were due to the open sandbox approach of the game. Burnout has always been about speed, and once you do something to make you want to slow down, you lose something what makes Burnout fun. The further lack of a reset for races just made me want to give up - which I did.
+Way back in February I did a quick review <a href="https://www.raymondcamden.com/2008/02/16/review-burnout-paradise-lost">Burnout Paradise</a>, the first <i>real</i> Burnout for the next gen systems. I talked about how disappointing the races were due to the open sandbox approach of the game. Burnout has always been about speed, and once you do something to make you want to slow down, you lose something what makes Burnout fun. The further lack of a reset for races just made me want to give up - which I did.
 <!--more-->
 Criterion, the makes of Burnout, did something interesting though. Over the past year they have been working on updates to the game. This is not unusual. One of the coolest features of the current generation of game consoles is that games can be updated with bug fixes and new features. For updates that are purely feature-related, sometimes there will be a cost involved. Crackdown did this (which I still say is one of the best games I've every played, far more fun than Halo 3 was), but also released a smaller, free update as well, which was nice. 
 

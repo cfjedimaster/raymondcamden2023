@@ -11,7 +11,7 @@ guid: 4007
 
 I'm a regular reader of <a href="http://www.dzone.com">DZone</a>, a good tech aggregator. One of the items today caught my attention and I thought I'd share it with my readers: <a href="http://mashable.com/2010/10/21/php-tips-for-beginners/">10 Beginner Tips from PHP Masters</a> So why in the heck am I linking to a PHP article? Two reasons.
 <!--more-->
-In my <a href="http://www.raymondcamden.com/index.cfm/2010/10/29/Slides-from-my-MAX-presentation-Best-Practices-of-the-Modern-ColdFusion-Developer">MAX presentation</a> one of the things I recommended to developers was learning a new language. I boldly stated that learning PHP might be an option. (But I'd probably recommend Flex or AIR over PHP as it compliments ColdFusion a heck of a lot more.) With that in mind, whenever I see an article about PHP development that may be interesting, I try to make time to look at it. It isn't always helpful. (I can remember reading about PDF development in PHP and thanking Adobe for making things so simple with cfdocument.) But it certainly gives you perspective and that can useful.
+In my <a href="https://www.raymondcamden.com/2010/10/29/Slides-from-my-MAX-presentation-Best-Practices-of-the-Modern-ColdFusion-Developer">MAX presentation</a> one of the things I recommended to developers was learning a new language. I boldly stated that learning PHP might be an option. (But I'd probably recommend Flex or AIR over PHP as it compliments ColdFusion a heck of a lot more.) With that in mind, whenever I see an article about PHP development that may be interesting, I try to make time to look at it. It isn't always helpful. (I can remember reading about PDF development in PHP and thanking Adobe for making things so simple with cfdocument.) But it certainly gives you perspective and that can useful.
 
 The second reason I'm pointing this article out is that - for the most part - everything stated in the article could be useful for beginner ColdFusion developers as well. This isn't surprising really. Good development practices are universal. But it's the type of article that folks may dismiss out of hand due to being labelled a "PHP" article.
 
@@ -31,7 +31,7 @@ One of the biggest "sins" you could do is be a user of OS and never a contributo
 
 <b>4) Just Do It</b>
 
-Ditto. I made the same recommendation in my presentation. I'm a big fan of writing <a href="http://www.coldfusionjedi.com/index.cfm/2009/7/23/Generating-mazes-in-ColdFusion">stupid, useless code</a>. I find it a great way to "exercise" my development skills.
+Ditto. I made the same recommendation in my presentation. I'm a big fan of writing <a href="https://www.raymondcamden.com/2009/07/23/Generating-mazes-in-ColdFusion">stupid, useless code</a>. I find it a great way to "exercise" my development skills.
 
 <b>5) Avoid Coding Burnout</b>
 

@@ -10,7 +10,7 @@ guid: 5314
 ---
 
 <p>
-Pardon the cryptic title. Earlier this morning I was working on a demo (the result of which is documented <a href="http://www.raymondcamden.com/2014/9/23/Simple-photo-filters-with-VintageJS-and-Cordova">here</a>) that I knew was going to be rather simple. Therefore I decided to skip using Ionic since AngularJS would have been overkill for what I was producing. I was ok with that, but what I <i>really</i> didn't like was losing live reload and logging in my terminal. Turns out there is a rather obvious way to get that.
+Pardon the cryptic title. Earlier this morning I was working on a demo (the result of which is documented <a href="https://www.raymondcamden.com/2014/09/23/Simple-photo-filters-with-VintageJS-and-Cordova">here</a>) that I knew was going to be rather simple. Therefore I decided to skip using Ionic since AngularJS would have been overkill for what I was producing. I was ok with that, but what I <i>really</i> didn't like was losing live reload and logging in my terminal. Turns out there is a rather obvious way to get that.
 </p>
 <!--more-->
 <p>

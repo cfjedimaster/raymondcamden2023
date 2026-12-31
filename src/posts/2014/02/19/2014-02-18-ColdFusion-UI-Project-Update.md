@@ -10,7 +10,7 @@ guid: 5155
 ---
 
 <p>
-About a month ago <a href="http://cfmlblog.adamcameron.me/">Adam Cameron</a> and I <a href="http://www.raymondcamden.com/index.cfm/2014/1/23/Im-not-going-to-tell-you-to-stop-using-ColdFusion-UI-tags-anymore">announced</a> the ColdFusion UI project - a set of articles/demos that demonstrate how to do UI <i>without</i> the ColdFusion UI tags (like cfform, cftable, etc). I wanted to give folks a quick update on the project.
+About a month ago <a href="http://cfmlblog.adamcameron.me/">Adam Cameron</a> and I <a href="https://www.raymondcamden.com/2014/01/23/Im-not-going-to-tell-you-to-stop-using-ColdFusion-UI-tags-anymore">announced</a> the ColdFusion UI project - a set of articles/demos that demonstrate how to do UI <i>without</i> the ColdFusion UI tags (like cfform, cftable, etc). I wanted to give folks a quick update on the project.
 </p>
 
 <p>

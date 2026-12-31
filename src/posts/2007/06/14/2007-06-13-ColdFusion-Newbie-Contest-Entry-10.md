@@ -9,7 +9,7 @@ permalink: /2007/06/14/ColdFusion-Newbie-Contest-Entry-10
 guid: 2121
 ---
 
-This last entry in the <a href="http://www.raymondcamden.com/index.cfm/2007/4/16/ColdFusion-Newbie-Contest-Announced--Monster-Maker">ColdFusion Newbie Contest</a> is here! It is an application created by Phillip Senn. As with the previous entry, I had difficulty setting up the code locally (due to my not having SQL Server at the time), so I'm going to point people to the online version: <a href="http://www.aacr9.com/index/camdenfamily/tamagotchi/">http://www.aacr9.com/index/camdenfamily/tamagotchi/</a>
+This last entry in the <a href="https://www.raymondcamden.com/2007/04/16/ColdFusion-Newbie-Contest-Announced-Monster-Maker">ColdFusion Newbie Contest</a> is here! It is an application created by Phillip Senn. As with the previous entry, I had difficulty setting up the code locally (due to my not having SQL Server at the time), so I'm going to point people to the online version: <a href="http://www.aacr9.com/index/camdenfamily/tamagotchi/">http://www.aacr9.com/index/camdenfamily/tamagotchi/</a>
 <!--more-->
 This entry is rather simple. As you can see - you are dropped into the creature maintenance immediately. A database is used for everything and I believe this means that if multiple readers hit the site, they will all be affecting the creature at the same time. So those of you who have easier access to SQL Server and want to try this application should download it instead. Anyway, as you can see, you simply feed and pet the creature, and that is it. In fact, I couldn't even kill off the creature. From a game play perspective, there isn't a lot here honestly, but there is some interesting code here for us to talk about. (Although the trick with making the image bigger as the creature ate was pretty funny.)
 
@@ -27,7 +27,7 @@ Most impressive is the use of Application.cfc. I do not believe many of the entr
 
 I wonder how well this would work. I thought most bots actually <i>had</i> a user agent. It does bring up a good point. I know Michael Dinowitz has done some good work in blocking sessions for robots and has found this to be a big help for server performance. I don't know if Michael has written this up yet into a formal article, but if he hasn't, he should. (In his copious free time of course.)
 
-In the last <a href="http://www.coldfusionjedi.com/index.cfm/2007/6/13/ColdFusion-Newbie-Contest--Entry-9">entry</a>, one of the things I warned about was the use of hard coded numbers in the code. So for example, if "1" means happy, I'd abstract that so that you can do getHappyState instead. I see similar type issues in Phillips code, specifically in index.cfm where he handling updating the state of the creature.
+In the last <a href="https://www.raymondcamden.com/2007/06/13/ColdFusion-Newbie-Contest-Entry-9">entry</a>, one of the things I warned about was the use of hard coded numbers in the code. So for example, if "1" means happy, I'd abstract that so that you can do getHappyState instead. I see similar type issues in Phillips code, specifically in index.cfm where he handling updating the state of the creature.
 
 Another issue - and let me be 100% clear this - this is <b>not</b> a fair complaint for Phillip. I am bringing it up as a warning to others but not to say that Phillip did anything bad here. I noticed a file named session.cfm. It simply did this:
 

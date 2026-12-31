@@ -10,7 +10,7 @@ guid: 5343
 ---
 
 <p>
-As you know, lately I've been publishing simple Cordova examples that involve the file system. I'm working on a demo that involves background asset downloads (see the <a href="http://www.raymondcamden.com/2014/10/7/Cordova-and-Large-Asset-Downloads--An-Abstract">blog entry</a>) but I thought I'd take a break from that and write up something super simple, but hopefully helpful, that demonstrates file writing.
+As you know, lately I've been publishing simple Cordova examples that involve the file system. I'm working on a demo that involves background asset downloads (see the <a href="https://www.raymondcamden.com/2014/10/07/Cordova-and-Large-Asset-Downloads-An-Abstract">blog entry</a>) but I thought I'd take a break from that and write up something super simple, but hopefully helpful, that demonstrates file writing.
 </p>
 <!--more-->
 <p>

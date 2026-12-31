@@ -17,4 +17,4 @@ Sorry for all the 'why' questions today - but this is the second time today I've
 <li>3.2: HTML 3.2
 </ul>
 
-I'm wondering if this is something that was planned a while ago and just forgotten - like the <a href="http://www.raymondcamden.com/index.cfm/2007/11/27/Why-must-cfexecute-be-closed">cfexecute oddity</a> I found earlier.
+I'm wondering if this is something that was planned a while ago and just forgotten - like the <a href="https://www.raymondcamden.com/2007/11/27/Why-must-cfexecute-be-closed">cfexecute oddity</a> I found earlier.

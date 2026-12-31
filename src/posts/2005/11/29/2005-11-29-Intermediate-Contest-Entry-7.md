@@ -9,7 +9,7 @@ permalink: /2005/11/29/Intermediate-Contest-Entry-7
 guid: 943
 ---
 
-Welcome to the seventh entry in the <a href="http://ray.camdenfamily.com/index.cfm/2005/10/30/Intermediate-ColdFusion-Contest">Intermediate ColdFusion Contest</a>. The earlier entries may be found at the end of this post. Today's entry is from Jason Fill. Before reading on, please check his application <a href="http://ray.camdenfamily.com/demos/contest2/jfill">here</a>. You can download his code from the download link at the bottom. Please respect the copyright of the creator.
+Welcome to the seventh entry in the <a href="https://www.raymondcamden.com/2005/10/30/Intermediate-ColdFusion-Contest">Intermediate ColdFusion Contest</a>. The earlier entries may be found at the end of this post. Today's entry is from Jason Fill. Before reading on, please check his application <a href="http://ray.camdenfamily.com/demos/contest2/jfill">here</a>. You can download his code from the download link at the bottom. Please respect the copyright of the creator.
 <!--more-->
 The first thing I noticed was how the page updated. It was obviously DHTML (or AJAX, or whatever you wanted to call it), so I dug a bit into his code. I'm going to cheat a bit and make my writing a bit easier by quoting his docs from play.cfm:
 
@@ -49,10 +49,10 @@ As with many other submissions, his CFC doesn't use var scoping. (Yes, I'm getti
 
 Earlier Entries:
 <ul>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/28/Intermediate-Contest-Entry-6">Entry 6</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/23/Intermediate-Contest-Entry-4">Entry 5</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/21/Intermediate-Contest-Entry-4">Entry 4</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/18/Intermedia-Contest-Entry-3">Entry 3</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/17/Intermediate-Contest-Entry-2">Entry 2</a>
-<li><a href="http://ray.camdenfamily.com/index.cfm/2005/11/16/Intermediate-Contest-Entry-1">Entry 1</a>
+<li><a href="https://www.raymondcamden.com/2005/11/28/Intermediate-Contest-Entry-6">Entry 6</a>
+<li><a href="https://www.raymondcamden.com/2005/11/23/Intermediate-Contest-Entry-4">Entry 5</a>
+<li><a href="https://www.raymondcamden.com/2005/11/21/Intermediate-Contest-Entry-4">Entry 4</a>
+<li><a href="https://www.raymondcamden.com/2005/11/18/Intermedia-Contest-Entry-3">Entry 3</a>
+<li><a href="https://www.raymondcamden.com/2005/11/17/Intermediate-Contest-Entry-2">Entry 2</a>
+<li><a href="https://www.raymondcamden.com/2005/11/16/Intermediate-Contest-Entry-1">Entry 1</a>
 </ul><p><a href='enclosures/D{% raw %}%3A%{% endraw %}5Cwebsites{% raw %}%5Ccamdenfamily%{% endraw %}5Csource{% raw %}%5Cmorpheus%{% endraw %}5Cblog{% raw %}%5Cenclosures%{% endraw %}2Fjfill%2Ezip'>Download attached file.</a></p>

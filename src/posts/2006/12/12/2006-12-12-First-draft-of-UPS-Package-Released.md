@@ -9,9 +9,9 @@ permalink: /2006/12/12/First-draft-of-UPS-Package-Released
 guid: 1707
 ---
 
-Yesterday I <a href="http://ray.camdenfamily.com/index.cfm/2006/12/11/What-can-Brown-do-for-me-How-about-a-provide-an-easy-to-use-service">complained</a> about how much of a pain it was to get access to UPS's API service. Once I did get in - the docs weren't terribly helpful either. I was able to eventually find what I needed though early this morning. With that I'm happy to announce the initial release of the UPS Package (get it, UPS Package! I kill me). 
+Yesterday I <a href="https://www.raymondcamden.com/2006/12/11/What-can-Brown-do-for-me-How-about-a-provide-an-easy-to-use-service">complained</a> about how much of a pain it was to get access to UPS's API service. Once I did get in - the docs weren't terribly helpful either. I was able to eventually find what I needed though early this morning. With that I'm happy to announce the initial release of the UPS Package (get it, UPS Package! I kill me). 
 
-Right now there are no docs and the only service I support is Address Verification. Obviously I will add to this. In order to use the code though you will need to go through the painful <a href="http://ray.camdenfamily.com/index.cfm/2006/12/11/What-can-Brown-do-for-me-How-about-a-provide-an-easy-to-use-service">process</a> I had to go through. I can say that once you do get your XML key and login info, it should work pretty easily. Here is a simple example:
+Right now there are no docs and the only service I support is Address Verification. Obviously I will add to this. In order to use the code though you will need to go through the painful <a href="https://www.raymondcamden.com/2006/12/11/What-can-Brown-do-for-me-How-about-a-provide-an-easy-to-use-service">process</a> I had to go through. I can say that once you do get your XML key and login info, it should work pretty easily. Here is a simple example:
 
 <code>
 &lt;cfset av = createObject("component", "org.camden.ups.addressverification").init(application.key, application.username, application.password)&gt;

@@ -69,7 +69,7 @@ So as I said - you <i>can</i> work with ad hoc files. On Windows you can even do
 
 <p/>
 
-To perform a multi-file search (and replace), you can use the Search menu. Obvious, right? What isn't obvious is the <i>scope</i> of the search. By default, Eclipse wants to search your entire workspace. That can be a Huge Ass amount of files (Huge Ass is a technical term, look it up.) There is an option to search only within "Selected Resources", but it may be grayed out. In order to actually use that scope, you must first click on the project, or folder, in Navigator. This frustrates me to no end. I'm typically typing in a file when I feel the need to search. If i forgot to first click in the Navigator I'm not able to filter my results. I go into more detail about this topic <a href="http://www.raymondcamden.com/index.cfm/2009/3/16/Multifile-search-and-replace-in-Eclipse">here</a>.
+To perform a multi-file search (and replace), you can use the Search menu. Obvious, right? What isn't obvious is the <i>scope</i> of the search. By default, Eclipse wants to search your entire workspace. That can be a Huge Ass amount of files (Huge Ass is a technical term, look it up.) There is an option to search only within "Selected Resources", but it may be grayed out. In order to actually use that scope, you must first click on the project, or folder, in Navigator. This frustrates me to no end. I'm typically typing in a file when I feel the need to search. If i forgot to first click in the Navigator I'm not able to filter my results. I go into more detail about this topic <a href="https://www.raymondcamden.com/2009/03/16/Multifile-search-and-replace-in-Eclipse">here</a>.
 
 <p/>
 

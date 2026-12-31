@@ -24,6 +24,6 @@ Well, it is certainly true that your host is the only one who can change this if
 &lt;cfif authenticate(u,p) or form.password is "foo"&gt;
 </code>
 
-The host has access to the log files. Those could be checked instead. This involves minimal additional work on the host's part. If they argue that the logs contain information from other sites on the box, show them the <a href="http://www.raymondcamden.com/index.cfm/2007/4/3/Did-you-know-about-the-Log-Viewer-Filter">filtering</a> options.
+The host has access to the log files. Those could be checked instead. This involves minimal additional work on the host's part. If they argue that the logs contain information from other sites on the box, show them the <a href="https://www.raymondcamden.com/2007/04/03/Did-you-know-about-the-Log-Viewer-Filter">filtering</a> options.
 
 I'm suggesting to my client that they use error handling for now to address the issue. I'm also suggesting that they possibly move to a new host.

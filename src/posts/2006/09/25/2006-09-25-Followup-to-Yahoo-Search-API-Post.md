@@ -9,7 +9,7 @@ permalink: /2006/09/25/Followup-to-Yahoo-Search-API-Post
 guid: 1553
 ---
 
-Yesterday I wrote a <a href="http://ray.camdenfamily.com/index.cfm/2006/9/24/Yahoo-Search-API">quick post</a> about using Yahoo's search API. I wanted to follow it up with a slightly more useful example. On of the commenters on my last post noted that Yahoo seemed to respond pretty quickly, and I have to agree. The results take little to no time to return. Anyway, on to the example.
+Yesterday I wrote a <a href="https://www.raymondcamden.com/2006/09/24/Yahoo-Search-API">quick post</a> about using Yahoo's search API. I wanted to follow it up with a slightly more useful example. On of the commenters on my last post noted that Yahoo seemed to respond pretty quickly, and I have to agree. The results take little to no time to return. Anyway, on to the example.
 <!--more-->
 This example once again uses the search API to return results. However, this time I'm doing something different with the results. Let me show the code first and then I'll explain.
 
@@ -60,7 +60,7 @@ This example once again uses the search API to return results. However, this tim
 &lt;/cfif&gt;
 </code>
 
-The code begins pretty much as yesterday's did, except I added a new variable, "mysite". Yahoo lets you filter search results by site, but that is not what I'm doing. (Jeff posted a perfect example of that in <a href="http://ray.camdenfamily.com/index.cfm/2006/9/24/Yahoo-Search-API#cE56D0301-F519-34FE-FF0D97518EEEC809">this comment</a>.) Instead, scroll down to this line:
+The code begins pretty much as yesterday's did, except I added a new variable, "mysite". Yahoo lets you filter search results by site, but that is not what I'm doing. (Jeff posted a perfect example of that in <a href="https://www.raymondcamden.com/2006/09/24/Yahoo-Search-API#cE56D0301-F519-34FE-FF0D97518EEEC809">this comment</a>.) Instead, scroll down to this line:
 
 <code>
 &lt;cfif findNoCase(mysite, iURL)&gt;

@@ -13,7 +13,7 @@ So on Tuesday my new MacPro arrived, completing my move to the Mac platform. I'v
 <!--more-->
 I was surprised by how few USB ports are on the system (3). My Dell has something like 7 I think. Luckily my Dell monitor has 4 by itself, so I'm ok. 
 
-Sound is a bit weird. When I booted up - sound wanted to output from the box itself - not my speakers. I was able to fix that easily enough - but so far I've not been able to get Firefox to make any sound (which isn't such a <a href="http://ray.camdenfamily.com/index.cfm?mode=entry&entry=6BD00244-E74B-E846-410B782C9DF16813">bad thing</a>). Also - when I plug in the headphones I have to tell OSX to output into the headphone jack. That should be automatic.
+Sound is a bit weird. When I booted up - sound wanted to output from the box itself - not my speakers. I was able to fix that easily enough - but so far I've not been able to get Firefox to make any sound (which isn't such a <a href="https://www.raymondcamden.com/2005/04/22/6BD00244-E74B-E846-410B782C9DF16813">bad thing</a>). Also - when I plug in the headphones I have to tell OSX to output into the headphone jack. That should be automatic.
 
 The next problem is the keyboard. I've got a MS Natural Keyboard that I absolutely love. MS provides a OSX driver for it, but I'm having issues getting used to Cut and Paste using the Alt key instead of the Ctrl key (maybe I haven't set things up right). Also - "End" doesn't go to the end of the line. Instead it goes to the end of the document. 
 

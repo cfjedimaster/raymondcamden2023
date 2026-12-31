@@ -9,7 +9,7 @@ permalink: /2010/03/25/Yet-another-CFMAP-Demo-Bird-Report-App
 guid: 3763
 ---
 
-Last week I wrote a <a href="http://www.raymondcamden.com/index.cfm/2010/3/16/Ask-a-Jedi-Click-a-CFMAP-to-get-LongitudeLatitude">blog entry</a> on how one could get the longitude and latitude of a position clicked on in a map. In my example, I built a simple "Bird Sighting Report" application. Every time you clicked on the map it got the longitude and latitude and create a form element from it. This worked for a simple demo, but I thought I could expand a bit on it and make it more "real world". Here is what I came up with.
+Last week I wrote a <a href="https://www.raymondcamden.com/2010/03/16/Ask-a-Jedi-Click-a-CFMAP-to-get-LongitudeLatitude">blog entry</a> on how one could get the longitude and latitude of a position clicked on in a map. In my example, I built a simple "Bird Sighting Report" application. Every time you clicked on the map it got the longitude and latitude and create a form element from it. This worked for a simple demo, but I thought I could expand a bit on it and make it more "real world". Here is what I came up with.
 <!--more-->
 <p/>
 
@@ -66,7 +66,7 @@ GEvent.addListener(map, "addoverlay", function(overlay) {
 
 <p/>
 
-So theres a bit going on here. First off, I'm recording the markers in an array. Back in December I <a href="http://www.coldfusionjedi.com/index.cfm/2009/12/12/Working-with-Dynamic-Map-Markers-in-ColdFusion-9">blogged</a> about a way to handle adding and removing markers. Because ColdFusion's addMarker didn't return the marker object, I used this technique to store the markers in an array I could manipulate later. (See note at the end of the blog entry on a thought I just had on how I could simplify this.) For the most part, I'm just creating a big old text block. I store the longitude and latitude in the hidden field and create a textarea for the report. 
+So theres a bit going on here. First off, I'm recording the markers in an array. Back in December I <a href="https://www.raymondcamden.com/2009/12/12/Working-with-Dynamic-Map-Markers-in-ColdFusion-9">blogged</a> about a way to handle adding and removing markers. Because ColdFusion's addMarker didn't return the marker object, I used this technique to store the markers in an array I could manipulate later. (See note at the end of the blog entry on a thought I just had on how I could simplify this.) For the most part, I'm just creating a big old text block. I store the longitude and latitude in the hidden field and create a textarea for the report. 
 
 <p/>
 

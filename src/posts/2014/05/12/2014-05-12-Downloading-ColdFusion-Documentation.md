@@ -18,5 +18,5 @@ Also on this page are downloads for ColdFusion 10, ColdFusion Builder 2, and Col
 </p>
 
 <p>
-Finally, you may remember I <a href="http://www.raymondcamden.com/index.cfm/2014/3/30/Check-out-Dash">reviewed</a> Dash for OS X a few weeks ago. Don't forget that it supports ColdFusion documentation as well.
+Finally, you may remember I <a href="https://www.raymondcamden.com/2014/03/30/Check-out-Dash">reviewed</a> Dash for OS X a few weeks ago. Don't forget that it supports ColdFusion documentation as well.
 </p>

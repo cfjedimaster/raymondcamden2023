@@ -57,7 +57,7 @@ formfieldid.selectedIndex=preselected;
 
 However when I ran this, the dropdown went away completely! Turns out my observer was running when the data was loaded. This was expected. But it was firing before Spry had a chance to actually update the HTML!
 
-Luckily there is another way of handling it. Instead of watching over the dataset, we simply observe the region! I've blogged about <a href="http://ray.camdenfamily.com/index.cfm/2006/7/14/New-features-in-Spry#more">region notifications</a> before, using the simpler format of div's with state values. You can also write custom JavaScript code as well. Consider this new example:
+Luckily there is another way of handling it. Instead of watching over the dataset, we simply observe the region! I've blogged about <a href="https://www.raymondcamden.com/2006/07/14/New-features-in-Spry#more">region notifications</a> before, using the simpler format of div's with state values. You can also write custom JavaScript code as well. Consider this new example:
 
 <code>
 var myObserver = new Object;

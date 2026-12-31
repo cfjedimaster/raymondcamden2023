@@ -27,4 +27,4 @@ W.T.F. So I can understand they have a policy. But in this case their own suppor
 
 I'm kinda sad. With Vizio's recent CES announcements I was kind of excited about them. But if this is how their support is run I'll never be buying from them again.
 
-p.s. Please read <a href="http://www.raymondcamden.com/index.cfm/2011/1/6/Why-I-dont-recommend-Vizio#cCC910406-FBB6-E535-1AE78C21ACA1C008">this comment</a>. Great turnaround on this.
+p.s. Please read <a href="https://www.raymondcamden.com/2011/01/06/Why-I-dont-recommend-Vizio#cCC910406-FBB6-E535-1AE78C21ACA1C008">this comment</a>. Great turnaround on this.

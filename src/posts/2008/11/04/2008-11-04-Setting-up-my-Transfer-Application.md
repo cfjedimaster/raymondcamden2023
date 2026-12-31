@@ -9,7 +9,7 @@ permalink: /2008/11/04/Setting-up-my-Transfer-Application
 guid: 3083
 ---
 
-Following up on my <a href="http://www.raymondcamden.com/index.cfm/2008/11/3/ColdFusion-and-Transfer-And-that-3-letter-O-word">blog entry</a> from yesterday, today I'm going to talk about how to install Transfer and what my simple little application is going to look like.
+Following up on my <a href="https://www.raymondcamden.com/2008/11/03/ColdFusion-and-Transfer-And-that-3-letter-O-word">blog entry</a> from yesterday, today I'm going to talk about how to install Transfer and what my simple little application is going to look like.
 <!--more-->
 Installation, like with most frameworks, consists of simply downloading a zip, extracting, and either placing the files under your application or creating a ColdFusion mapping. You can find download links <a href="http://www.transfer-orm.com/?action=transfer.download">here</a>. This is no different than ColdSpring, Model-Glue, etc, but I really like to make use of ColdFusion 8's new ability to define mappings on the fly. So with that in mind, I placed Transfer in web root in a folder named transer1.1.
 

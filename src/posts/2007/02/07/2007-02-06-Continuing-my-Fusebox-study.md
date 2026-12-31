@@ -9,7 +9,7 @@ permalink: /2007/02/07/Continuing-my-Fusebox-study
 guid: 1824
 ---
 
-In my <a href="http://ray.camdenfamily.com/index.cfm/2007/2/5/Installing-Fusebox">last entry</a> I talked about how to install the Fusebox framework and how to create a basic Fusebox application install using the skeleton. I confirmed that the skeleton worked (you can see it <a href="http://ray.camdenfamily.com/skeleton">here</a>) and now I want to dig down a bit more into what actually goes on when you run the application.
+In my <a href="https://www.raymondcamden.com/2007/02/05/Installing-Fusebox">last entry</a> I talked about how to install the Fusebox framework and how to create a basic Fusebox application install using the skeleton. I confirmed that the skeleton worked (you can see it <a href="http://ray.camdenfamily.com/skeleton">here</a>) and now I want to dig down a bit more into what actually goes on when you run the application.
 
 I read - a few times - the documentation on the <a href="http://www.fusebox.org/index.cfm?fuseaction=documentation.Fusebox4Lifecycle">Fusebox life cycle</a>. (As a note - the docs refer to Fusebox 4 still. This is a known bug.) What follows is my take on what I read in the docs, and how it compares to Model-Glue.
 <!--more-->

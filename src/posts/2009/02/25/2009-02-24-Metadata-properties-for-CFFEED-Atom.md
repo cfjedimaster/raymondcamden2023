@@ -9,7 +9,7 @@ permalink: /2009/02/25/Metadata-properties-for-CFFEED-Atom
 guid: 3251
 ---
 
-Many, many moons ago (August 07 to be precise), I wrote a blog entry on <a href="http://www.raymondcamden.com/index.cfm/2007/8/22/Metadata-properties-for-CFFEED">metadata properties</a> for created feeds when using the CFFEED tag. I mentioned how the docs only cover a few of the possible items and mentioned <i>nothing</i> about metadata for Atom feeds. I said I'd follow up with an Atom example never got around to it. A reader graciously reminded me of this so I took a look earlier this week. Here is what I found.
+Many, many moons ago (August 07 to be precise), I wrote a blog entry on <a href="https://www.raymondcamden.com/2007/08/22/Metadata-properties-for-CFFEED">metadata properties</a> for created feeds when using the CFFEED tag. I mentioned how the docs only cover a few of the possible items and mentioned <i>nothing</i> about metadata for Atom feeds. I said I'd follow up with an Atom example never got around to it. A reader graciously reminded me of this so I took a look earlier this week. Here is what I found.
 <!--more-->
 First, I want to thank Ben Garret for sharing some links to the Atom specs. That is what I used for my testing and it was a great help. Specifically, this link inside the Atom spec focused on the elements that cover an Atom feed as a whole: <a href="http://www.atomenabled.org//developers/syndication/atom-format-spec.php#atom.documents">http://www.atomenabled.org//developers/syndication/atom-format-spec.php#atom.documents</a>
 

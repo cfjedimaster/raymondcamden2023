@@ -10,7 +10,7 @@ guid: 5221
 ---
 
 <p>
-Just a quick note to remind folks of the <a href="http://www.raymondcamden.com/index.cfm/2014/1/23/Im-not-going-to-tell-you-to-stop-using-ColdFusion-UI-tags-anymore">crusade</a> <a href="http://cfmlblog.adamcameron.me/">Adam Cameron</a> and I kicked off a few months ago - <a href="https://github.com/cfjedimaster/ColdFusion-UI-the-Right-Way">ColdFusion UI - The Right Way</a>.
+Just a quick note to remind folks of the <a href="https://www.raymondcamden.com/2014/01/23/Im-not-going-to-tell-you-to-stop-using-ColdFusion-UI-tags-anymore">crusade</a> <a href="http://cfmlblog.adamcameron.me/">Adam Cameron</a> and I kicked off a few months ago - <a href="https://github.com/cfjedimaster/ColdFusion-UI-the-Right-Way">ColdFusion UI - The Right Way</a>.
 </p>
 <!--more-->
 <p>

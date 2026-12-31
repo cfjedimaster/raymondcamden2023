@@ -53,7 +53,7 @@ private function getStockPricesResult(result:ResultEvent):void {
 
 Swiz does a heck of a lot more than what you will see in the code, but I can't describe how much of a relief it was to have this framework. It removed what was probably the biggest barrier to my Flex development. 
 
-The other interesting aspect was the integration with BlazeDS. Well, not terribly interesting. The code actually is pretty trivial. The server setup was the worst part. (I talked about it more <a href="http://www.raymondcamden.com/index.cfm/2009/4/19/Have-you-installed-BlazeDS-with-ColdFusion">here</a>.) The Flex code for chatting came down to something like 10 lines of code. So for example, to tell the app to listen to and broadcast to the server begins with two declarations:
+The other interesting aspect was the integration with BlazeDS. Well, not terribly interesting. The code actually is pretty trivial. The server setup was the worst part. (I talked about it more <a href="https://www.raymondcamden.com/2009/04/19/Have-you-installed-BlazeDS-with-ColdFusion">here</a>.) The Flex code for chatting came down to something like 10 lines of code. So for example, to tell the app to listen to and broadcast to the server begins with two declarations:
 
 <code>
 &lt;mx:Producer id="producer" destination="ColdFusionGateway" channelSet="{% raw %}{myAmfPollingChannel}{% endraw %}" fault="Alert.show(event.faultDetail)"/&gt;

@@ -9,7 +9,7 @@ permalink: /2006/07/28/Two-Spry-Questions
 guid: 1436
 ---
 
-I had a few Spry questions during my <a href="http://ray.camdenfamily.com/index.cfm/2006/7/27/Spry-Presentation-RecordingZip">presentation</a> that I wasn't able to answer. I pinged the <a href="http://www.adobe.com/cfusion/webforums/forum/categories.cfm?forumid=72&catid=602">Spry Forum</a> and got the responses I needed.
+I had a few Spry questions during my <a href="https://www.raymondcamden.com/2006/07/27/Spry-Presentation-RecordingZip">presentation</a> that I wasn't able to answer. I pinged the <a href="http://www.adobe.com/cfusion/webforums/forum/categories.cfm?forumid=72&catid=602">Spry Forum</a> and got the responses I needed.
 
 First - does Spry let you sort by two columns? The answer is yes. dougsm (of the famous <a href="http://www.bigdoug.com/SpryPatches/">Spry Patches</a> page) showed this example:
 

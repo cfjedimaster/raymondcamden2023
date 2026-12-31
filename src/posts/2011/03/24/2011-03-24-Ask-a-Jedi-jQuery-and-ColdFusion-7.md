@@ -27,4 +27,4 @@ However, you can easily generate JSON yourself. <a href="http://jsonutil.riaforg
 
 So - what about your second point - blog examples that are CF8/9 only. Speaking only for myself, I tend to always use the latest/greatest syntax. I recognize my readers can't always upgrade to the latest version right away. If asked about a specific feature, I definitely don't mind explaining how something could be done in CF#Current-1#. Just ask. :)
 
-And finally - how do you know what was added when? I've got a blog post on that: <a href="http://www.raymondcamden.com/index.cfm/2009/11/4/Checking-for-updates-to-tagsfunctions-in-ColdFusion-9">Checking for updates to tags/functions in ColdFusion 9</a>
+And finally - how do you know what was added when? I've got a blog post on that: <a href="https://www.raymondcamden.com/2009/11/04/Checking-for-updates-to-tagsfunctions-in-ColdFusion-9">Checking for updates to tags/functions in ColdFusion 9</a>

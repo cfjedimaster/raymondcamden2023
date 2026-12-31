@@ -9,8 +9,8 @@ permalink: /2007/05/19/ColdFusion-Newbie-Contest-Entry-2
 guid: 2052
 ---
 
-<img src="http://ray.camdenfamily.com/demos/contest6/sheep1.jpg" align="left" hspace="10"> Ok, I have to admit. I'm completely impressed by the first two entries in my <a href="http://ray.camdenfamily.com/index.cfm/2007/4/16/ColdFusion-Newbie-Contest-Announced--Monster-Maker">newbie ColdFusion contest</a>. 
-First we had <a href="http://ray.camdenfamily.com/index.cfm/2007/5/17/ColdFusion-Newbie-Contest--Entry-1">Goth Boy</a>, and now we have magical fluffy sheep by Joel Watson. Talk about variety. The design is also really well done.
+<img src="http://ray.camdenfamily.com/demos/contest6/sheep1.jpg" align="left" hspace="10"> Ok, I have to admit. I'm completely impressed by the first two entries in my <a href="https://www.raymondcamden.com/2007/04/16/ColdFusion-Newbie-Contest-Announced-Monster-Maker">newbie ColdFusion contest</a>. 
+First we had <a href="https://www.raymondcamden.com/2007/05/17/ColdFusion-Newbie-Contest-Entry-1">Goth Boy</a>, and now we have magical fluffy sheep by Joel Watson. Talk about variety. The design is also really well done.
 As dark and depressing as Goth Boy was, this entry is, well, fluffy. I think I'm going to let my kid take a turn or two at this entry and see what he thinks. Unfortunately I am unable to run a demo of this game on my server. It uses
 MySQL and while I'm slowly moving most of my developer to MySQL, this box does not have it installed. I've included a few screen shots so you can get an idea for the game and you can download the code below.
 

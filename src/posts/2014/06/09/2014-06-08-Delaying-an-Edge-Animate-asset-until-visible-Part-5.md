@@ -10,7 +10,7 @@ guid: 5240
 ---
 
 <p>
-So, in my <a href="http://www.raymondcamden.com/index.cfm/2013/12/6/Delaying-an-Edge-Animate-asset-until-visible--Part-4">last post</a> on this topic, I mentioned that I was surprised at how many times this "simple" topic kept coming up on my blog. In a way, this has turned into the series that just won't die - no matter how many times I think I've covered every little detail.
+So, in my <a href="https://www.raymondcamden.com/2013/12/06/Delaying-an-Edge-Animate-asset-until-visible-Part-4">last post</a> on this topic, I mentioned that I was surprised at how many times this "simple" topic kept coming up on my blog. In a way, this has turned into the series that just won't die - no matter how many times I think I've covered every little detail.
 </p>
 
 <p>

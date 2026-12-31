@@ -14,7 +14,7 @@ So far my Flex apps have been very simple - a bunch of forms with remoting calls
 In order to go a bit further in my skill set, I now want to figure out how to do the following:
 
 <ul>
-<li>On loading the Flex app, pop up a login screen. I know how to do something on load (I did this with my <a href="http://ray.camdenfamily.com/index.cfm/2006/11/10/Making-lemonade-with-Flex">lemonade stand</a> game). I also know that the remoting calls will be simple. Would this be better using states? States is something else I need more experience with.
+<li>On loading the Flex app, pop up a login screen. I know how to do something on load (I did this with my <a href="https://www.raymondcamden.com/2006/11/10/Making-lemonade-with-Flex">lemonade stand</a> game). I also know that the remoting calls will be simple. Would this be better using states? States is something else I need more experience with.
 <li>Once logged in, I want my Flex app to work with my CFCs in an authenticated manner. Hopefully I can do this without using roles-based security in my CFCs, but I may start off with that approach to keep it easier.
 </ul>
 

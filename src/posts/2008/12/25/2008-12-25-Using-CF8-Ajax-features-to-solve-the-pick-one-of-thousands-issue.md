@@ -100,7 +100,7 @@ selectUser = function(id,label) {
 &lt;/cfoutput&gt;
 </code>
 
-Most of the code was <a href="http://www.coldfusionjedi.com/index.cfm/2008/12/14/Ask-a-Jedi-Simple-ColdFusion-8-Ajax-Pagination">ripped</a> from an earlier blog entry and takes care of outputting a page of hard coded data. There are a few critical things to note here. First, the pagination makes use of ajaxLink. This keeps the linked content within the cfwindow container. Next, notice how each person's record is a link to a function named selectUser. 
+Most of the code was <a href="https://www.raymondcamden.com/2008/12/14/Ask-a-Jedi-Simple-ColdFusion-8-Ajax-Pagination">ripped</a> from an earlier blog entry and takes care of outputting a page of hard coded data. There are a few critical things to note here. First, the pagination makes use of ajaxLink. This keeps the linked content within the cfwindow container. Next, notice how each person's record is a link to a function named selectUser. 
 
 The selectUser function takes an ID and a label. I then use getElementById to grab the span defined in the previous template as well as the hidden form field. Once the values are updated I simply hide the window.
 

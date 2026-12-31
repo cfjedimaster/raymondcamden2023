@@ -10,7 +10,7 @@ guid: 5081
 ---
 
 <p>
-Earlier this week I <a href="http://www.raymondcamden.com/index.cfm/2013/11/5/Ripple-is-Reborn">blogged</a> about the relaunch of Ripple, a great tool for building your mobile applications with Chrome. One of the issues with the new version of Ripple is that when you edit your code, you have to run "cordova prepare" to copy the assets into your platform before you can view it in the browser.
+Earlier this week I <a href="https://www.raymondcamden.com/2013/11/05/Ripple-is-Reborn">blogged</a> about the relaunch of Ripple, a great tool for building your mobile applications with Chrome. One of the issues with the new version of Ripple is that when you edit your code, you have to run "cordova prepare" to copy the assets into your platform before you can view it in the browser.
 </p>
 <!--more-->
 <p>

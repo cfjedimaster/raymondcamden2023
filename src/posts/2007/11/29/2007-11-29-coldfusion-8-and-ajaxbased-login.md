@@ -11,7 +11,7 @@ guid: 2504
 
 Some of the new, cool, hip sites out there have done something rather neat with their login system. If you take a look at <a href="http://www.technorati.com/">Technorati</a>, notice that when you click the Sign In link, a modal window pops up. This lets you login no matter where you in the site. No need to go to another page (thank goodness, since Technorati is slow) and be sent back (hopefully) when done. Can ColdFusion 8 do this? Of course! Let's look at an example.
 <!--more-->
-First off - imagine we have an existing site. One that uses a custom tag for layout (details may be found <a href="http://www.raymondcamden.com/index.cfm/2007/9/3/ColdFusion-custom-tag-for-layout-example">here</a>). All of our pages use the custom tag. For example:
+First off - imagine we have an existing site. One that uses a custom tag for layout (details may be found <a href="https://www.raymondcamden.com/2007/09/03/ColdFusion-custom-tag-for-layout-example">here</a>). All of our pages use the custom tag. For example:
 
 <code>
 &lt;cf_layout&gt;

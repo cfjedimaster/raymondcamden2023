@@ -9,7 +9,7 @@ permalink: /2013/06/14/More-on-my-JavaScriptCookbook-Node-project
 guid: 4961
 ---
 
-Over the past couple of days I've made more progress on the Node <a href="http://www.raymondcamden.com/index.cfm/2013/6/10/New-Project-JavaScript-Cookbook">project</a> I started. If you haven't read the first article, click that previous link for the background. Here's what I've been able to do since my first post.
+Over the past couple of days I've made more progress on the Node <a href="https://www.raymondcamden.com/2013/06/10/New-Project-JavaScript-Cookbook">project</a> I started. If you haven't read the first article, click that previous link for the background. Here's what I've been able to do since my first post.
 <!--more-->
 <h2>GitHub</h2>
 I mentioned this in the comments, but if you want to look at, and criticize, my Node code, you can do so at GitHub: <a href="https://github.com/cfjedimaster/javascriptcookbook">https://github.com/cfjedimaster/javascriptcookbook</a>. Everything is in there except for the JSON file that I used to store authentication information for the admin panel and my Gmail integration (more on that in a minute). As I think I say every time, I'm still a Node/Express noob, so I wouldn't consider this to be good code, but the site is complete for now.

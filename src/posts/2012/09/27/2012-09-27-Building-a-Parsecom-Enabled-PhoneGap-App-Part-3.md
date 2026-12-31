@@ -19,7 +19,7 @@ In the end, I decided on <a href="http://twitter.github.com/bootstrap/">Twitter 
 
 Deciding on the UI framework for an application is an incredibly important decision. I don't want to trivialize that. At the same time, I want to get my nice UI done quickly and focus in on the task at hand - making use of Parse.com and PhoneGap.
 
-I began then with a simple home page based on my mockups from the <a href="http://www.raymondcamden.com/index.cfm/2012/9/21/Building-a-Parsecom-Enabled-PhoneGap-App--Part-1">first blog entry</a>. I plopped in the header graphic, some bullcrap marketing text, and my buttons. Here's how it looked:
+I began then with a simple home page based on my mockups from the <a href="https://www.raymondcamden.com/2012/09/21/Building-a-Parsecom-Enabled-PhoneGap-App-Part-1">first blog entry</a>. I plopped in the header graphic, some bullcrap marketing text, and my buttons. Here's how it looked:
 
 <img src="https://static.raymondcamden.com/images/first.png" />
 
@@ -43,7 +43,7 @@ Ok, so now let's talk about the code that's going to integrate with this form. I
 
 <script src="https://gist.github.com/3796208.js?file=gistfile1.js"></script>
 
-First off - I've got my initialization for Parse that makes use of my Application ID and JavaScript API key. I called these out in my <a href="http://www.raymondcamden.com/index.cfm/2012/9/25/Building-a-Parsecom-Enabled-PhoneGap-App--Part-2">last blog entry</a>. 
+First off - I've got my initialization for Parse that makes use of my Application ID and JavaScript API key. I called these out in my <a href="https://www.raymondcamden.com/2012/09/25/Building-a-Parsecom-Enabled-PhoneGap-App-Part-2">last blog entry</a>. 
 
 Next I create an instance of my TipObject. This is the Parse way to create a generic object type that will - eventually - be persisted. TipObject will act like a class I can reuse when working with data.
 

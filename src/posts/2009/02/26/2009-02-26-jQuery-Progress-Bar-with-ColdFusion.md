@@ -9,7 +9,7 @@ permalink: /2009/02/26/jQuery-Progress-Bar-with-ColdFusion
 guid: 3254
 ---
 
-I mentioned in yesterday's <a href="http://www.raymondcamden.com/index.cfm/2009/2/25/jQuery-Sortable-with-ColdFusion">blog posting</a> on the Sortable plugin that I was taking a closer look at jQuery UI and how I could integrate it with ColdFusion. I've taken a closer look at another of the widgets and thought I'd share my findings. (Also please note a personal request at the end.)
+I mentioned in yesterday's <a href="https://www.raymondcamden.com/2009/02/25/jQuery-Sortable-with-ColdFusion">blog posting</a> on the Sortable plugin that I was taking a closer look at jQuery UI and how I could integrate it with ColdFusion. I've taken a closer look at another of the widgets and thought I'd share my findings. (Also please note a personal request at the end.)
 <!--more-->
 The jQuery <a href="http://jqueryui.com/demos/progressbar/">Progress Bar</a> is pretty much what you would expect it to be. A bar. That shows progress. Yes, not rocket science, I know. Here is an example using the Swanky Purse theme (still my favorite theme):
 

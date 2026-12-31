@@ -9,7 +9,7 @@ permalink: /2006/05/25/Creating-a-Mailing-List-in-ColdFusion-Part-3
 guid: 1295
 ---
 
-Welcome to the third entry on my series about creating a mailing list application in ColdFusion. The previous entries are linked to at the bottom of this article. In this entry I'm going to talk about the actual mail tool (and it's about time). In general, this is a pretty simple tool, but I do have one neat trick in it I think you will like. As with the <a href="http://ray.camdenfamily.com/index.cfm/2006/5/23/Creating-a-Mailing-List-in-ColdFusion-Part-2">previous entry</a>, this script should be considered an "Admin Only" tool and should be placed behind a protected folder. Here is the script:
+Welcome to the third entry on my series about creating a mailing list application in ColdFusion. The previous entries are linked to at the bottom of this article. In this entry I'm going to talk about the actual mail tool (and it's about time). In general, this is a pretty simple tool, but I do have one neat trick in it I think you will like. As with the <a href="https://www.raymondcamden.com/2006/05/23/Creating-a-Mailing-List-in-ColdFusion-Part-2">previous entry</a>, this script should be considered an "Admin Only" tool and should be placed behind a protected folder. Here is the script:
 <!--more-->
 <code>
 &lt;!--- Just used to tell admin how many people will get the email ---&gt;
@@ -103,7 +103,7 @@ So outside of this, everything else is a simple form. But pay attention to how I
 &lt;/cfloop&gt;
 </code>
 
-So what is going on here? I'm looping over every record from the members query. If you remember, this is the record set containing all my subscribers. This is a query that contains, right now, an email and token field. As I mentioned back in the <a href="http://ray.camdenfamily.com/index.cfm/2006/5/22/Creating-a-Mailing-List-in-ColdFusion-Part-1">first entry</a>, a "real" site may have more fields, like name, age, etc. What I've done is built code to let the admin use "tokens" in the email. If the admin enters something like this:
+So what is going on here? I'm looping over every record from the members query. If you remember, this is the record set containing all my subscribers. This is a query that contains, right now, an email and token field. As I mentioned back in the <a href="https://www.raymondcamden.com/2006/05/22/Creating-a-Mailing-List-in-ColdFusion-Part-1">first entry</a>, a "real" site may have more fields, like name, age, etc. What I've done is built code to let the admin use "tokens" in the email. If the admin enters something like this:
 
 <blockquote>
 Hi, {% raw %}%name%{% endraw %}

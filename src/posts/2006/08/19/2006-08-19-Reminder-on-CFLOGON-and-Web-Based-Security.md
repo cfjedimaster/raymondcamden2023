@@ -9,7 +9,7 @@ permalink: /2006/08/19/Reminder-on-CFLOGON-and-Web-Based-Security
 guid: 1482
 ---
 
-I <a href="http://ray.camdenfamily.com/index.cfm?mode=entry&entry=93DF9C26-E949-7552-0FD3D62E488E25AB">blogged </a> about this way back in 04, but I had a client who ran into this yesterday and lost a good few days trying to debug. 
+I <a href="https://www.raymondcamden.com/2004/10/13/93DF9C26-E949-7552-0FD3D62E488E25AB">blogged </a> about this way back in 04, but I had a client who ran into this yesterday and lost a good few days trying to debug. 
 
 Folks who read my blog know that CFLOGON is probably the only thing about ColdFusion that I do not like. I was a huge fan of it, and in fact, all of my applications still use it, but after being burned by it one too many times, I'm hoping to remove the use of it completely over time.
 

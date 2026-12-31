@@ -9,7 +9,7 @@ permalink: /2010/03/12/ColdFusion-Builder-References
 guid: 3745
 ---
 
-In my <a href="http://www.raymondcamden.com/index.cfm/2010/3/10/ColdFusion-Builder--Refactoring">last blog entry</a>, I talked about how you can use ColdFusion Builder to perform code refactoring - essentially - supporting the updating of your APIs through the rest of your code base. You change some method from doX to performX, and ColdFusion Builder can help you update any scripts that make use of that code. Today I'm going to talk about the obvious related feature to this - references. 
+In my <a href="https://www.raymondcamden.com/2010/03/10/ColdFusion-Builder-Refactoring">last blog entry</a>, I talked about how you can use ColdFusion Builder to perform code refactoring - essentially - supporting the updating of your APIs through the rest of your code base. You change some method from doX to performX, and ColdFusion Builder can help you update any scripts that make use of that code. Today I'm going to talk about the obvious related feature to this - references. 
 <p/>
 In order to perform any refactoring, ColdFusionBuilder first has to actually <i>find</i> the stuff that needs updating. There are a few ways you can make use of this feature. First - you can right click on a file in your Navigator view. Unfortunately you can only do this for CFM and CFCs, and not JavaScript or CSS files. In my first test, I simply ran a references report on my layout custom tag for BlogCFC:
 <p/>
@@ -41,4 +41,4 @@ no test case #ISEMAIL()# dude
 &lt;cfset foo = isEmaiL()&gt;
 </code>
 <p/>
-CFBuilder still found it. All in all, pretty impressive. While <a href="http://www.coldfusionjedi.com/index.cfm/2010/3/10/ColdFusion-Builder--Refactoring">refactoring</a> makes me nervous (warranted or not), I can see using the references feature quite a bit!
+CFBuilder still found it. All in all, pretty impressive. While <a href="https://www.raymondcamden.com/2010/03/10/ColdFusion-Builder-Refactoring">refactoring</a> makes me nervous (warranted or not), I can see using the references feature quite a bit!

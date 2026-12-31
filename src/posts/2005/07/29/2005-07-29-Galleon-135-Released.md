@@ -9,7 +9,7 @@ permalink: /2005/07/29/Galleon-135-Released
 guid: 653
 ---
 
-As I mentioned <a href="http://ray.camdenfamily.com/index.cfm/2005/7/15/Galleon-134-Released">before</a>, I'm slowly upgrading Galleon to approach a good 2.0 release. Today I've released 1.3.5. There is only one new feature, however, as it took me a bit longer to get it ready then I thought.
+As I mentioned <a href="https://www.raymondcamden.com/2005/07/15/Galleon-134-Released">before</a>, I'm slowly upgrading Galleon to approach a good 2.0 release. Today I've released 1.3.5. There is only one new feature, however, as it took me a bit longer to get it ready then I thought.
 
 Anyway, in the past, you only had one way to get posts from Galleon, and that was using a profile-level setting. You would only get emails from threads you actually posted in. This has been ripped out and replaced with a proper subscription model. You can now subscribe to a conference, forum, or thread, and get notifications whenever a new email is sent. 
 

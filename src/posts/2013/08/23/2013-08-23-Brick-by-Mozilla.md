@@ -9,7 +9,7 @@ permalink: /2013/08/23/Brick-by-Mozilla
 guid: 5017
 ---
 
-A few months ago I wrote a post that was - perhaps - a bit over the top: <a href="http://www.raymondcamden.com/index.cfm/2013/5/22/The-Future-of-the-Web">The Future of the Web</a>. I don't deny that the title was a bit sensational, but, I honestly felt excited about what I was seeing and truly think we are seeing a tectonic shift in web development. Today's blog post isn't quite that earth shattering, but I think it's pretty darn cool.
+A few months ago I wrote a post that was - perhaps - a bit over the top: <a href="https://www.raymondcamden.com/2013/05/22/The-Future-of-the-Web">The Future of the Web</a>. I don't deny that the title was a bit sensational, but, I honestly felt excited about what I was seeing and truly think we are seeing a tectonic shift in web development. Today's blog post isn't quite that earth shattering, but I think it's pretty darn cool.
 <!--more-->
 About a week or so ago Mozilla announced the release of <a href="http://mozilla.github.io/brick/index.html">Brick</a>. Brick is a set of components based on the W3C standard for <a href="https://dvcs.w3.org/hg/webcomponents/raw-file/tip/explainer/index.html">Web Components</a>. It is - essentially - a way to create your own HTML tags and have them rendered out on the client. Anyone who has ever downloaded a UI library knows that there is a strong need for this. Imagine a developer who does <strong>not</strong> have good JavaScript experience. Instead of having to learn something like jQuery UI to add tabs to their application they can simply include a library and use tags to write out their HTML. We're aren't quite there yet but it's approaching.
 

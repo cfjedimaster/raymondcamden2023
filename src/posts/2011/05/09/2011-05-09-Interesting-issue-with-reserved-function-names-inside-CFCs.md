@@ -30,7 +30,7 @@ component {
 
 <p>
 
-Nothing crazy here, just an init method that automatically calls a method called _set that takes three arguments. Each argument is optional (don't <a href="http://www.raymondcamden.com/index.cfm/2010/12/2/Quick-Test--Script-Based-UDFs">forget about that chnage</a>) so any amount of strings sent in should be fine. Now let's look at calling code:
+Nothing crazy here, just an init method that automatically calls a method called _set that takes three arguments. Each argument is optional (don't <a href="https://www.raymondcamden.com/2010/12/02/Quick-Test-Script-Based-UDFs">forget about that chnage</a>) so any amount of strings sent in should be fine. Now let's look at calling code:
 
 <p>
 

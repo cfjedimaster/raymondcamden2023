@@ -30,7 +30,7 @@ This method is run when the application ends. You could use it for logging. Fran
 It is important to remember that you can <b>cannot</b> use the Application scope here. The application is over, remember? ColdFusion passes a copy of the Application scope to the method though and you can introspect that.
 
 <b>onMissingTemplate</b><br />
-Now this is a nice one. This method is run when a request for a CFM results in a file not found. <a href="http://www.coldfusionbloggers.org">ColdFusionBloggers.org</a> uses this. For a full blog entry on it, see: <a href="http://www.coldfusionjedi.com/index.cfm/2007/7/20/onMissingTemplate-Example">onMissingTemplate Example</a>
+Now this is a nice one. This method is run when a request for a CFM results in a file not found. <a href="http://www.coldfusionbloggers.org">ColdFusionBloggers.org</a> uses this. For a full blog entry on it, see: <a href="https://www.raymondcamden.com/2007/07/20/onMissingTemplate-Example">onMissingTemplate Example</a>
 
 <b>onRequestStart</b><br />
 This method is run before your request begins. You <i>could</i> use it to include a header, but I think this is a bad idea. I wouldn't mix display code inside your Application.cfc. Also - there may be cases where you don't want a header (like a CFM file that returns XML or JSON). You could use it to cfinclude a UDF library. Thing is - you don't have access to the Variables scope of your page here. So if you do use this method to include a UDF library, be sure to copy your UDFs into the request scope. That's something I like to do anyway since it allows me to call the UDFs from custom tags if I need them.
@@ -74,6 +74,6 @@ Like onApplicationStart, you would put any code here that should only run once p
 </code>
 
 <b>onSessionEnd</b><br />
-This is run when the session ends. Like onApplicationEnd, you can't directly access the user's session. You can, however, access a copy passed in as an argument. The Application scope is also passed in asn argument. Unlike onApplicationEnd, onSessionEnd can be very useful. It can help you determine what your user did last before his session expired. I wrote a whole blog entry on this you might find interesting: <a href="http://www.coldfusionjedi.com/index.cfm/2006/10/20/How-ColdFusion-can-save-you-business">How ColdFusion can save your business!</a>
+This is run when the session ends. Like onApplicationEnd, you can't directly access the user's session. You can, however, access a copy passed in as an argument. The Application scope is also passed in asn argument. Unlike onApplicationEnd, onSessionEnd can be very useful. It can help you determine what your user did last before his session expired. I wrote a whole blog entry on this you might find interesting: <a href="https://www.raymondcamden.com/2006/10/20/How-ColdFusion-can-save-you-business">How ColdFusion can save your business!</a>
 
 I hope this helps. While writing I found another, even long, excellent article by Ben Nadel. His also goes into the variables you can set in Application.cfc: <a href="http://www.bennadel.com/blog/726-ColdFusion-Application-cfc-Tutorial-And-Application-cfc-Reference.htm"> ColdFusion Application.cfc Tutorial And Application.cfc Reference</a>

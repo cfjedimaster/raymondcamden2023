@@ -21,7 +21,7 @@ Which function within Application.cfc would be the best place to add createObjec
 </p>
 </blockquote>
 <!--more-->
-Congratulations on moving to Application.cfc. You won't regret it. What you want to use is the onApplicationStart method. It is run when your application starts and is the proper place for initialization code. Please see this specific blog post for more information: <a href="http://www.raymondcamden.com/index.cfm/2007/11/9/Applicationcfc-Methods-and-Example-Uses">Application.cfc Methods and Example Uses</a>
+Congratulations on moving to Application.cfc. You won't regret it. What you want to use is the onApplicationStart method. It is run when your application starts and is the proper place for initialization code. Please see this specific blog post for more information: <a href="https://www.raymondcamden.com/2007/11/09/Applicationcfc-Methods-and-Example-Uses">Application.cfc Methods and Example Uses</a>
 
 <blockquote>
 <p>
@@ -30,7 +30,7 @@ concerned?  Or is it still ok to use cfinclude for master container files as lon
 </p>
 </blockquote>
 
-I think you have two questions here. Should I use cfincludes for layout and should I use a cfinclude for 'master libraries' (of UDFs I assume). Let's cover layout. I don't like using cfinclude for layout. Mainly because variables will leak in between them and for sites with complex layout, it is better to have some separation. Normally I recommend custom tags. See this article: <a href="http://www.coldfusionjedi.com/index.cfm/2007/9/3/ColdFusion-custom-tag-for-layout-example">ColdFusion custom tag for layout example</a>.
+I think you have two questions here. Should I use cfincludes for layout and should I use a cfinclude for 'master libraries' (of UDFs I assume). Let's cover layout. I don't like using cfinclude for layout. Mainly because variables will leak in between them and for sites with complex layout, it is better to have some separation. Normally I recommend custom tags. See this article: <a href="https://www.raymondcamden.com/2007/09/03/ColdFusion-custom-tag-for-layout-example">ColdFusion custom tag for layout example</a>.
 
 As for UDF libraries, I don't have a firm idea yet of what I consider best. You can easily do a cfinclude in your Application.cfc onRequestStart function. However, this will <b>not</b> place the UDFs in your variables scope. You can do this in onRequest, but onRequest has negative side effects. What I do sometimes is this - I include the library in onRequestStart, but the UDF declarations are copied to the request scope. So my UDF file may look like so:
 

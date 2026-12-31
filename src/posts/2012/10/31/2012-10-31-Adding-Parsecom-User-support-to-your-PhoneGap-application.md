@@ -9,7 +9,7 @@ permalink: /2012/10/31/Adding-Parsecom-User-support-to-your-PhoneGap-application
 guid: 4771
 ---
 
-A few days ago I wrapped up my <a href="http://www.raymondcamden.com/index.cfm/2012/10/24/Building-a-Parsecom-Enabled-PhoneGap-App--Part-5">series</a> on integrating <a href="http://www.parse.com">Parse.com</a> support with <a href="http://www.phonegap.com">PhoneGap</a>. Now that I've got a good handle on the basics, I thought I'd begin exploring some of the other features. Today I'm going to share an example of adding User support.
+A few days ago I wrapped up my <a href="https://www.raymondcamden.com/2012/10/24/Building-a-Parsecom-Enabled-PhoneGap-App-Part-5">series</a> on integrating <a href="http://www.parse.com">Parse.com</a> support with <a href="http://www.phonegap.com">PhoneGap</a>. Now that I've got a good handle on the basics, I thought I'd begin exploring some of the other features. Today I'm going to share an example of adding User support.
 <!--more-->
 Before we get into the code, let's talk a bit high level about what Parse does for User management. Even if Parse did absolutely nothing, you could still easily create "User" types and do your own authentication. But Parse actually provides support for pretty much every User-related need you can think of.
 

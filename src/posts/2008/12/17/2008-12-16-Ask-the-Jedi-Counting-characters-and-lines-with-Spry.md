@@ -18,7 +18,7 @@ however was wondering if you knew of any way to account for it.
 </p>
 </blockquote>
 
-Ah, interesting question there. For folks who may not remember, Spry has a textarea widget that allows for some fun validation rules. I discussed this in an earlier <a href="http://www.raymondcamden.com/index.cfm/2007/12/17/Spry-Validation-Textarea">blog entry</a> (<b>holy smokes</b> - that blog entry was <b>extactly</b> one year ago today!) which you may want to read over, but the basic problem is that while Spry makes it easy to count the characters, there is no built in support for line numbering. I played with this a bit and came up with the following.
+Ah, interesting question there. For folks who may not remember, Spry has a textarea widget that allows for some fun validation rules. I discussed this in an earlier <a href="https://www.raymondcamden.com/2007/12/17/Spry-Validation-Textarea">blog entry</a> (<b>holy smokes</b> - that blog entry was <b>extactly</b> one year ago today!) which you may want to read over, but the basic problem is that while Spry makes it easy to count the characters, there is no built in support for line numbering. I played with this a bit and came up with the following.
 <!--more-->
 Let's first start with a simple character count demo. 
 
@@ -46,7 +46,7 @@ var sprytextarea1 = new Spry.Widget.ValidationTextarea("sprytextarea1", {% raw %
 &lt;/script&gt;
 </code>
 
-I'm not going to explain the code here as the <a href="http://www.coldfusionjedi.com/index.cfm/2007/12/17/Spry-Validation-Textarea">earlier entry</a> explains this well I think, but basically you can see that I tell Spry to monitor a textarea with the ID of sprytextarea1. I've also created a simple span that Spry will use for a character counter (technically a characters remaining counter).
+I'm not going to explain the code here as the <a href="https://www.raymondcamden.com/2007/12/17/Spry-Validation-Textarea">earlier entry</a> explains this well I think, but basically you can see that I tell Spry to monitor a textarea with the ID of sprytextarea1. I've also created a simple span that Spry will use for a character counter (technically a characters remaining counter).
 
 I began my modifications by adding an event listener to the textarea. I used Spry's built in support for this by adding addEventListener:
 

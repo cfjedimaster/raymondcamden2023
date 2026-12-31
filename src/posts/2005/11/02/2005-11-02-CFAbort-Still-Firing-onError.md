@@ -22,4 +22,4 @@ So, at MAX I spoke about how cflocation and cfabort could fire the onError metho
 &lt;/cfif&gt;
 </code>
 
-Now, obviously I can use the same <a href="http://ray.camdenfamily.com/index.cfm?mode=entry&entry=ED9D4058-E661-02E9-E70A41706CD89724">hacks</a> as before, but it looks like I need to file a new bug report.
+Now, obviously I can use the same <a href="https://www.raymondcamden.com/2005/02/07/ED9D4058-E661-02E9-E70A41706CD89724">hacks</a> as before, but it looks like I need to file a new bug report.

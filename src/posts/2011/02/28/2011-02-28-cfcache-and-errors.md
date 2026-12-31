@@ -42,4 +42,4 @@ What's surprising is that this error is actually cached. From what I know cfcach
 
 <p>
 
-Of course, all of this is fixed with approximately 30 seconds or so of error handling. (See my <a href="http://www.coldfusionjedi.com/index.cfm/2007/12/5/The-Complete-Guide-to-Adding-Error-Handling-to-Your-ColdFusion-Application">guide</a> for tips on that.) As a general rule of practice, any time you work with a scope that is user manipulatable (URL, Form, CGI, Cookie), you want to ensure you do <b>not</b> trust the data. At minimum a quick cfparam on top to set a default value would have sufficed.
+Of course, all of this is fixed with approximately 30 seconds or so of error handling. (See my <a href="https://www.raymondcamden.com/2007/12/05/the-complete-guide-to-adding-error-handling-to-your-coldfusion-application">guide</a> for tips on that.) As a general rule of practice, any time you work with a scope that is user manipulatable (URL, Form, CGI, Cookie), you want to ensure you do <b>not</b> trust the data. At minimum a quick cfparam on top to set a default value would have sufficed.

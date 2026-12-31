@@ -9,7 +9,7 @@ permalink: /2006/11/22/Second-revision-of-my-Flex-homework
 guid: 1669
 ---
 
-Yesterday I <a href="http://ray.camdenfamily.com/index.cfm/2006/11/21/First-stab-at-my-Flex-homework">posted</a> the first version of the Flex assignment I created for myself.  (For more information about what I'm doing, read this <a href="http://ray.camdenfamily.com/index.cfm/2006/11/21/My-Thanksgiving-Flex-Homework">entry</a>.)
+Yesterday I <a href="https://www.raymondcamden.com/2006/11/21/First-stab-at-my-Flex-homework">posted</a> the first version of the Flex assignment I created for myself.  (For more information about what I'm doing, read this <a href="https://www.raymondcamden.com/2006/11/21/My-Thanksgiving-Flex-Homework">entry</a>.)
 
 I mentioned that I had a bit of trouble with states but that I felt I was slowly getting it. However - after speaking a bit with Mike Kollen, I think I realized that I was using states incorrectly. He said that he only uses states when he is modifying controls on screen. An example of this would be a search form that has an "Advanced" mode with more buttons. He said for full "change the whole page" type operations, ViewStacks may be more appropriate. 
 

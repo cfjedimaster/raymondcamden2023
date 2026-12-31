@@ -115,7 +115,7 @@ If you click on it, you end up at a ColdFusion page that does a few cool things:
 <ul>
 <li>First, it uses HTML5 geolocation to find your location.
 <li>Second, it uses Google Maps to create a new map. Did you know that you can draw a map and <i>not</i> specify a center? By using a "bounds" object, you can add N markers to a map and let Google worry about centering it nicely around your markers. So my code then just becomes a simple matter of adding two markers and being done.
-<li>Third, it uses the Directions service to get directions. I've blogged about this before. (See my blog entry <a href="http://www.coldfusionjedi.com/index.cfm/2011/3/9/Adding-driving-directions-to-a-jQuery-Mobile-web-site">here</a> where I demonstrated how a hotel site could tell you how to get to it.) What I didn't know was that their service supported automatic rendering. You can literally get directions and have Google write them out into a div for you. Seriously - that's it.
+<li>Third, it uses the Directions service to get directions. I've blogged about this before. (See my blog entry <a href="https://www.raymondcamden.com/2011/03/09/Adding-driving-directions-to-a-jQuery-Mobile-web-site">here</a> where I demonstrated how a hotel site could tell you how to get to it.) What I didn't know was that their service supported automatic rendering. You can literally get directions and have Google write them out into a div for you. Seriously - that's it.
 </ul>
 
 <p>

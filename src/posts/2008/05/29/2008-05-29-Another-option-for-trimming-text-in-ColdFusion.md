@@ -9,7 +9,7 @@ permalink: /2008/05/29/Another-option-for-trimming-text-in-ColdFusion
 guid: 2847
 ---
 
-Yesterday I wrote a <a href="http://www.raymondcamden.com/index.cfm/2008/5/28/Ask-a-Jedi-Best-way-to-trim-text">blog entry</a> discussing how you can trim text in ColdFusion without cutting words off in the middle. I mainly focused on the handy udf <a href="http://www.cflib.org/udf.cfm/fullleft">FullLeft()</a>, which made the task easier.
+Yesterday I wrote a <a href="https://www.raymondcamden.com/2008/05/28/Ask-a-Jedi-Best-way-to-trim-text">blog entry</a> discussing how you can trim text in ColdFusion without cutting words off in the middle. I mainly focused on the handy udf <a href="http://www.cflib.org/udf.cfm/fullleft">FullLeft()</a>, which made the task easier.
 <!--more-->
 Today I was in a church service (my son's school was closing today - don't worry - I haven't turned pious all of a sudden) and noticed something odd. On the bulletin for the program, they listed some text with a split like so:
 

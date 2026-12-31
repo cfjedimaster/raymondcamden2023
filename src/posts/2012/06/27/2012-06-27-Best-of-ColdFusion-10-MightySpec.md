@@ -9,7 +9,7 @@ permalink: /2012/06/27/Best-of-ColdFusion-10-MightySpec
 guid: 4660
 ---
 
-Welcome to the final entry in the <a href="http://www.raymondcamden.com/index.cfm/2012/2/29/Best-of-Adobe-ColdFusion-10-Beta-Contest">Best of ColdFusion 10</a> contest. I apologize for taking so long to "wrap" this (and technically it isn't wrapped till I announce the winners), but hopefully the utter and complete coolness of today's entry will make you forget how long it took me to actually get it posted. Our last entry comes from <a href="http://blog.mxunit.org/">Marc Esher</a> :  <a href="https://github.com/mxunit/mxunit/tree/mightyspec">MightySpec</a>
+Welcome to the final entry in the <a href="https://www.raymondcamden.com/2012/02/29/Best-of-Adobe-ColdFusion-10-Beta-Contest">Best of ColdFusion 10</a> contest. I apologize for taking so long to "wrap" this (and technically it isn't wrapped till I announce the winners), but hopefully the utter and complete coolness of today's entry will make you forget how long it took me to actually get it posted. Our last entry comes from <a href="http://blog.mxunit.org/">Marc Esher</a> :  <a href="https://github.com/mxunit/mxunit/tree/mightyspec">MightySpec</a>
 
 MightySpec is a modification to <a href="http://mxunit.org/">MXUnit</a> that aims to provide Behavior-Driven-Development support to your unit tests. Marc's work is based on <a href="http://pivotal.github.com/jasmine/">Jasmine</a>. If that doesn't mean anything to you, perhaps an example will help clear it up. Imagine your typical, simple unit test making use of an assert statement.
 
@@ -27,7 +27,7 @@ And Eclipse:
 
 <img src="https://static.raymondcamden.com/images/mightyspec_in_eclipse.PNG" />
 
-I've <a href="http://www.raymondcamden.com/index.cfm/2012/5/25/Taking-ColdFusion-Closures-all-the-way-to-11">blogged</a> before about how impressed I am with ColdFusion 10's closure support and this just reinforces my belief that closure support may be the most important feature added to the latest version of ColdFusion.
+I've <a href="https://www.raymondcamden.com/2012/05/25/Taking-ColdFusion-Closures-all-the-way-to-11">blogged</a> before about how impressed I am with ColdFusion 10's closure support and this just reinforces my belief that closure support may be the most important feature added to the latest version of ColdFusion.
 
 There is one small hitch though. While working on MightySpec, Marc encountered a bug with closures. I'll share with you what he had to say about it:
 

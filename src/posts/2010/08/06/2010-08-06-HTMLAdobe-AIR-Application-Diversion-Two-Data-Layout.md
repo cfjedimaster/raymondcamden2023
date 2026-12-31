@@ -9,7 +9,7 @@ permalink: /2010/08/06/HTMLAdobe-AIR-Application-Diversion-Two-Data-Layout
 guid: 3901
 ---
 
-The same reader who prompted my last diversion (<a href="http://www.raymondcamden.com/index.cfm/2010/8/5/HTMLAdobe-AIR-Application-Diversion-One--User-Login">HTML/Adobe AIR Application Diversion One - User Login</a>) also spurred me into another late night of coding. This time his question involved how you could display data loaded via Ajax. While certainly not just an AIR concern (any Ajax application has to worry about this), my experiments focused on the AIR side. Before going any further, let me discuss how I handle this issue now.
+The same reader who prompted my last diversion (<a href="https://www.raymondcamden.com/2010/08/05/HTMLAdobe-AIR-Application-Diversion-One-User-Login">HTML/Adobe AIR Application Diversion One - User Login</a>) also spurred me into another late night of coding. This time his question involved how you could display data loaded via Ajax. While certainly not just an AIR concern (any Ajax application has to worry about this), my experiments focused on the AIR side. Before going any further, let me discuss how I handle this issue now.
 
 <p>
 <!--more-->
@@ -19,7 +19,7 @@ I've done "data display" now three ways:
 
 <ol>
 <li>When I first began doing Ajax devleopment I made use of <a href="http://labs.adobe.com/technologies/spry/">Adobe Spry</a>. As much as I'm a jQuery fan boy now I've yet to see a JavaScript framework do display of Ajax data as nicely as Spry. It's incredibly simple and practical. I no longer use Spry as I feel more productive in jQuery, but I still think it's a great model.
-<li>More recently I discovered jQuery templates (see my <a href="http://www.coldfusionjedi.com/index.cfm/2010/7/9/Quick-example-of-jQuery-Templates">post</a> on it). I really dig this - but it has an issue in AIR. I'm not going to go into why just yet - but it's coming up in my AIR series.
+<li>More recently I discovered jQuery templates (see my <a href="https://www.raymondcamden.com/2010/07/09/Quick-example-of-jQuery-Templates">post</a> on it). I really dig this - but it has an issue in AIR. I'm not going to go into why just yet - but it's coming up in my AIR series.
 <li>So outside of the two methods above, most of the time I simply loop over the data, create a big ass string (that's the technical term, honest), and inject it into the DOM.
 </ol>
 

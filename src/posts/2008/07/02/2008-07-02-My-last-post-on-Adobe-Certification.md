@@ -9,7 +9,7 @@ permalink: /2008/07/02/My-last-post-on-Adobe-Certification
 guid: 2911
 ---
 
-As a follow up to my <a href="http://www.raymondcamden.com/index.cfm/2008/6/3/Open-Letter-to-Adobe-on-Certification">open letter on Adobe Certification</a> (which again, never garnered an official response), I have an update to share with my readers. Before I do so though I have a lot of preparatory text I need to get out of the way. The following blog entry is based on a meeting I attended (non-NDA) for Adobe User Group Managers and Community Experts. It was specifically on Certification. This meeting left me frustrated and - frankly - a little bit more angry. I should perhaps have waited before blogging - but I wanted to share the notes while they are still fresh in mind. Just keep in mind that this may not be my most rational response. I'm emotional now (scratch that - I'm <b>angry</b>) and if you want to stop reading, I won't mind.
+As a follow up to my <a href="https://www.raymondcamden.com/2008/06/03/Open-Letter-to-Adobe-on-Certification">open letter on Adobe Certification</a> (which again, never garnered an official response), I have an update to share with my readers. Before I do so though I have a lot of preparatory text I need to get out of the way. The following blog entry is based on a meeting I attended (non-NDA) for Adobe User Group Managers and Community Experts. It was specifically on Certification. This meeting left me frustrated and - frankly - a little bit more angry. I should perhaps have waited before blogging - but I wanted to share the notes while they are still fresh in mind. Just keep in mind that this may not be my most rational response. I'm emotional now (scratch that - I'm <b>angry</b>) and if you want to stop reading, I won't mind.
 <!--more-->
 Note that when I use quotes it should not be considered <b>exact</b> quotes. Rather it is my notes and I wanted to visually differentiate between the slides in the meeting compared to my thoughts.
 
@@ -46,7 +46,7 @@ The creation process involves writing objectives (which is started fresh for eac
 </p>
 </blockquote>
 
-For my thoughts on the write/review process, see the <a href="http://www.coldfusionjedi.com/index.cfm/2008/6/3/Open-Letter-to-Adobe-on-Certification">old blog entry</a>.
+For my thoughts on the write/review process, see the <a href="https://www.raymondcamden.com/2008/06/03/Open-Letter-to-Adobe-on-Certification">old blog entry</a>.
 
 <blockquote>
 <p>

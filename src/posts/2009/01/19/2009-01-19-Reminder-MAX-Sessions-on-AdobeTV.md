@@ -9,7 +9,7 @@ permalink: /2009/01/19/Reminder-MAX-Sessions-on-AdobeTV
 guid: 3201
 ---
 
-I <a href="http://www.raymondcamden.com/index.cfm/2008/11/24/MAX-Videos-to-be-available-to-all">mentioned</a> this back in November, but do not forget that the MAX 08 sessions are being posted, over time, for free at AdobeTV: <a href="http://tv.adobe.com/#ch+MAX">AdobeTV - MAX</a>
+I <a href="https://www.raymondcamden.com/2008/11/24/MAX-Videos-to-be-available-to-all">mentioned</a> this back in November, but do not forget that the MAX 08 sessions are being posted, over time, for free at AdobeTV: <a href="http://tv.adobe.com/#ch+MAX">AdobeTV - MAX</a>
 
 This is free for everyone, whether or not you attended MAX. I remembered this when a reader asked me this weekend about learning BlazeDS. Turns out a presentation from MAX is available already:
 

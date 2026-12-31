@@ -9,7 +9,7 @@ permalink: /2005/10/10/ColdFusion-Contest-Entry-Examined-Part-4
 guid: 842
 ---
 
-Welcome to the fourth (getting bored yet?) entry in the <a href="http://ray.camdenfamily.com/index.cfm/2005/9/20/Contest-Shall-We-Play-a-Game">ColdFusion contest</a> I am running. If you haven't yet, take a look at entries <a href="http://ray.camdenfamily.com/index.cfm/2005/10/4/ColdFusion-Contest-Entry-Examined">one</a>, <a href="http://ray.camdenfamily.com/index.cfm/2005/10/5/ColdFusion-Contest-Entry-Examind--Part-2">two</a>, and <a href="http://ray.camdenfamily.com/index.cfm/2005/10/7/ColdFusion-Contest-Entry-Examined--Part-3">three</a>.
+Welcome to the fourth (getting bored yet?) entry in the <a href="https://www.raymondcamden.com/2005/09/20/Contest-Shall-We-Play-a-Game">ColdFusion contest</a> I am running. If you haven't yet, take a look at entries <a href="https://www.raymondcamden.com/2005/10/04/ColdFusion-Contest-Entry-Examined">one</a>, <a href="https://www.raymondcamden.com/2005/10/05/ColdFusion-Contest-Entry-Examind-Part-2">two</a>, and <a href="https://www.raymondcamden.com/2005/10/07/ColdFusion-Contest-Entry-Examined-Part-3">three</a>.
 <!--more-->
 This entry is a bit simpler so I won't have much to say with it. You can demo it <a href="http://ray.camdenfamily.com/demos/contest1/entry4">here</a>, and the source code follows:
 
@@ -132,7 +132,7 @@ As I've mentioned in the previous entries, I did <b>not</b> expect great design,
 
 He uses a timeout value for his application, and session, of one day. I'd say that is a bit of a security risk for his session data. Not a big huge deal, obviously, but I'd question why a session needs to stay around for a full day. I'd recommend changing it to the default 20 minute timeout unless he has a good reason.
 
-He does validation for the guess number (yeah!), but only part way. He checks to ensure the guess is numeric, but does not check to see if it is an integer (3.14159 is numeric as well) and does not check to see that it is between one and a hundred. This brings me back to my last <a href="http://ray.camdenfamily.com/index.cfm/2005/9/14/Macrochat-Recording-and-Downloads">Macrochat</a> about being sure to go the extra mile in validation. 
+He does validation for the guess number (yeah!), but only part way. He checks to ensure the guess is numeric, but does not check to see if it is an integer (3.14159 is numeric as well) and does not check to see that it is between one and a hundred. This brings me back to my last <a href="https://www.raymondcamden.com/2005/09/14/Macrochat-Recording-and-Downloads">Macrochat</a> about being sure to go the extra mile in validation. 
 
 Lastly, there is another bug he missed, and I missed it as well. I had noticed this block:
 

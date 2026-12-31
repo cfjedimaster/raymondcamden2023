@@ -9,7 +9,7 @@ permalink: /2006/02/22/Advanced-Contest-Announced
 guid: 1118
 ---
 
-After the successful run of the <a href="http://ray.camdenfamily.com/index.cfm/2005/9/20/Contest-Shall-We-Play-a-Game">beginner</a> and <a href="http://ray.camdenfamily.com/index.cfm/2005/10/30/Intermediate-ColdFusion-Contest">intermediate</a> ColdFusion contests, I'm happy to announce the Advanced ColdFusion Contest. This contest begins today, and will run until the end of March. So what's the contest?
+After the successful run of the <a href="https://www.raymondcamden.com/2005/09/20/Contest-Shall-We-Play-a-Game">beginner</a> and <a href="https://www.raymondcamden.com/2005/10/30/Intermediate-ColdFusion-Contest">intermediate</a> ColdFusion contests, I'm happy to announce the Advanced ColdFusion Contest. This contest begins today, and will run until the end of March. So what's the contest?
 The previous two contests were fun - they both involved games. This time, however, I really wanted to help the community. (Or lead an effort to help the community.) Yes the code reviews were helpful - but I wanted the <i>result</i> of this contest to be of use to ColdFusion developers. With that in mind, I took a look at a tool that I use almost every day, but that I think can be improved: the ColdFusion Administrator Log Viewer. 
 First - there is no real good way to aggregate information from the logs. So for example, one application may have quite a few instances of a certain type of bug. Right now there is no easy way to determine this. You can do a search filter and count - but that isn't very intuitive. I'd like to see a log viewer that can also summarize information and give me reports. So with that in mind, here are the guidelines:
 <ul>

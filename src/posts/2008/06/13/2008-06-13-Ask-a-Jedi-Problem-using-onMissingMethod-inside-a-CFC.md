@@ -105,4 +105,4 @@ All the onMissingMethod does is figure out if you are getting or setting, gets t
 &lt;/cffunction&gt;
 </code>
 
-I'll leave this blog entry with a quick reminder to remember that you <b>must</b> use the right argument names with onMissingMethod. See this blog post for more information: <a href="http://www.raymondcamden.com/index.cfm/2007/8/5/Warning-about-onMissingMethod">Warning about onMissingMethod</a>
+I'll leave this blog entry with a quick reminder to remember that you <b>must</b> use the right argument names with onMissingMethod. See this blog post for more information: <a href="https://www.raymondcamden.com/2007/08/05/Warning-about-onMissingMethod">Warning about onMissingMethod</a>

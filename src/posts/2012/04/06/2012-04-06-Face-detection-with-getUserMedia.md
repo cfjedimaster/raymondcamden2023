@@ -37,7 +37,7 @@ If this demo doesn't work for you - then stop - and try following the instructio
 
 <p>
 
-Based on Greg's demo, it occurred to me that there is something cool we can do with pictures of our web cams. (Cue the dirty jokes.) I remembered that <a href="http://www.face.com">Face.com</a> had a <i>very</i> cool API for parsing pictures for faces. (I <a href="http://www.raymondcamden.com/index.cfm/2011/11/7/Facecom-API-released">blogged</a> a ColdFusion example back in November.) I wondered then if we could combine Greg's demo with the Face.com API to do some basic facial recognition. 
+Based on Greg's demo, it occurred to me that there is something cool we can do with pictures of our web cams. (Cue the dirty jokes.) I remembered that <a href="http://www.face.com">Face.com</a> had a <i>very</i> cool API for parsing pictures for faces. (I <a href="https://www.raymondcamden.com/2011/11/07/Facecom-API-released">blogged</a> a ColdFusion example back in November.) I wondered then if we could combine Greg's demo with the Face.com API to do some basic facial recognition. 
 
 <p>
 

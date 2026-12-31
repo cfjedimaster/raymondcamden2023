@@ -9,7 +9,7 @@ permalink: /2012/10/10/PhoneGap-Parsecom-and-Push-Notifications
 guid: 4755
 ---
 
-<b>Edit on March 7, 2013: Please read this <a href="http://www.raymondcamden.com/index.cfm/2013/3/7/Testing-PhoneGap-Parse-and-Push-Read-This">blog entry</a>.</b> 
+<b>Edit on March 7, 2013: Please read this <a href="https://www.raymondcamden.com/2013/03/07/Testing-PhoneGap-Parse-and-Push-Read-This">blog entry</a>.</b> 
 
 As I've been working my way through a sample application that makes use of <a href="http://www.parse.com">Parse.com</a> and <a href="http://www.phonegap.com">PhoneGap</a>, I wanted to take a look at how Parse handles Push Notifications. I assumed it would be easy and I'd simply include it into my series, but it turned out to be a more complex than I anticipated. Therefore, I've decided to blog about it on its own so as to keep things as simple and direct as possible.  In the end, the process to get notifications working with PhoneGap and Parse wasn't terribly difficult, but there are a few things you have to orchestrate just right to get the desired results.
 <!--more-->
@@ -85,7 +85,7 @@ So all of the above took me less than an hour. It was pretty cut and dry. But th
 
 From what I read in the Android docs, it seemed to imply that you had to write a custom Java class. I wasn't opposed to this, but I really wanted a solution that would let me use JavaScript to respond to the notification. 
 
-I went back to the article I wrote back in May about <a href="http://www.raymondcamden.com/index.cfm/2012/5/1/Example-of-Intents-with-PhoneGap">Intents and PhoneGap</a>. In that article I discussed how the <a href="http://smus.com/android-phonegap-plugins/">WebIntents</a> PhoneGap plugin would give us access to both creating and responding to intents with JavaScript. 
+I went back to the article I wrote back in May about <a href="https://www.raymondcamden.com/2012/05/01/example-of-intents-with-phonegap">Intents and PhoneGap</a>. In that article I discussed how the <a href="http://smus.com/android-phonegap-plugins/">WebIntents</a> PhoneGap plugin would give us access to both creating and responding to intents with JavaScript. 
 
 I won't repeat the instructions from that article, but the basics are - you copy the jar from that plugin (remember in that first screen shot when I said you wouldn't have that particular folder?) as well as the JavaScript file and then add a script tag reference in your index.html to load it.
 

@@ -14,7 +14,7 @@ Welcome to the <b>final</b> blog post on delaying Edge Animate animations. I'm s
 </p>
 <!--more-->
 <p>
-I had an interesting discussion with Felix in the comments on my <a href="http://www.raymondcamden.com/index.cfm/2013/7/11/Delaying-an-Edge-Animate-asset-until-visible--Part-2">second blog entry</a> on this topic. He discovered an interesting bug. If the animation was scrolled into view, it would play. If the animation completed, and you scrolled it a bit, but just a tiny bit so it never left the view, it would start over. 
+I had an interesting discussion with Felix in the comments on my <a href="https://www.raymondcamden.com/2013/07/11/Delaying-an-Edge-Animate-asset-until-visible-Part-2">second blog entry</a> on this topic. He discovered an interesting bug. If the animation was scrolled into view, it would play. If the animation completed, and you scrolled it a bit, but just a tiny bit so it never left the view, it would start over. 
 </p>
 
 <p>

@@ -9,7 +9,7 @@ permalink: /2009/03/20/Simple-example-of-a-Form-post-to-ColdFusion-with-jQuery
 guid: 3283
 ---
 
-Following up on my earlier <a href="http://www.raymondcamden.com/index.cfm/2009/3/17/Simple-example-of-loading-a-ColdFusion-query-with-jQuery">post</a> demonstrating loading ColdFusion query data via jQuery, I've decided to do a few more simple jQuery+ColdFusion examples to give folks a taste of how easy it is to work with them both at the same time. For today's entry I'm going to show a very simple form post. This is as about as trivial as you can get, but I'm going to follow it up the next few days with a few more examples that will build upon it. So with that in mind, let's take a quick look at the code.
+Following up on my earlier <a href="https://www.raymondcamden.com/2009/03/17/Simple-example-of-loading-a-ColdFusion-query-with-jQuery">post</a> demonstrating loading ColdFusion query data via jQuery, I've decided to do a few more simple jQuery+ColdFusion examples to give folks a taste of how easy it is to work with them both at the same time. For today's entry I'm going to show a very simple form post. This is as about as trivial as you can get, but I'm going to follow it up the next few days with a few more examples that will build upon it. So with that in mind, let's take a quick look at the code.
 <!--more-->
 First I'll show the form. Notice that for this example I will <b>not</b> be doing any form validation. I want to keep things as nice and simple as possible.
 
@@ -77,6 +77,6 @@ Second, my form does zero error handling. Since I'm just dumping the result in a
 
 Third, just showing a message as the result is the simplest way to handle the result of the post. I could have also hidden the form. I could have done anything number of things really. What's nice though is how jQuery makes it easy to package up and wrap the logic all within a few lines. jQuery FTW!
 
-Lastly, I mentioned I was going to skip client side validation in this post. I skipped it not because it was difficult, but because I wanted to create a simple example. I wrote a few blog entries on the topic and you should definitely check it out. (<a href="http://www.coldfusionjedi.com/index.cfm/2009/2/9/An-introduction-to-jQuery-and-Form-Validation">An introduction to jQuery and Form Validation</a>)
+Lastly, I mentioned I was going to skip client side validation in this post. I skipped it not because it was difficult, but because I wanted to create a simple example. I wrote a few blog entries on the topic and you should definitely check it out. (<a href="https://www.raymondcamden.com/2009/02/09/An-introduction-to-jQuery-and-Form-Validation">An introduction to jQuery and Form Validation</a>)
 
 As always, comments from the jQuery experts are welcome (well, <i>any</i> comments are welcome). My general plan for followups to this entry include: jQuery and a Login Form demo. jQuery and a Search Form demo. jQuery and a CAPTCHA demo where you can reload the CAPTCHA.

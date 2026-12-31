@@ -9,7 +9,7 @@ permalink: /2007/05/02/Variable-Type-Gotchas-ColdFusion-List-Delimeters
 guid: 1995
 ---
 
-During my <a href="http://ray.camdenfamily.com/index.cfm/2007/5/1/CFJUG-Recording-and-Materials">presentation</a> earlier this week, I brought up a few 'Gotchas' that ColdFusion developers may not be aware of. Today I'm going to review some of these for those who couldn't make the presentation.
+During my <a href="https://www.raymondcamden.com/2007/05/01/CFJUG-Recording-and-Materials">presentation</a> earlier this week, I brought up a few 'Gotchas' that ColdFusion developers may not be aware of. Today I'm going to review some of these for those who couldn't make the presentation.
 
 The first item that came up was during my discussion of ColdFusion lists. The one thing I really see trip people up (and it tripped me up when I was building my first ColdFusion application - back in the dinosaur days) is the fact that list delimiters are only single characters - even if you pass multiple delimiters. So what do I mean? Consider this list:
 

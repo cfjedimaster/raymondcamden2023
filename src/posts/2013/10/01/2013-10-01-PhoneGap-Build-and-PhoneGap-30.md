@@ -21,7 +21,7 @@ The first thing you should note is that Build is not yet defaulting to 3.0 when 
 </code></pre> 
 
 <p>
-Next - if you remember my blog post on PhoneGap 3 (<a href="http://www.raymondcamden.com/index.cfm/2013/7/19/PhoneGap-30-Released--Things-You-Should-Know">PhoneGap 3.0 Released - Things You Should Know</a>), then you remember that the biggest change was to core features. In order to use <i>any</i> of the core features you <strong>must</strong> include the plugin for it.
+Next - if you remember my blog post on PhoneGap 3 (<a href="https://www.raymondcamden.com/2013/07/19/PhoneGap-30-Released-Things-You-Should-Know">PhoneGap 3.0 Released - Things You Should Know</a>), then you remember that the biggest change was to core features. In order to use <i>any</i> of the core features you <strong>must</strong> include the plugin for it.
 </p>
 
 <p>

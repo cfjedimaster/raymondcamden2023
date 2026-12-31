@@ -13,7 +13,7 @@ Adobe has been talking lately about the next update to Flex and Flash Builder, v
 <!--more-->
 <p>
 
-When I built the <a href="https://market.android.com/details?id=air.DeathClock&feature=search_result#?t=W251bGwsMSwxLDEsImFpci5EZWF0aENsb2NrIl0.">Death Clock</a> application, one of the first things I ran into was handling the UI for picking gender and the month of your birth. Dropdowns just don't work well on a mobile device. I ended up using a hybrid approach that used states and groups of radio buttons. You can read more about this in my <a href="http://www.raymondcamden.com/index.cfm/2010/10/21/My-First-Android-Application">original blog post</a> from ... wow... exactly one year ago. Man - I'd love to say I planned that but it was completely random! Anyway - be sure to look at that post for an example of the UI.
+When I built the <a href="https://market.android.com/details?id=air.DeathClock&feature=search_result#?t=W251bGwsMSwxLDEsImFpci5EZWF0aENsb2NrIl0.">Death Clock</a> application, one of the first things I ran into was handling the UI for picking gender and the month of your birth. Dropdowns just don't work well on a mobile device. I ended up using a hybrid approach that used states and groups of radio buttons. You can read more about this in my <a href="https://www.raymondcamden.com/2010/10/21/My-First-Android-Application">original blog post</a> from ... wow... exactly one year ago. Man - I'd love to say I planned that but it was completely random! Anyway - be sure to look at that post for an example of the UI.
 
 <p>
 

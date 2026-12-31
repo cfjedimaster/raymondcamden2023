@@ -9,7 +9,7 @@ permalink: /2007/05/15/Macs-are-cool-too
 guid: 2036
 ---
 
-So earlier today I <a href="http://ray.camdenfamily.com/index.cfm/2007/5/15/Coolest-Windows-Feature-Ever">ripped on Windows</a>, which, admittedly, isn't hard to do. But it is only fair that I give OS X some love as well. 
+So earlier today I <a href="https://www.raymondcamden.com/2007/05/15/Coolest-Windows-Feature-Ever">ripped on Windows</a>, which, admittedly, isn't hard to do. But it is only fair that I give OS X some love as well. 
 
 I was in the process of copying a large set of files (legally owned, I swear) from the Mac to the USB drive when I encountered error -36. 
 

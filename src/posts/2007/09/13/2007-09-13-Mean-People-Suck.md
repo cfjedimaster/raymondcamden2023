@@ -9,7 +9,7 @@ permalink: /2007/09/13/Mean-People-Suck
 guid: 2346
 ---
 
-I probably shouldn't blog this. I'm mad. I had a <a href="http://www.raymondcamden.com/index.cfm/2007/9/13/CS3-doesnt-like-me--can-anyone-help">frustrating</a> day. This is probably the worst time to blog. 
+I probably shouldn't blog this. I'm mad. I had a <a href="https://www.raymondcamden.com/2007/09/13/CS3-doesnt-like-me-can-anyone-help">frustrating</a> day. This is probably the worst time to blog. 
 
 Since I've launched <a href="http://www.coldfusionbloggers.org">ColdFusionBloggers.org</a>, I've had to make a few tweaks because of people intentionally messing with the stats. I used to display the last 10 searches. I removed it. I used to display the top 10 searches. Then I was alerted to <a href="http://blog.brianflove.com/articles/2007/09/13/cf-bloggers-search-stats">this post</a>.
 

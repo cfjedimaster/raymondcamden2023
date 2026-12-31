@@ -9,7 +9,7 @@ permalink: /2007/06/21/ColdFusion-8s-Server-Monitor-and-Performance
 guid: 2140
 ---
 
-A few days ago I blogged about the Server Monitor API (<a href="http://www.raymondcamden.com/index.cfm/2007/6/14/ColdFusion-8-Server-Monitor-API">ColdFusion 8: Server Monitor API</a>) and I mentioned that I removed the link to the online demo as it seemed as enabling Server Monitoring had a negative impact on my server. I said I wasn't sure - but I was worried. 
+A few days ago I blogged about the Server Monitor API (<a href="https://www.raymondcamden.com/2007/06/15/ColdFusion-8-Server-Monitor-API">ColdFusion 8: Server Monitor API</a>) and I mentioned that I removed the link to the online demo as it seemed as enabling Server Monitoring had a negative impact on my server. I said I wasn't sure - but I was worried. 
 
 I shared these concerned on <a href="http://carehart.org/blog/client/index.cfm/2007/6/15/cf8_monitor_impact_on_prod">Charlie Arehart's blog</a> and tried to be clear that I could be wrong. 
 

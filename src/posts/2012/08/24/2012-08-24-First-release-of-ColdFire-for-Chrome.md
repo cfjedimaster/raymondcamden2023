@@ -21,7 +21,7 @@ Normally this debug information is crapped at the bottom of the page. Firebug an
 
 <img src="https://static.raymondcamden.com/images/ScreenClip111.png" />
 
-I had previously written a basic extension to create a panel (see <a href="http://www.raymondcamden.com/index.cfm/2012/7/15/How-to-add-a-panel-to-Chrome-Dev-Tools">this blog entry</a>) and then some code to actually update the panel (see <a href="http://www.raymondcamden.com/index.cfm/2012/8/3/How-to-update-the-DOM-in-a-Chrome-Extension-Panel">this blog entry</a>). Now I needed to actually take the debug data returned by the server and render it the Chrome DevTools panel.
+I had previously written a basic extension to create a panel (see <a href="https://www.raymondcamden.com/2012/07/15/How-to-add-a-panel-to-Chrome-Dev-Tools">this blog entry</a>) and then some code to actually update the panel (see <a href="https://www.raymondcamden.com/2012/08/03/How-to-update-the-DOM-in-a-Chrome-Extension-Panel">this blog entry</a>). Now I needed to actually take the debug data returned by the server and render it the Chrome DevTools panel.
 
 I had assumed this would be simple. I grabbed a copy of <a href="http://handlebarsjs.com/">Handlebars</a> and began creating a basic template. But right away I ran into an issue. As soon as I tried to compile my template, I got a security error. Some quick Googling turned up this Chromium bug report: <a href="http://code.google.com/p/chromium/issues/detail?id=107538">extensions doen't load for some valid CSP schemes</a>
 

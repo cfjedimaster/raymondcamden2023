@@ -9,7 +9,7 @@ permalink: /2006/07/21/Friday-Puzzler-All-Fish-Must-Die
 guid: 1418
 ---
 
-Last week's <a href="http://ray.camdenfamily.com/index.cfm/2006/7/14/Return-of-the-Friday-Puzzler">puzzler</a> didn't get a lot of traffic, but hopefully this one will be a bit more fun. I've always been interested in simple population/ecological simulations. I thought it might be interesting to build such a tool in ColdFusion. First, let's contrive a situation.
+Last week's <a href="https://www.raymondcamden.com/2006/07/14/Return-of-the-Friday-Puzzler">puzzler</a> didn't get a lot of traffic, but hopefully this one will be a bit more fun. I've always been interested in simple population/ecological simulations. I thought it might be interesting to build such a tool in ColdFusion. First, let's contrive a situation.
 <!--more-->
 You work for MicroBucks, a multi-billion dollar corporation that produces top quality cow bells. Unfortunately, producing cow bells results in a nasty byproduct: Element X. Element X isn't exactly safe for humans (it causes dandruff and leaky bowels), so obviously the solution is to dump it in the local lake. 
 

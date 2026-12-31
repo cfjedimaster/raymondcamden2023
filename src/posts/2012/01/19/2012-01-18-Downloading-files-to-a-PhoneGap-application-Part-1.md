@@ -243,7 +243,7 @@ Does this make sense? Any questions?
 
 <p/>
 
-<b>Edit on January 20, 2012:</b> Note that I made a mistake in my fileTransfer callback. I talk about this mistake <a href="http://www.raymondcamden.com/index.cfm/2012/1/20/Downloading-files-to-a-PhoneGap-application--Part-2">here</a>, but the critical fix is right here:
+<b>Edit on January 20, 2012:</b> Note that I made a mistake in my fileTransfer callback. I talk about this mistake <a href="https://www.raymondcamden.com/2012/01/20/Downloading-files-to-a-PhoneGap-application-Part-2">here</a>, but the critical fix is right here:
 
 <p/>
 

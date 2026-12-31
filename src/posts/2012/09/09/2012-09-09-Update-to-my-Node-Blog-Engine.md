@@ -9,7 +9,7 @@ permalink: /2012/09/09/Update-to-my-Node-Blog-Engine
 guid: 4726
 ---
 
-Just a quick Sunday post (mainly so I can avoid stressing over my Saints). A week or so I <a href="http://www.raymondcamden.com/index.cfm/2012/8/29/Thoughts-on-Nodejs-and-Express">posted</a> about my first attempt to build a "real" Node.js app with Express. My goal was to build a simple front end to my blog database. This gave me a simple enough application to learn Node/Express as well as plenty of data. I've been able to update the application quite a bit and I thought I'd share what I've done. As before, please do not consider this <b>best pratice</b> Node.js/Express development. I'm still <i>very</i> early in my Node education.
+Just a quick Sunday post (mainly so I can avoid stressing over my Saints). A week or so I <a href="https://www.raymondcamden.com/2012/08/29/Thoughts-on-Nodejs-and-Express">posted</a> about my first attempt to build a "real" Node.js app with Express. My goal was to build a simple front end to my blog database. This gave me a simple enough application to learn Node/Express as well as plenty of data. I've been able to update the application quite a bit and I thought I'd share what I've done. As before, please do not consider this <b>best pratice</b> Node.js/Express development. I'm still <i>very</i> early in my Node education.
 <!--more-->
 One of the first changes I've been able to make is with my view engine. I mentioned in the previous blog post how I wasn't a fan of the syntax that EJS used. As a reminder, here is what it looks like:
 

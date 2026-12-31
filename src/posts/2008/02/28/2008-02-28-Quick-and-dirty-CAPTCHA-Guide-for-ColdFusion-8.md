@@ -11,7 +11,7 @@ guid: 2680
 
 A few months ago I posted a quick guide to walk folks through adding CAPTCHA's to forms:
 
-<a href="http://www.raymondcamden.com/index.cfm/2006/11/14/Quick-and-dirty-CAPTCHA-Guide">Quick and dirty CAPTCHA Guide</a>
+<a href="https://www.raymondcamden.com/2006/11/14/Quick-and-dirty-CAPTCHA-Guide">Quick and dirty CAPTCHA Guide</a>
 
 This guide made use of the excellent <a href="http://lyla.maestropublishing.com/">Lyla CAPTCHA</a> component. One of the new features of ColdFusion 8 is a built in CAPTCHA generator. So let's take a look at how we can do it the CF8 way...
 <!--more-->

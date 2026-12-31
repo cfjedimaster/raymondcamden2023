@@ -10,7 +10,7 @@ guid: 5173
 ---
 
 <div class="alert alert-success">
-Earlier this week I <a href="http://www.raymondcamden.com/index.cfm/2014/3/10/Remember-DevelopRIA">blogged</a> about the demise of DevelopRIA. Last night someone pinged me about one of my articles there so I thought it would be a good idea to republish it. The article is somewhat old (4 years or so) and doesn't mention CORS at all, but hopefully it is still useful to folks. But please keep the age in mind when reading. (My god - I actually preferred XML. What was I thinking?!?!)
+Earlier this week I <a href="https://www.raymondcamden.com/2014/03/10/Remember-DevelopRIA">blogged</a> about the demise of DevelopRIA. Last night someone pinged me about one of my articles there so I thought it would be a good idea to republish it. The article is somewhat old (4 years or so) and doesn't mention CORS at all, but hopefully it is still useful to folks. But please keep the age in mind when reading. (My god - I actually preferred XML. What was I thinking?!?!)
 </div>
 
 <p>

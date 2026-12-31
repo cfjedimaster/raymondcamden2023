@@ -13,7 +13,7 @@ This is just a quick note to point out the new url for my site:
 
 http://www.raymondcamden.com
 
-All old URLs should work. If you see any that do not, let me know. Now I just sit back and wait to get sued by Lucasarts. (Maybe if I show them <a href="http://www.coldfusionjedi.com/index.cfm/2007/4/23/What-I-did-this-weekend">this</a> they will back off...)
+All old URLs should work. If you see any that do not, let me know. Now I just sit back and wait to get sued by Lucasarts. (Maybe if I show them <a href="https://www.raymondcamden.com/2007/04/23/What-I-did-this-weekend">this</a> they will back off...)
 
 Oh - and I'm rocking on ColdFusion 8 baby.
 

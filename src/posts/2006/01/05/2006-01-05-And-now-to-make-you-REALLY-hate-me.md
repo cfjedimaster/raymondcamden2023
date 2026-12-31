@@ -13,6 +13,6 @@ A supporter who <i>really</i> appreciated Soundings decided to send me a nice li
 <!--more-->
 <img src="http://ray.camdenfamily.com/images/xbox360.jpg">
 
-All I have to say is - thank god this won't <a href="http://wwwapps.ups.com/WebTracking/processInputRequest?HTMLVersion=5.0&loc=en_US&Requester=UPSHome&tracknum=1ZV970960384472198&AgreeToTermsAndConditions=yes&ignore=&track.x=27&track.y=12">arrive</a> till after the launch of the ColdFusion Cookbook. This made me so happy I had to load up the Windows <a href="http://ray.camdenfamily.com/index.cfm?mode=entry&entry=15D2593C-D0B5-222B-DB8D277EFEF0FCBB">dancer</a> to help express my joy. 
+All I have to say is - thank god this won't <a href="http://wwwapps.ups.com/WebTracking/processInputRequest?HTMLVersion=5.0&loc=en_US&Requester=UPSHome&tracknum=1ZV970960384472198&AgreeToTermsAndConditions=yes&ignore=&track.x=27&track.y=12">arrive</a> till after the launch of the ColdFusion Cookbook. This made me so happy I had to load up the Windows <a href="https://www.raymondcamden.com/2005/05/25/15D2593C-D0B5-222B-DB8D277EFEF0FCBB">dancer</a> to help express my joy. 
 
 Expect a good review once it comes in.

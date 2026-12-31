@@ -9,7 +9,7 @@ permalink: /2012/05/29/New-ColdFusion-Builder-Extension-GistCreator
 guid: 4633
 ---
 
-A few months back I switched to using Gists (<a href="https://gist.github.com/">https://gist.github.com/</a>) for my code samples. For the most part it just worked fine. I did have to do a bit of <a href="http://www.raymondcamden.com/index.cfm/2012/4/14/Dynamically-replacing-Gists-with-raw-content-for-jQuery-Mobile">work</a> to get it right under jQuery Mobile, but outside of that I'm happy with the change. 
+A few months back I switched to using Gists (<a href="https://gist.github.com/">https://gist.github.com/</a>) for my code samples. For the most part it just worked fine. I did have to do a bit of <a href="https://www.raymondcamden.com/2012/04/14/Dynamically-replacing-Gists-with-raw-content-for-jQuery-Mobile">work</a> to get it right under jQuery Mobile, but outside of that I'm happy with the change. 
 
 Now that I've made the switch, I find myself making a heck of a lot of gists. I tweeted earlier today that it would be cool if my editor would make it easier to create them. Right now I spend my time using Sublime Text 2, ColdFusion Builder, and, um, another editor. @bittersweetryan pointed out an <a href="https://github.com/condemil/Gist">excellent plugin</a> for Sublime. That worked great. But I thought it would be fun to build an extension for CFBuilder as well. So I did it. Because I do that now. I love my job. <b><i>A lot.</i></b>
 

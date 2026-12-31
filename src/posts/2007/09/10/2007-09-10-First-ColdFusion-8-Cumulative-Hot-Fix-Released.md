@@ -17,4 +17,4 @@ A new cumulative hot fix was released for CF7 as well.
 
 <a href="http://kb.adobe.com/selfservice/viewContent.do?externalId=kb402465&sliceId=1">ColdFusion MX 7.02 Cumulative Hot Fix 3</a>
 
-I'm a bit upset that the <a href="http://www.raymondcamden.com/index.cfm/2007/9/10/Bug-with-JavaScript-bind-and-textareas">bug</a> I reported two hours ago wasn't fixed yet - but I'll deal.
+I'm a bit upset that the <a href="https://www.raymondcamden.com/2007/09/10/Bug-with-JavaScript-bind-and-textareas">bug</a> I reported two hours ago wasn't fixed yet - but I'll deal.

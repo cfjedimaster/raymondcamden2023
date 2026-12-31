@@ -9,7 +9,7 @@ permalink: /2008/12/31/Using-CF8-Ajax-features-to-solve-the-pick-one-of-thousand
 guid: 3169
 ---
 
-A few days ago I <a href="http://www.raymondcamden.com/index.cfm/2008/12/25/Using-CF8-Ajax-features-to-solve-the-pick-one-of-thousands-issue">posted</a> a blog entry discussing a method to allow someone to browse thousands of records within a form. The blog entry made use of ColdFusion 8 built-in Ajax technology. I promised a jQuery version and I finally got around to it. (<b>Reminder</b> - I'm still rather new to jQuery so this code does not represent best practice. Well, probably not. If it does, I'm unexpectedly brilliant.)
+A few days ago I <a href="https://www.raymondcamden.com/2008/12/25/Using-CF8-Ajax-features-to-solve-the-pick-one-of-thousands-issue">posted</a> a blog entry discussing a method to allow someone to browse thousands of records within a form. The blog entry made use of ColdFusion 8 built-in Ajax technology. I promised a jQuery version and I finally got around to it. (<b>Reminder</b> - I'm still rather new to jQuery so this code does not represent best practice. Well, probably not. If it does, I'm unexpectedly brilliant.)
 <!--more-->
 I knew that jQuery doesn't provide UI widgets out of the box. There is a <a href="http://ui.jquery.com/">jQuery UI</a> project (although I'm not sure how far along it is) and about one million UI plugins, but I decided to stick to what came with the default library.
 

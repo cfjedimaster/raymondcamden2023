@@ -9,7 +9,7 @@ permalink: /2006/03/29/Building-your-first-ModelGlue-application-part-8
 guid: 1174
 ---
 
-<img src="http://ray.camdenfamily.com/images/mg.jpg" align="left" border="1" hspace="5"> Welcome to the eight installation to my tutorial on building a Model-Glue application. In the <a href="http://ray.camdenfamily.com/index.cfm/2006/3/25/Building-your-first-ModelGlue-application-part-7">last entry</a>, I talked about the Gallery object. Because the entry ran a bit long, I didn't get to cover everything we needed, so before moving on to photo uploading (which is the whole point of the application), I want to wrap up some final Gallery actions, specifically deleting and updating the gallery data.
+<img src="http://ray.camdenfamily.com/images/mg.jpg" align="left" border="1" hspace="5"> Welcome to the eight installation to my tutorial on building a Model-Glue application. In the <a href="https://www.raymondcamden.com/2006/03/25/Building-your-first-ModelGlue-application-part-7">last entry</a>, I talked about the Gallery object. Because the entry ran a bit long, I didn't get to cover everything we needed, so before moving on to photo uploading (which is the whole point of the application), I want to wrap up some final Gallery actions, specifically deleting and updating the gallery data.
 <!--more-->
 Let's handle deleting since it's actually the easiest of the actions. If you remember, the Galleries link showed you both a list of your galleries as well as a form to add a new gallery. Let's modify the display to allow for deleting and editing. I've taken the code in dspGalleries.cfm, and added a few new links. Here is the relevant section:
 
@@ -47,7 +47,7 @@ As you can see, I've converted the simple list to a table. I've added links for 
     &lt;/event-handler&gt;
 </code>
 
-Nothing terrible special here. It is basically a clone of the AddGallery method. Do note I'm using redirect now. I talked a bit about why in an <a href="http://ray.camdenfamily.com/index.cfm/2006/3/25/ModelGlue-note-on-events-and-redirects">entry</a> earlier this week. By now you know the next step is to add the call in the controller block:
+Nothing terrible special here. It is basically a clone of the AddGallery method. Do note I'm using redirect now. I talked a bit about why in an <a href="https://www.raymondcamden.com/2006/03/25/ModelGlue-note-on-events-and-redirects">entry</a> earlier this week. By now you know the next step is to add the call in the controller block:
 
 <code>
       &lt;message-listener message="deleteGallery" function="deleteGallery" /&gt;

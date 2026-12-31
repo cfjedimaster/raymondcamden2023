@@ -131,7 +131,7 @@ So skipping over the CSS, the real meat of the work begins when we get the metad
 
 <p>
 
-Next - we do a quick check of the size of the query. We are assuming our spreadsheet has a first row being used as headers. So if we assume that, and there is only one row, then we really don't have any data. Notice then in the next block of the conditional, we use startRow=2 to begin with where we figure the real data starts. After that it's a simple matter of outputting the query dynamically. (For an example of working with dynamic ColdFusion queries, see <a href="http://www.raymondcamden.com/index.cfm/2011/3/15/Outputting-a-ColdFusion-query-dynamically">this blog entry</a>.) 
+Next - we do a quick check of the size of the query. We are assuming our spreadsheet has a first row being used as headers. So if we assume that, and there is only one row, then we really don't have any data. Notice then in the next block of the conditional, we use startRow=2 to begin with where we figure the real data starts. After that it's a simple matter of outputting the query dynamically. (For an example of working with dynamic ColdFusion queries, see <a href="https://www.raymondcamden.com/2011/03/15/Outputting-a-ColdFusion-query-dynamically">this blog entry</a>.) 
 
 <p>
 

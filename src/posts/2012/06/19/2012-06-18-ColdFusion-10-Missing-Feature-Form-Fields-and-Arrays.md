@@ -23,7 +23,7 @@ That's all well and good and ColdFusion makes it easy to parse that into separat
 
 At this point, it is impossible to tell what the user really entered. Maybe they had "Camden" as the first value. Maybe it was "Camden,Ray". There is no way to properly tell what was put in each field.
 
-Now - to me - the best fix is to simply use unique form field names. But we don't always have control over that. There is a <a href="http://www.raymondcamden.com/index.cfm/2010/3/31/Processing-forms-with-duplicate-field-names">work around</a> you can use, but it would be nice if it was built in. 
+Now - to me - the best fix is to simply use unique form field names. But we don't always have control over that. There is a <a href="https://www.raymondcamden.com/2010/03/31/Processing-forms-with-duplicate-field-names">work around</a> you can use, but it would be nice if it was built in. 
 
 Turns out - ColdFusion 10 has a feature just for this. Simply by adding one setting to your Application.cfc file, you can convert these values into arrays automatically:
 
@@ -35,4 +35,4 @@ The new setting, sameformfieldsasarray, will enable this feature and generate th
 
 It looks like Scott Stroz actually <a href="http://www.boyzoid.com/blog/index.cfm/2012/2/26/ColdFusion-10--Form-Fields-With-the-Same-Name">blogged</a> this way back in February and I (and probably many others) completely forgot it!
 
-There is one small caveat that may or may not matter to you. What do you think happens if you leave the first field empty and enter a second item? You get an array of one item. Now - that may be fine for your needs. But if you really want to know that the first field was blank, you would need to check with getHTTPRequestData as mentioned in my <a href="http://www.raymondcamden.com/index.cfm/2010/3/31/Processing-forms-with-duplicate-field-names">earlier fix</a>.
+There is one small caveat that may or may not matter to you. What do you think happens if you leave the first field empty and enter a second item? You get an array of one item. Now - that may be fine for your needs. But if you really want to know that the first field was blank, you would need to check with getHTTPRequestData as mentioned in my <a href="https://www.raymondcamden.com/2010/03/31/Processing-forms-with-duplicate-field-names">earlier fix</a>.

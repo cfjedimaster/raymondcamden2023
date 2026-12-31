@@ -10,7 +10,7 @@ guid: 5292
 ---
 
 <p>
-A few months ago I <a href="http://www.raymondcamden.com/2014/4/22/Project-Parfait--PSD-Introspection-in-the-Browser">blogged</a> about the awesome new tool we released, Project Parfait. Project Parfait lets you upload and inspect PSDs directly in the browser. For developers like myself this was especially nice. As powerful as Photoshop is, I don't have a lot of experience with it. I found Project Parfait to be a much easier tool. As a web developer, being able to quickly see color palettes, font faces, and sizes was a huge benefit.
+A few months ago I <a href="https://www.raymondcamden.com/2014/04/22/Project-Parfait-PSD-Introspection-in-the-Browser">blogged</a> about the awesome new tool we released, Project Parfait. Project Parfait lets you upload and inspect PSDs directly in the browser. For developers like myself this was especially nice. As powerful as Photoshop is, I don't have a lot of experience with it. I found Project Parfait to be a much easier tool. As a web developer, being able to quickly see color palettes, font faces, and sizes was a huge benefit.
 </p>
 <!--more-->
 <p>

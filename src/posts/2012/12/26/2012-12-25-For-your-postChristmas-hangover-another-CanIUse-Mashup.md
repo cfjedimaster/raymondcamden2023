@@ -9,7 +9,7 @@ permalink: /2012/12/26/For-your-postChristmas-hangover-another-CanIUse-Mashup
 guid: 4815
 ---
 
-This will be short and quick as I've got to hit level 24 on Guild Wars 2. A while back I <a href="http://www.raymondcamden.com/index.cfm/2012/9/4/Mashups-of-CanIUsecom-data">posted</a> a few demos that made use of <a href="http://www.caniuse.com">CanIUse.com</a> data. These demos were kinda nice I think, although not the most prettiest examples of what you could do with CSS. Based on a suggestion from one of the commenters I created something a bit simpler and more direct.
+This will be short and quick as I've got to hit level 24 on Guild Wars 2. A while back I <a href="https://www.raymondcamden.com/2012/09/04/Mashups-of-CanIUsecom-data">posted</a> a few demos that made use of <a href="http://www.caniuse.com">CanIUse.com</a> data. These demos were kinda nice I think, although not the most prettiest examples of what you could do with CSS. Based on a suggestion from one of the commenters I created something a bit simpler and more direct.
 <!--more-->
 Based on selecting a set of features, this new demo will tell you the minimum version of each major browser required to support those features.
 

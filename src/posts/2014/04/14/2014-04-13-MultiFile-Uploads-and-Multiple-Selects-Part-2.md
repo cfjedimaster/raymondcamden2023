@@ -10,7 +10,7 @@ guid: 5200
 ---
 
 <p>
-A while back I wrote a simple example of using JavaScript to add file previews for a multi-file upload HTML control. You can find that entry here: <a href="http://www.raymondcamden.com/index.cfm/2013/9/10/Adding-a-file-display-list-to-a-multifile-upload-HTML-control">Adding a file display list to a multi-file upload HTML control</a>. I followed it up with another example (<a href="http://www.raymondcamden.com/index.cfm/2013/10/1/MultiFile-Uploads-and-Multiple-Selects">Multi-File Uploads and Multiple Selects</a>) that demonstrated adding support for multiple selections. This weekend a reader asked for a way to <strong>remove</strong> files from the list before uploading. Here is an example of that. 
+A while back I wrote a simple example of using JavaScript to add file previews for a multi-file upload HTML control. You can find that entry here: <a href="https://www.raymondcamden.com/2013/09/10/Adding-a-file-display-list-to-a-multifile-upload-HTML-control">Adding a file display list to a multi-file upload HTML control</a>. I followed it up with another example (<a href="https://www.raymondcamden.com/2013/10/01/MultiFile-Uploads-and-Multiple-Selects">Multi-File Uploads and Multiple Selects</a>) that demonstrated adding support for multiple selections. This weekend a reader asked for a way to <strong>remove</strong> files from the list before uploading. Here is an example of that. 
 </p>
 <!--more-->
 <p>

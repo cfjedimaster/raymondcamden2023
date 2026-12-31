@@ -13,7 +13,7 @@ Earlier today I noticed an entry on the PhoneGap <a href="https://groups.google.
 <!--more-->
 <p>
 
-I began by creating a new PhoneGap project. I <b>strongly</b> recommend <a href="http://www.raymondcamden.com/index.cfm/2011/10/11/Playing-with-PhoneGap-Make-your-projects-even-easier">reading</a> my entry from earlier today about the nice Eclipse PhoneGap plugin to make it quicker to setup your projects. I began by adding code to handle getting the RSS code. First, I setup two simple variables people could tweak:
+I began by creating a new PhoneGap project. I <b>strongly</b> recommend <a href="https://www.raymondcamden.com/2011/10/11/Playing-with-PhoneGap-Make-your-projects-even-easier">reading</a> my entry from earlier today about the nice Eclipse PhoneGap plugin to make it quicker to setup your projects. I began by adding code to handle getting the RSS code. First, I setup two simple variables people could tweak:
 
 <p/>
 

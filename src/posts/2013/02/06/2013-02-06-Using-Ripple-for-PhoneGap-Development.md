@@ -54,7 +54,7 @@ Never use it. I suppose it is useful, but I'd just click the header to minimize 
 
 <h2>Accelerometer</h2>
 
-This allows you to test motion-enabled applications. You can either click on the little device and move your mouse or just click the Shake button. Everything described in the PhoneGap <a href="http://docs.phonegap.com/en/2.3.0/cordova_accelerometer_accelerometer.md.html#Accelerometer">Accelerometer API</a> should work fine here. I <a href="http://www.raymondcamden.com/index.cfm/2013/1/15/PhoneGap-Sample--Shake-to-Roll">blogged</a> an example application of the accelerometer last month that made use of Ripple.
+This allows you to test motion-enabled applications. You can either click on the little device and move your mouse or just click the Shake button. Everything described in the PhoneGap <a href="http://docs.phonegap.com/en/2.3.0/cordova_accelerometer_accelerometer.md.html#Accelerometer">Accelerometer API</a> should work fine here. I <a href="https://www.raymondcamden.com/2013/01/15/PhoneGap-Sample-Shake-to-Roll">blogged</a> an example application of the accelerometer last month that made use of Ripple.
 
 <h2>Settings</h2>
 

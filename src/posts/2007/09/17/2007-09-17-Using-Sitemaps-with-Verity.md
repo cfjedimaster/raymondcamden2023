@@ -11,7 +11,7 @@ guid: 2352
 
 Not many people know that ColdFusion ships with a HTTP spider that integrates with Verity. Unfortunately, this spider will only work with localhost as a server. This means if you want to spider multiple sites, you can't. Well, not without playing with your host headers. (More information on the Verity Spider and ColdFusion may be found <a href="http://livedocs.adobe.com/coldfusion/8/htmldocs/help.html?content=vspider_01.html">here</a>.)
 
-What I worked on today was a way to work around this limitation. It turns out - if you have a sitemap, you already have a "spider" of your site. BlogCFC supports sitemaps out of the box, and I've <a href="http://www.raymondcamden.com/index.cfm/2006/11/16/Sitemap-Generator">blogged</a> in the past a simple UDF to generate sitemaps. Let's look at how we can convert a sitemap into Verity data.
+What I worked on today was a way to work around this limitation. It turns out - if you have a sitemap, you already have a "spider" of your site. BlogCFC supports sitemaps out of the box, and I've <a href="https://www.raymondcamden.com/2006/11/16/Sitemap-Generator">blogged</a> in the past a simple UDF to generate sitemaps. Let's look at how we can convert a sitemap into Verity data.
 <!--more-->
 To begin with - let's take a look at some very simple sitemap data.
 

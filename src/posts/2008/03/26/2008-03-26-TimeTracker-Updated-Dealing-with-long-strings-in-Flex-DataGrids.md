@@ -9,7 +9,7 @@ permalink: /2008/03/26/TimeTracker-Updated-Dealing-with-long-strings-in-Flex-Dat
 guid: 2729
 ---
 
-I've updated TimeTracker again. This version includes the code fixes by Sid Wing (thanks!) which was part cleanup and a fix to the mx:Legend. I agree with Sid's <a href="http://www.raymondcamden.com/index.cfm/2008/3/25/Time-Tracker-AIR-Application-Updated#cE8C92552-19B9-E658-9D7D44FCBB65C571">comment</a> that the docs could certainly be clearer.
+I've updated TimeTracker again. This version includes the code fixes by Sid Wing (thanks!) which was part cleanup and a fix to the mx:Legend. I agree with Sid's <a href="https://www.raymondcamden.com/2008/03/25/Time-Tracker-AIR-Application-Updated#cE8C92552-19B9-E658-9D7D44FCBB65C571">comment</a> that the docs could certainly be clearer.
 
 I also removed the 'Enter key submits hours' thing so folks could enter multiline task descriptions. This is where I ran into an issue with the Flex DataGrid. It refused to correctly render the text in a readable format. Thanks to Scott Stroz for pointing out the variableRowHeight attribute for Flex DataGrids.
 

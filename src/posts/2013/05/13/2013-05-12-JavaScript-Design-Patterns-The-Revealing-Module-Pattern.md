@@ -9,7 +9,7 @@ permalink: /2013/05/13/JavaScript-Design-Patterns-The-Revealing-Module-Pattern
 guid: 4931
 ---
 
-It has been a few weeks (ok, a few months) since my last blog post on JavaScript design patterns. I'd apologize, but frankly, it will probably be a few more weeks until I blog on this subject again, so hopefully people aren't expecting a <i>fast</i> series here (grin). As a reminder, the idea behind this series is to create real, <strong>practical</strong> examples of various JavaScript design patterns based on the book, "Learning JavaScript Design Patterns" by Addy Osmani. (See my review <a href="http://www.raymondcamden.com/index.cfm/2013/4/14/Review-Learning-JavaScript-Design-Patterns">here</a>.) In this blog entry I'll be discussing the Revealing Module pattern.
+It has been a few weeks (ok, a few months) since my last blog post on JavaScript design patterns. I'd apologize, but frankly, it will probably be a few more weeks until I blog on this subject again, so hopefully people aren't expecting a <i>fast</i> series here (grin). As a reminder, the idea behind this series is to create real, <strong>practical</strong> examples of various JavaScript design patterns based on the book, "Learning JavaScript Design Patterns" by Addy Osmani. (See my review <a href="https://www.raymondcamden.com/2013/04/14/review-learning-javascript-design-patterns">here</a>.) In this blog entry I'll be discussing the Revealing Module pattern.
 <!--more-->
 Addy Osmani describes the Revealing Module pattern as:
 
@@ -21,7 +21,7 @@ requirement of having to switch to object literal notation for the things he wis
 make public.
 </blockquote>
 
-There's two main issues here. First, the concept of "repeat the name of the main object when he wanted to call one public method from another..." If your only experience with the Module pattern is based on my <a href="http://www.raymondcamden.com/index.cfm/2013/3/22/JavaScript-Design-Patterns--The-Module-Pattern">previous blog post</a>, then this may not make sense. Let's consider a simple example.
+There's two main issues here. First, the concept of "repeat the name of the main object when he wanted to call one public method from another..." If your only experience with the Module pattern is based on my <a href="https://www.raymondcamden.com/2013/03/22/JavaScript-Design-Patterns-The-Module-Pattern">previous blog post</a>, then this may not make sense. Let's consider a simple example.
 
 <script src="https://gist.github.com/cfjedimaster/5567875.js"></script>
 

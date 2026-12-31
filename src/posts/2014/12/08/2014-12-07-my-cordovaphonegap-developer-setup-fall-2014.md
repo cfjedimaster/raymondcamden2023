@@ -28,7 +28,7 @@ I've got both the PhoneGap and Cordova CLIs installed, but I generally use the C
 
 I'm going to talk a bit more about frameworks in a bit, but the Ionic CLI is actually my favorite. I didn't set it as "the" recommendation simply because I tend to do a lot of one off demo/tests more than actual project work. While you <i>can</i> use the Ionic CLI without using Ionic, if I know I'm doing something fast and small, I'll just use the Cordova CLI. Again, this is muscle memory.
 
-The main reason I think the Ionic CLI is the best is the live reload and Terminal logging features (which I reviewed <a href="http://www.raymondcamden.com/2014/9/4/Ionic-120-Released">here</a>). I'd love to see both of them rolled back into Cordova or PhoneGap. (Woot woot for open source!)
+The main reason I think the Ionic CLI is the best is the live reload and Terminal logging features (which I reviewed <a href="https://www.raymondcamden.com/2014/09/04/Ionic-120-Released">here</a>). I'd love to see both of them rolled back into Cordova or PhoneGap. (Woot woot for open source!)
 
 <h2>Editor - Brackets</h2>
 
@@ -44,7 +44,7 @@ Of course, using Ionic also means using Angular. I like Angular, but it is also 
 
 <h2>Debugging - GapDebug</h2>
 
-Based on my focus on iOS/Android, the best solution I've found for debugging is to use <a href="https://www.genuitec.com/products/gapdebug/">GapDebug</a>. Remote debugging works great for both iOS and Android (and other platforms too, like Firefox), but I love how GapDebug gives me access to <i>both</i> at the same time. And I love not launching Safari. If I could go the rest of my live without launching Safari, I'd be happy. Another big feature of GapDebug is auto-reconnect. The only thing worse than launching Safari is having to constantly reconnect when you send new builds to the device/emulator. For more, see my <a href="http://www.raymondcamden.com/2014/7/2/GapDebug-a-new-mobile-debugging-tool">review</a> from earlier this year.
+Based on my focus on iOS/Android, the best solution I've found for debugging is to use <a href="https://www.genuitec.com/products/gapdebug/">GapDebug</a>. Remote debugging works great for both iOS and Android (and other platforms too, like Firefox), but I love how GapDebug gives me access to <i>both</i> at the same time. And I love not launching Safari. If I could go the rest of my live without launching Safari, I'd be happy. Another big feature of GapDebug is auto-reconnect. The only thing worse than launching Safari is having to constantly reconnect when you send new builds to the device/emulator. For more, see my <a href="https://www.raymondcamden.com/2014/07/02/GapDebug-a-new-mobile-debugging-tool">review</a> from earlier this year.
 
 <h2>Misc</h2>
 

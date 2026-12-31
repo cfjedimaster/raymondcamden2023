@@ -31,4 +31,4 @@ What you have is a compiler error, or a syntax error. Consider the normal CF exe
 
 If I may be so bold (yes, I'll do), you should check out my guide on error handling:
 
-<a href="http://www.raymondcamden.com/index.cfm/2007/12/5/The-Complete-Guide-to-Adding-Error-Handling-to-Your-ColdFusion-Application">The Complete Guide to Adding Error Handling to Your ColdFusion Application</a>. It's guaranteed to be more exciting than filing taxes!
+<a href="https://www.raymondcamden.com/2007/12/05/the-complete-guide-to-adding-error-handling-to-your-coldfusion-application">The Complete Guide to Adding Error Handling to Your ColdFusion Application</a>. It's guaranteed to be more exciting than filing taxes!

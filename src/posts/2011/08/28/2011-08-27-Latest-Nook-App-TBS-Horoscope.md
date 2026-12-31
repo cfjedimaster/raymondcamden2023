@@ -25,7 +25,7 @@ TBS Horoscope is mainly a joke horoscope generator. Unlike serious horoscope pro
 
 <p/>
 
-The icons there are scrollable. You can also see the background image I <a href="http://www.coldfusionjedi.com/index.cfm/2011/8/24/Using-a-background-with-a-Flex-Mobile-project">blogged about</a> before. Once you select the sign you get a horoscope:
+The icons there are scrollable. You can also see the background image I <a href="https://www.raymondcamden.com/2011/08/24/Using-a-background-with-a-Flex-Mobile-project">blogged about</a> before. Once you select the sign you get a horoscope:
 
 <p/>
 

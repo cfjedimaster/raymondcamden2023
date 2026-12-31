@@ -24,7 +24,7 @@ function loadData() {
 }
 </code>
 
-As you can see - I'm using Spry. Handling the result is really simply a matter of working with the XML. Spry provides a nice <a href="http://www.raymondcamden.com/index.cfm/2006/12/17/Spry-14-documentToObject-makes-XML-handling-easy">documentToObject</a> function which lets me translate the XML response into an object:
+As you can see - I'm using Spry. Handling the result is really simply a matter of working with the XML. Spry provides a nice <a href="https://www.raymondcamden.com/2006/12/17/Spry-14-documentToObject-makes-XML-handling-easy">documentToObject</a> function which lets me translate the XML response into an object:
 
 <code>
 var xmlresult = Spry.XML.documentToObject(Spry.Utils.stringToXMLDoc(result));
@@ -64,6 +64,6 @@ The result isn't terribly pretty. But it works. Here are some issues I ran into 
 <li>For some reason, I couldn't open a new window and point it to the image URL returned from Yahoo. When I tried, I got a popup window with the remote image spit out as text. I'm assuming this is a dumb error on my side.
 </ul>
 
-Lastly - I can't recommend Aptana enough. The AIR Eclipse plugin I reviewed <a href="http://www.coldfusionjedi.com/index.cfm/2007/6/12/Aptana-adds-AIR-Support">here</a> made the development very easy. My only problem was the JavaScript issues described above. The actual build process (edit/run/etc) was incredibly simple. 
+Lastly - I can't recommend Aptana enough. The AIR Eclipse plugin I reviewed <a href="https://www.raymondcamden.com/2007/06/12/Aptana-adds-AIR-Support">here</a> made the development very easy. My only problem was the JavaScript issues described above. The actual build process (edit/run/etc) was incredibly simple. 
 
 Source and AIR file included in the zip attached to the blog entry.<p><a href='enclosures/C{% raw %}%3A%{% endraw %}5Chosts{% raw %}%5Cwww%{% endraw %}2Ecoldfusionjedi{% raw %}%2Ecom%{% endraw %}5Cenclosures{% raw %}%2FYahoo%{% endraw %}20Traffic%2Ezip'>Download attached file.</a></p>

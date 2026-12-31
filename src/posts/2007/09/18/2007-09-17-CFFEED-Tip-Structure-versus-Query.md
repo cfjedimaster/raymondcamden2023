@@ -9,7 +9,7 @@ permalink: /2007/09/18/CFFEED-Tip-Structure-versus-Query
 guid: 2353
 ---
 
-Over the weekend and Monday, there was an interesting thread on CF-Talk. You can read the complete thread <a href="http://www.houseoffusion.com/groups/cf-talk/thread.cfm/threadid:53408">here</a>. The basic problem involved getting a particular piece of data to show up in the final feed xml, in this case, the GUID attribute for an RSS 2.0 feed. One of the problems I have with CFFEED is that sometimes it is rather difficult to figure out what you have to feed it. (See <a href="http://www.raymondcamden.com/index.cfm/2007/8/22/Metadata-properties-for-CFFEED">this post</a> for an example.)
+Over the weekend and Monday, there was an interesting thread on CF-Talk. You can read the complete thread <a href="http://www.houseoffusion.com/groups/cf-talk/thread.cfm/threadid:53408">here</a>. The basic problem involved getting a particular piece of data to show up in the final feed xml, in this case, the GUID attribute for an RSS 2.0 feed. One of the problems I have with CFFEED is that sometimes it is rather difficult to figure out what you have to feed it. (See <a href="https://www.raymondcamden.com/2007/08/22/Metadata-properties-for-CFFEED">this post</a> for an example.)
 <!--more-->
 Jayesh Viradiya of Adobe informed me of an interesting aspect of CFFEED. As you may or may not know, you can use either a structure of data or a query to create your feed. Now I've spent most of my time using queries to build feeds - and I think most people will do the same. But you may - for whatever reason - need to create your feed with a structure.
 
@@ -25,4 +25,4 @@ Now here is where it gets confusing a bit. If you are creating your feed from a 
 &lt;cfset myStruct.item[i].guid.value = "http://www.google.com"&gt;
 </code>
 
-Make sense yet? What is really needed I think is a bit more documentation. As an FYI - I've worked a bit on Atom Metadata and hope to have a follow up to my <a href="http://www.coldfusionjedi.com/index.cfm/2007/8/22/Metadata-properties-for-CFFEED">other post</a> soon.
+Make sense yet? What is really needed I think is a bit more documentation. As an FYI - I've worked a bit on Atom Metadata and hope to have a follow up to my <a href="https://www.raymondcamden.com/2007/08/22/Metadata-properties-for-CFFEED">other post</a> soon.

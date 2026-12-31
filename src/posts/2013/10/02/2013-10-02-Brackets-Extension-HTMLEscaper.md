@@ -10,7 +10,7 @@ guid: 5053
 ---
 
 <p>
-While it may not be as useful as my <a href="http://www.raymondcamden.com/index.cfm/2013/9/27/I-know-what-Brackets-is-missing">last extension</a>, I whipped up a quick extension this week called HTMLEscaper. All it does is escape HTML. I know - not very exciting, right? 
+While it may not be as useful as my <a href="https://www.raymondcamden.com/2013/09/27/I-know-what-Brackets-is-missing">last extension</a>, I whipped up a quick extension this week called HTMLEscaper. All it does is escape HTML. I know - not very exciting, right? 
 </p>
 <!--more-->
 <p>

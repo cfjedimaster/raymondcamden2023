@@ -9,11 +9,11 @@ permalink: /2006/09/07/Using-ColdFusions-Asynchronous-Gateway-2
 guid: 1520
 ---
 
-Earlier today I <a href="http://ray.camdenfamily.com/index.cfm/2006/9/7/Using-ColdFusions-Asynchronous-Gateway">blogged</a> about ColdFusion's Asynchronous Gateway. I promised a more appropriate example to demonstrate the power of the gateway, and instead of watching the Steelers lose, I figured I'd write code instead.
+Earlier today I <a href="https://www.raymondcamden.com/2006/09/07/Using-ColdFusions-Asynchronous-Gateway">blogged</a> about ColdFusion's Asynchronous Gateway. I promised a more appropriate example to demonstrate the power of the gateway, and instead of watching the Steelers lose, I figured I'd write code instead.
 <!--more-->
-One note: I don't mean to imply that using the Asynch Gateway for logging is bad, or not a "real" example. Michael Dinowitz wrote a good <a href="http://ray.camdenfamily.com/index.cfm/2006/9/7/Using-ColdFusions-Asynchronous-Gateway#c89F8A3E8-D6AC-4872-1D09456B111E3280">comment</a> about he uses asynch logging on his own site. Be sure to read his remarks.
+One note: I don't mean to imply that using the Asynch Gateway for logging is bad, or not a "real" example. Michael Dinowitz wrote a good <a href="https://www.raymondcamden.com/2006/09/07/Using-ColdFusions-Asynchronous-Gateway#c89F8A3E8-D6AC-4872-1D09456B111E3280">comment</a> about he uses asynch logging on his own site. Be sure to read his remarks.
 
-So - the new demo. A while ago I wrote a <a href="http://ray.camdenfamily.com/index.cfm/2006/7/21/CFTHREADCFJOIN-Proof-of-Concept">proof of concept</a> for Adobe's new cfthread/cfjoin tags (which may or may not be added to the product). The code simply fetched my RSS feed, grabbed each URL, and then downloaded them via CFHTTP to the local file system. Here is an example of the code using nothing special at all, just simple CFML:
+So - the new demo. A while ago I wrote a <a href="https://www.raymondcamden.com/2006/07/21/CFTHREADCFJOIN-Proof-of-Concept">proof of concept</a> for Adobe's new cfthread/cfjoin tags (which may or may not be added to the product). The code simply fetched my RSS feed, grabbed each URL, and then downloaded them via CFHTTP to the local file system. Here is an example of the code using nothing special at all, just simple CFML:
 
 <code>
 &lt;cfhttp url="http://ray.camdenfamily.com/rss.cfm" result="result"&gt;

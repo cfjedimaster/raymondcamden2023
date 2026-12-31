@@ -9,7 +9,7 @@ permalink: /2011/08/14/Revisiting-an-old-blog-entry-how-ColdFusion-can-help-save
 guid: 4327
 ---
 
-Almost five years ago, I wrote a blog entry (<a href="http://www.raymondcamden.com/index.cfm/2006/10/20/How-ColdFusion-can-save-you-business">How ColdFusion can save your business!</a>) that discussed how you can use the simple act of session expiration to track, and manage, abandoned user processes on your site. The title was a bit over the topic, but the use case, noticing folks bailing out of the order process on a particular step, was something that I thought could be critical to a business. 
+Almost five years ago, I wrote a blog entry (<a href="https://www.raymondcamden.com/2006/10/20/How-ColdFusion-can-save-you-business">How ColdFusion can save your business!</a>) that discussed how you can use the simple act of session expiration to track, and manage, abandoned user processes on your site. The title was a bit over the topic, but the use case, noticing folks bailing out of the order process on a particular step, was something that I thought could be critical to a business. 
 
 I bring this up this weekend because earlier in the week I did some shopping at <a href="http://www.zazzle.com/">Zazzle</a>. This was for something super important (ok, maybe not), but when I got to the shipping part of my order, I realized I would not be able to get my item in time unless I paid a <i>lot</i> of money. Since it wasn't really that important to me, I closed the tab and forgot about it. 
 

@@ -58,7 +58,7 @@ I should point out that by "blog" I mean the "News" section at <a href="http://c
 </p>
 
 <p>
-Debugging was mentioned a few times, and one user had this to say in particular: "Debugging is still painful - more so on Android, Safari remote inspector on iOS makes that a little more bearable." I wonder if they are aware that you can <a href="http://www.raymondcamden.com/index.cfm/2014/1/2/Apache-Cordova-33-and-Remote-Debugging-for-Android">remote debug</a> Cordova and Android now? Again - perhaps there should be a guide in the main doc table of contents to discuss this?
+Debugging was mentioned a few times, and one user had this to say in particular: "Debugging is still painful - more so on Android, Safari remote inspector on iOS makes that a little more bearable." I wonder if they are aware that you can <a href="https://www.raymondcamden.com/2014/01/02/Apache-Cordova-33-and-Remote-Debugging-for-Android">remote debug</a> Cordova and Android now? Again - perhaps there should be a guide in the main doc table of contents to discuss this?
 </p>
 
 <p>

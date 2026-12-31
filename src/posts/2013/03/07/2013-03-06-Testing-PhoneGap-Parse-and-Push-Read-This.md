@@ -9,7 +9,7 @@ permalink: /2013/03/07/Testing-PhoneGap-Parse-and-Push-Read-This
 guid: 4875
 ---
 
-Back in October of last year I wrote a <a href="http://www.raymondcamden.com/index.cfm/2012/10/10/PhoneGap-Parsecom-and-Push-Notifications">guide</a> to integrating PhoneGap, <a href="http://www.parse.com">Parse</a>, and push notifications. Recently a reader noticed that my guide no longer worked and asked me to dig into it. I did today and have found the root of the issue.
+Back in October of last year I wrote a <a href="https://www.raymondcamden.com/2012/10/10/PhoneGap-Parsecom-and-Push-Notifications">guide</a> to integrating PhoneGap, <a href="http://www.parse.com">Parse</a>, and push notifications. Recently a reader noticed that my guide no longer worked and asked me to dig into it. I did today and have found the root of the issue.
 <!--more-->
 I began by creating a new PhoneGap 2.5.0 project at the command line and adding in the Android platform. I then followed the directions from my blog post. Since I wasn't testing intents, just notifications, I only followed about half of the guide. Basically the portions where I updated AndroidManifest.xml and the Java source. 
 

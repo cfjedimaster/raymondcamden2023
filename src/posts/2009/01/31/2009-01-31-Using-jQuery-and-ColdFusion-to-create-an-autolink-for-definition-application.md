@@ -54,7 +54,7 @@ For score and seven years ago...
 &lt;/html&gt;
 </code>
 
-Notice I have one main div with the ID of content. You could imagine a system by where you use ColdFusion custom tags to wrap your content (see this <a href="http://www.raymondcamden.com/index.cfm/2007/9/3/ColdFusion-custom-tag-for-layout-example">blog entry</a> for an example) and always count on the important page content being within one specific ID. 
+Notice I have one main div with the ID of content. You could imagine a system by where you use ColdFusion custom tags to wrap your content (see this <a href="https://www.raymondcamden.com/2007/09/03/ColdFusion-custom-tag-for-layout-example">blog entry</a> for an example) and always count on the important page content being within one specific ID. 
 
 Our first task is to get the text from the div. Notice I said text and not html. Let's use jQuery:
 

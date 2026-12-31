@@ -27,4 +27,4 @@ Here's a quick example. Forgive the horrible quality of the Xoom camera.
 
 <img src="https://static.raymondcamden.com/images/device-2012-05-22-095628.png" />
 
-You can do anything you want with the image now, including <a href="http://stackoverflow.com/questions/1590965/uploading-canvas-image-data-to-the-server">getting the bits</a> and <a href="http://www.raymondcamden.com/index.cfm/2011/11/2/PhoneGap-file-upload-to-ColdFusion">uploading it to a server</a>.
+You can do anything you want with the image now, including <a href="http://stackoverflow.com/questions/1590965/uploading-canvas-image-data-to-the-server">getting the bits</a> and <a href="https://www.raymondcamden.com/2011/11/02/PhoneGap-file-upload-to-ColdFusion">uploading it to a server</a>.

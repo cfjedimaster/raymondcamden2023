@@ -10,7 +10,7 @@ guid: 5134
 ---
 
 <p>
-Yesterday I <a href="http://www.raymondcamden.com/index.cfm/2014/1/20/Some-quick-HarpJS-Tips">blogged</a> some tips for working with HarpJS. These tips came about from working on my latest project, the conversion of dynamic site into a static one. In this blog post I thought I'd share the experience. I <a href="http://www.raymondcamden.com/index.cfm/2013/10/22/Moving-from-dynamic-to-static-with-Harp">blogged</a> about this before, but the last site was <i>very</i> simple and nearly 15 years old. This time I worked on something a bit more beefy - the <a href="http://www.coldfusioncookbook.com">ColdFusion Cookbook</a>.
+Yesterday I <a href="https://www.raymondcamden.com/2014/01/20/Some-quick-HarpJS-Tips">blogged</a> some tips for working with HarpJS. These tips came about from working on my latest project, the conversion of dynamic site into a static one. In this blog post I thought I'd share the experience. I <a href="https://www.raymondcamden.com/2013/10/22/Moving-from-dynamic-to-static-with-Harp">blogged</a> about this before, but the last site was <i>very</i> simple and nearly 15 years old. This time I worked on something a bit more beefy - the <a href="http://www.coldfusioncookbook.com">ColdFusion Cookbook</a>.
 </p>
 <!--more-->
 <p>
@@ -113,7 +113,7 @@ Once I felt like entries were OK with my fake data, I then switched back to Cold
 </ul>
 
 <p>
-One final thing I'll show you is the page that categories use to list content. I <a href="http://www.raymondcamden.com/index.cfm/2014/1/2/Some-HarpJS-experiments-involving-categories">blogged</a> about this already so it isn't new, but it was nice to try it out on a real project. This code exists in a partial that is loaded by every category page. 
+One final thing I'll show you is the page that categories use to list content. I <a href="https://www.raymondcamden.com/2014/01/02/Some-HarpJS-experiments-involving-categories">blogged</a> about this already so it isn't new, but it was nice to try it out on a real project. This code exists in a partial that is loaded by every category page. 
 </p>
 
 <pre><code class="language-markup">&lt;h3&gt;Questions&lt;&#x2F;h3&gt;

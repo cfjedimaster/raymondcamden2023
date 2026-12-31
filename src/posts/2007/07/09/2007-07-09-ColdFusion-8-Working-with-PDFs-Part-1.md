@@ -15,7 +15,7 @@ PDFs are boring.
 <!--more-->
 Ok, ok, I get it. They look nice. They are powerful. But... outside of that, when I hear folks talk about PDF as a technology, I have to stifle a yawn. Not because I don't like PDFs. I like them just fine. But to me they are about as exciting as, well, other file formats. As long as they work, I'm not too bothered to really care about the internals. 
 
-That's one reason why when I discovered all the new PDF stuff in ColdFusion 8 I didn't really pay much attention. But as I started to play around with the new tags, something odd occurred. I actually got <i>excited</i> about PDFs again! The amount of customization/modification/etc that you can do with PDFs in ColdFusion 8 is incredible. (See my article on <a href="http://www.raymondcamden.com/index.cfm/2007/6/13/ColdFusion-8-URL-Thumbnails">URL Thumbnails</a> for an example.)
+That's one reason why when I discovered all the new PDF stuff in ColdFusion 8 I didn't really pay much attention. But as I started to play around with the new tags, something odd occurred. I actually got <i>excited</i> about PDFs again! The amount of customization/modification/etc that you can do with PDFs in ColdFusion 8 is incredible. (See my article on <a href="https://www.raymondcamden.com/2007/06/13/ColdFusion-8-URL-Thumbnails">URL Thumbnails</a> for an example.)
 
 So with that in mind, this week I'm going to take a look at some of the new PDF-related features in ColdFusion 8. Today I'm going to start with the simplest of features - checking to see if a file is a valid PDF.
 

@@ -9,9 +9,9 @@ permalink: /2006/02/21/New-Project-QuickPoll
 guid: 1115
 ---
 
-Hey, did you see my <a href="http://ray.camdenfamily.com/index.cfm/2006/2/21/Reader-Survey">post</a> about the reader survey? Guess what - the form was all built on the fly using a new project I released today, <a href="http://ray.camdenfamily.com/projects/quickpollcfc">QuickPoll CFC</a>. "Project" may be too strong of a word - it's really just a nice CFC. Think of it like a "lite" version of <a href="http://ray.camdenfamily.com/projects/soundings">Soundings</a>.
+Hey, did you see my <a href="https://www.raymondcamden.com/2006/02/21/Reader-Survey">post</a> about the reader survey? Guess what - the form was all built on the fly using a new project I released today, <a href="http://ray.camdenfamily.com/projects/quickpollcfc">QuickPoll CFC</a>. "Project" may be too strong of a word - it's really just a nice CFC. Think of it like a "lite" version of <a href="http://ray.camdenfamily.com/projects/soundings">Soundings</a>.
 <!--more-->
-QuickPoll CFC lets you rapidly deploy a simple survery. How rapid? The following code is shows how my <a href="http://ray.camdenfamily.com/index.cfm/2006/2/21/Reader-Survey">reader survey</a> was done:
+QuickPoll CFC lets you rapidly deploy a simple survery. How rapid? The following code is shows how my <a href="https://www.raymondcamden.com/2006/02/21/Reader-Survey">reader survey</a> was done:
 
 <code>
 &lt;cfset poll = createObject("component", "quickpoll")&gt;

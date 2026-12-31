@@ -9,7 +9,7 @@ permalink: /2008/06/10/More-on-CFLib-update-Transfer-specifics
 guid: 2871
 ---
 
-Yesterday in my blog entry on the <a href="http://www.raymondcamden.com/index.cfm/2008/6/9/CFLib-2008">CFLib relaunch</a> I mentioned that I'd talk a bit more about my experience with Transfer. What follows is my experience, and my mistakes, and also what I learned (with a lot of help from Mark Mandel), but please keep in mind that I'm still quite new to this.
+Yesterday in my blog entry on the <a href="https://www.raymondcamden.com/2008/06/09/CFLib-2008">CFLib relaunch</a> I mentioned that I'd talk a bit more about my experience with Transfer. What follows is my experience, and my mistakes, and also what I learned (with a lot of help from Mark Mandel), but please keep in mind that I'm still quite new to this.
 <!--more-->
 My biggest mistake was in how I organized my Transfer objects. I began by defining a library and udf object.
 

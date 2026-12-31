@@ -9,7 +9,7 @@ permalink: /2007/06/13/ColdFusion-Newbie-Contest-Entry-9
 guid: 2118
 ---
 
-Welcome to the second to last entry in my <a href="http://www.raymondcamden.com/index.cfm/2007/4/16/ColdFusion-Newbie-Contest-Announced--Monster-Maker">ColdFusion Newbie contest</a>. I should be hitting up the last one tonight and announcing a winner tomorrow or Friday. These last two took a while because I wasn't able to get them running locally. Now normally that would be a disqualification. But - as both of these submissions had online versions, I decided to give them a review and include them in.
+Welcome to the second to last entry in my <a href="https://www.raymondcamden.com/2007/04/16/ColdFusion-Newbie-Contest-Announced-Monster-Maker">ColdFusion Newbie contest</a>. I should be hitting up the last one tonight and announcing a winner tomorrow or Friday. These last two took a while because I wasn't able to get them running locally. Now normally that would be a disqualification. But - as both of these submissions had online versions, I decided to give them a review and include them in.
 <!--more-->
 The first entry is <a href="http://cf.bigfatdesigns.com/">Big Fat Monster</a> from Nick Sweeney. The link in the previous sentence goes to the online version of the game. As with some of the other entries, the design is really nice. I hope these guys aren't cheating and using other designers. (And I swear I'm not jealous. Really.) You will have to register first and then log in. Once you do, you can create a monster with a few basic skins. There is a "Hall of Fame" on the home page which is pretty darn cool. Another cool feature is that your monster apparently gets into battles by itself while you are out. Now my list of "while you were out" battles included battles I actually participated in, so I'm not sure how that feature works. Once working with your monster, you have a pet, feed, nap, and fight option. The fighting is rather simple. You select an enemy and cross your fingers. There is also a cute "mBay" button to buy items, but I never saw any items there. (So it turns out this is a browser issue. I did a view
 source and saw items, but I never saw them in Firefox. I bet it works for IE. Now Nick definitely can't win! ;)
@@ -17,7 +17,7 @@ source and saw items, but I never saw them in Firefox. I bet it works for IE. No
 
 When registering, I noticed that JavaScript was used to validate the form. What is the first thing we when we see a JS checked form, boys and girls? Turn off JS of course. This not only led to an error, it led to an error that revealed the code. This shows two problems here. First - no server side validation, and secondly, the 'Enable Robust Exception' information was turned on. Actually there are three problems - there was no general error handler defined for the application. The last two items could be fixed in about five minutes and regular readers of my blog know that I tend to harp on these subjects. 
 
-Digging into the code - I first noticed a full path in Application.cfm. This was a big problem in <a href="http://www.coldfusionjedi.com/index.cfm/2007/5/31/ColdFusion-Newbie-Contest--Entry-7">entry 7</a>, so I've been keeping an eye out for it in other entries. As a reminder - anytime you hard code a path in your code your making it more difficult for you to move the code in the future. Keep that in mind.
+Digging into the code - I first noticed a full path in Application.cfm. This was a big problem in <a href="https://www.raymondcamden.com/2007/05/31/ColdFusion-Newbie-Contest-Entry-7">entry 7</a>, so I've been keeping an eye out for it in other entries. As a reminder - anytime you hard code a path in your code your making it more difficult for you to move the code in the future. Keep that in mind.
 
 Moving into index.cfm, I immediately see this:
 
@@ -95,7 +95,7 @@ blah
 rest of page
 </code>
 
-One cool thing - the cfchart usage. This was also done well in  <a href="http://www.coldfusionjedi.com/index.cfm/2007/5/31/ColdFusion-Newbie-Contest--Entry-7">entry 7</a> and I think serves as a reminder about how nice this feature is. As far as I know it wasn't updated for ColdFusion 8, which is unfortunate, but it is pretty powerful as is.
+One cool thing - the cfchart usage. This was also done well in  <a href="https://www.raymondcamden.com/2007/05/31/ColdFusion-Newbie-Contest-Entry-7">entry 7</a> and I think serves as a reminder about how nice this feature is. As far as I know it wasn't updated for ColdFusion 8, which is unfortunate, but it is pretty powerful as is.
 
 I was rather surprised by the code in monster_battle.cfm. I encourage folks to take a look at it. Apparently Nick used formulas from Diablo II and the code is an interesting read. I find it odd that he mixes in queries and CFCs calls though. This should all be in a CFC - but check the file out. It is definitely worth the time.
 

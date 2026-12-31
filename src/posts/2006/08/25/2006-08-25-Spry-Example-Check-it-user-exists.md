@@ -56,7 +56,7 @@ function checkUsername() {
 }
 </code>
 
-In this code I grab the value of the form field. If the size  is less than 4, I clear my result message and leave the function (the status function will be described in a bit). If we have enough characters, I then use loadURL, from the Spry.Utils package, to call a server side file. (Here is my earlier <a href="http://ray.camdenfamily.com/index.cfm/2006/7/12/Sending-Data-with-Spry">entry</a> on loadURL.) I fire off the event and wait for the result. (At the end I'll talk about how to modify it to not wait.) Lastly, a function named usercheck will be called with the result. Let's take a look at that function:
+In this code I grab the value of the form field. If the size  is less than 4, I clear my result message and leave the function (the status function will be described in a bit). If we have enough characters, I then use loadURL, from the Spry.Utils package, to call a server side file. (Here is my earlier <a href="https://www.raymondcamden.com/2006/07/12/Sending-Data-with-Spry">entry</a> on loadURL.) I fire off the event and wait for the result. (At the end I'll talk about how to modify it to not wait.) Lastly, a function named usercheck will be called with the result. Let's take a look at that function:
 
 <code>
 function usercheck(request) {
